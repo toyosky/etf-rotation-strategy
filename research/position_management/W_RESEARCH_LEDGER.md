@@ -369,3 +369,7 @@ Supersedes the outdated pending-status statements above, but does not replace or
 
 ## W8a PIT premium audit — 2026-11-28
 See [w8a_premium_pit_20261128.md](w8a_premium_pit_20261128.md). Actual read-only query: 35,744 backfilled rows, zero PIT-safe; all 28,999 pre-2026 rows lack first_seen_at. Exact Premium10 unavailable from this table alone; continue daily proxy with explicit caveat. W7b/W8d.2 remain pending, no dynamic replay this run. Advance W8e/W8b independently if original specifications unavailable; do not repeat PIT count absent new data.
+
+
+## W8f.2a — 2026-11-29
+Actual SQL-only paired calendar-block bootstrap diagnostic for 501018, archived in [w8f2_oil_block_20261129.sql](w8f2_oil_block_20261129.sql), commit 77c2f76e0de49f2339109356daac4eaa7bb37b46. 2000 draws, nonempty 20 trading-row blocks, all eligible overlapping windows, exposure rematched per draw. RMS downside 26 days vs prior 252 valid windows, positive log OLS slope and R2>=.5, next open to sixth open, same-year windows. Early 248 windows/23 blocks: +4.256 bp, percentile 95% CI [-3.195,11.994]; late 322/31: +15.573 bp, CI [0.295,33.276]. Early crosses zero; late marginal unadjusted, not evidence of cross-era significance. Not exact six-phase reproduction; raw daily proxy, no PIT premium, no continuous NAV, no multiple-testing adjustment. Next extend same diagnostic across assets with common calendar blocks and sensitivity, then return W7b/W8d.2. No production changes.
