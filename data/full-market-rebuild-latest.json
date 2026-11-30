@@ -1,29 +1,29 @@
 {
-  "as_of": "2026-11-27",
+  "as_of": "2026-11-30",
   "source": "Tencent HFQ latest daily bar merged with frozen 2026-09-17 Supabase archive",
   "update_method": "research only, no live PostgreSQL writes",
   "snapshot_symbols": 2003,
-  "snapshot_rows": 1462872,
+  "snapshot_rows": 1464855,
   "listed_requested": 2024,
-  "requested_for_update": 39,
-  "symbols_with_asof_close": 1985,
-  "asof_coverage": 0.9807312252964426,
-  "refresh_rows": 276,
+  "requested_for_update": 2024,
+  "symbols_with_asof_close": 1983,
+  "asof_coverage": 0.9797430830039525,
+  "refresh_rows": 31778,
   "refresh_batches": {
-    "jobs": 4,
-    "existing": 16,
+    "jobs": 169,
+    "existing": 2001,
     "bootstrap": 23,
     "recovery": [
       {
         "round": 1,
-        "remaining": 39,
-        "rows": 92,
-        "batches": 7
+        "remaining": 41,
+        "rows": 3952,
+        "batches": 48
       },
       {
         "round": 2,
-        "remaining": 39,
-        "rows": 92,
+        "remaining": 41,
+        "rows": 116,
         "batches": 7
       }
     ]
@@ -31,479 +31,1193 @@
   "query_batch_errors": [
     {
       "symbols": [
-        "512390"
+        "159398"
       ],
-      "error": "Empty Tencent kline response"
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "159553"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "159555"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "159556"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "159557"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "159558"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "159586"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "159587"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "159570"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "159513"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "159516"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "159519"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "159400"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "159500"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "159501"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "159658"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "159659"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "159689"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "159690"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "159692"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "159706"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "159707"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "159708"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "159709"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "159675"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "159676"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "159677"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "159678"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "159660"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "159661"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "159663"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "159720"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "159721"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "159723"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "159867"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "159919"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "159920"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "159870"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "159871"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "159872"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "159873"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "159895"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "159896"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "159898"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "159903"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "159905"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "159906"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "159907"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "159840"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "159841"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "159842"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "159843"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "160326"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "160416"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "161005"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "161014"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "161017"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "160527"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "160529"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "160607"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "160610"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "160805"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "160807"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "160812"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "160615"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "160616"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "160620"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "160625"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "160638"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "160639"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "160642"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "162703"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "162711"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "163418"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "163503"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+    },
+    {
+      "symbols": [
+        "165511"
+      ],
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
     },
     {
       "symbols": [
         "165512"
       ],
-      "error": "Empty Tencent kline response"
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
     },
     {
       "symbols": [
-        "164818"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "164905"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "164908"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "165310"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "165312"
+        "165513"
       ],
       "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
     },
     {
       "symbols": [
-        "165523"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "165524"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "165526"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "166802"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "167503"
+        "165515"
       ],
       "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
     },
     {
       "symbols": [
-        "501023"
+        "164606"
       ],
       "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
-    },
-    {
-      "symbols": [
-        "160137"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "160420"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "160516"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "160634"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "160636"
-      ],
-      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
-    },
-    {
-      "symbols": [
-        "161628"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "161721"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "161723"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "162107"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "163209"
-      ],
-      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
-    },
-    {
-      "symbols": [
-        "164401"
-      ],
-      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
-    },
-    {
-      "symbols": [
-        "164402"
-      ],
-      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
-    },
-    {
-      "symbols": [
-        "165512"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "512390"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "160137"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "160420"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "160516"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "160634"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "160636"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "161628"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "161721"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "161723"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "162107"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "163209"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "164401"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "164402"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "164818"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "164905"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "164908"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "165310"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "165312"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "165523"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "165524"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "165526"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "166802"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "167503"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "501023"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "165512"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "512390"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "160137"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "160420"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "160516"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "160634"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "160636"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "161628"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "161721"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "161723"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "162107"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "163209"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "164401"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "164402"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "164818"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "164905"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "164908"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "165310"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "165312"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "165523"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "165524"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "165526"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "166802"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "167503"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "501023"
-      ],
-      "error": "Empty Tencent kline response"
     }
   ],
-  "query_error_count": 75,
+  "query_error_count": 318,
   "overlap_revision": {
-    "count": 276,
+    "count": 29795,
     "median_abs_pct": 0.0,
     "over_1pct": 0,
     "over_5pct": 0
   },
   "stage_counts": {
-    "NONE": 1945,
-    "CROSS_DETECTED": 38,
+    "NONE": 1840,
+    "CROSS_DETECTED": 105,
+    "REBUILDING_QUALIFIED": 37,
     "DATA_MISSING": 23,
-    "DATA_STALE": 16,
-    "EXCLUDED_CASH_MANAGEMENT": 1,
-    "REBUILD_WATCH": 1
+    "DATA_STALE": 18,
+    "EXCLUDED_CASH_MANAGEMENT": 1
   },
-  "raw_qualified": 0,
-  "strict_qualified": 0,
-  "raw_qualified_symbols": [],
-  "qualified_candidates": [],
+  "raw_qualified": 37,
+  "strict_qualified": 15,
+  "raw_qualified_symbols": [
+    "510190",
+    "510680",
+    "510800",
+    "510710",
+    "510600",
+    "510950",
+    "530050",
+    "510100",
+    "530000",
+    "510850",
+    "510020",
+    "510050",
+    "502048",
+    "160324",
+    "506008",
+    "588840",
+    "589150",
+    "588870",
+    "589360",
+    "589850",
+    "588050",
+    "588280",
+    "588940",
+    "588950",
+    "588040",
+    "588180",
+    "588720",
+    "588150",
+    "588000",
+    "588260",
+    "588090",
+    "588060",
+    "588770",
+    "588080",
+    "588100",
+    "588370",
+    "516600"
+  ],
+  "qualified_candidates": [
+    {
+      "symbol": "510190",
+      "name": "上证50ETF华安",
+      "stage": "REBUILDING_QUALIFIED",
+      "first_qualified_date": "2026-11-30",
+      "cross_date": "2026-11-27",
+      "cross_age_sessions": 1.0,
+      "annual": 0.2803393358692807,
+      "r2": 0.20353155158790237,
+      "delta_r2_1": 0.1360536877784576,
+      "avg_amount60": 887833.3333333334,
+      "strict_eligible": false,
+      "broad_eligible": false,
+      "last_date": "2026-11-30",
+      "history_bars": 279,
+      "shock10_8": false
+    },
+    {
+      "symbol": "510680",
+      "name": "上证50ETF万家",
+      "stage": "REBUILDING_QUALIFIED",
+      "first_qualified_date": "2026-11-30",
+      "cross_date": "2026-11-27",
+      "cross_age_sessions": 1.0,
+      "annual": 0.2766010042616285,
+      "r2": 0.1961340829473146,
+      "delta_r2_1": 0.1456375392294128,
+      "avg_amount60": 3097833.3333333335,
+      "strict_eligible": false,
+      "broad_eligible": true,
+      "last_date": "2026-11-30",
+      "history_bars": 2935,
+      "shock10_8": false
+    },
+    {
+      "symbol": "510800",
+      "name": "上证50ETF建信",
+      "stage": "REBUILDING_QUALIFIED",
+      "first_qualified_date": "2026-11-30",
+      "cross_date": "2026-11-27",
+      "cross_age_sessions": 1.0,
+      "annual": 0.2809890083851181,
+      "r2": 0.18654230663684934,
+      "delta_r2_1": 0.1354391775103433,
+      "avg_amount60": 3600166.6666666665,
+      "strict_eligible": false,
+      "broad_eligible": true,
+      "last_date": "2026-11-30",
+      "history_bars": 2152,
+      "shock10_8": false
+    },
+    {
+      "symbol": "510710",
+      "name": "上证50ETF博时",
+      "stage": "REBUILDING_QUALIFIED",
+      "first_qualified_date": "2026-11-30",
+      "cross_date": "2026-11-27",
+      "cross_age_sessions": 1.0,
+      "annual": 0.2870305001205644,
+      "r2": 0.18357542888504674,
+      "delta_r2_1": 0.13556390680898212,
+      "avg_amount60": 6818833.333333333,
+      "strict_eligible": false,
+      "broad_eligible": true,
+      "last_date": "2026-11-30",
+      "history_bars": 2560,
+      "shock10_8": false
+    },
+    {
+      "symbol": "510600",
+      "name": "上证50ETF申万菱信",
+      "stage": "REBUILDING_QUALIFIED",
+      "first_qualified_date": "2026-11-30",
+      "cross_date": "2026-11-27",
+      "cross_age_sessions": 1.0,
+      "annual": 0.2605021561106322,
+      "r2": 0.18297267647353543,
+      "delta_r2_1": 0.1405110458902884,
+      "avg_amount60": 1509166.6666666667,
+      "strict_eligible": false,
+      "broad_eligible": false,
+      "last_date": "2026-11-30",
+      "history_bars": 1984,
+      "shock10_8": false
+    },
+    {
+      "symbol": "510950",
+      "name": "上证50ETF广发",
+      "stage": "REBUILDING_QUALIFIED",
+      "first_qualified_date": "2026-11-30",
+      "cross_date": "2026-11-27",
+      "cross_age_sessions": 1.0,
+      "annual": 0.26566162617302336,
+      "r2": 0.18101900840676877,
+      "delta_r2_1": 0.13427431483537744,
+      "avg_amount60": 9067166.666666666,
+      "strict_eligible": false,
+      "broad_eligible": true,
+      "last_date": "2026-11-30",
+      "history_bars": 622,
+      "shock10_8": false
+    },
+    {
+      "symbol": "530050",
+      "name": "上证50ETF东财",
+      "stage": "REBUILDING_QUALIFIED",
+      "first_qualified_date": "2026-11-30",
+      "cross_date": "2026-11-27",
+      "cross_age_sessions": 1.0,
+      "annual": 0.2501893890487479,
+      "r2": 0.17157400850071913,
+      "delta_r2_1": 0.1417281332690189,
+      "avg_amount60": 5580833.333333333,
+      "strict_eligible": false,
+      "broad_eligible": true,
+      "last_date": "2026-11-30",
+      "history_bars": 279,
+      "shock10_8": false
+    },
+    {
+      "symbol": "510100",
+      "name": "上证50ETF易方达",
+      "stage": "REBUILDING_QUALIFIED",
+      "first_qualified_date": "2026-11-30",
+      "cross_date": "2026-11-27",
+      "cross_age_sessions": 1.0,
+      "annual": 0.24189733321912077,
+      "r2": 0.17026969556548943,
+      "delta_r2_1": 0.1291838901249367,
+      "avg_amount60": 222634833.33333334,
+      "strict_eligible": true,
+      "broad_eligible": true,
+      "last_date": "2026-11-30",
+      "history_bars": 1733,
+      "shock10_8": false
+    },
+    {
+      "symbol": "530000",
+      "name": "上证50ETF天弘",
+      "stage": "REBUILDING_QUALIFIED",
+      "first_qualified_date": "2026-11-30",
+      "cross_date": "2026-11-27",
+      "cross_age_sessions": 1.0,
+      "annual": 0.27085544418563545,
+      "r2": 0.16943973884622587,
+      "delta_r2_1": 0.13138334901707538,
+      "avg_amount60": 2429833.3333333335,
+      "strict_eligible": false,
+      "broad_eligible": false,
+      "last_date": "2026-11-30",
+      "history_bars": 279,
+      "shock10_8": false
+    },
+    {
+      "symbol": "510850",
+      "name": "上证50ETF工银",
+      "stage": "REBUILDING_QUALIFIED",
+      "first_qualified_date": "2026-11-30",
+      "cross_date": "2026-11-27",
+      "cross_age_sessions": 1.0,
+      "annual": 0.2810906079900277,
+      "r2": 0.16790115769005287,
+      "delta_r2_1": 0.116975548190965,
+      "avg_amount60": 6421333.333333333,
+      "strict_eligible": false,
+      "broad_eligible": true,
+      "last_date": "2026-11-30",
+      "history_bars": 1878,
+      "shock10_8": false
+    },
+    {
+      "symbol": "510020",
+      "name": "超大盘ETF博时",
+      "stage": "REBUILDING_QUALIFIED",
+      "first_qualified_date": "2026-11-30",
+      "cross_date": "2026-11-27",
+      "cross_age_sessions": 1.0,
+      "annual": 0.29745236403727526,
+      "r2": 0.1632714126156879,
+      "delta_r2_1": 0.11272903017400493,
+      "avg_amount60": 6060500.0,
+      "strict_eligible": false,
+      "broad_eligible": true,
+      "last_date": "2026-11-30",
+      "history_bars": 4046,
+      "shock10_8": false
+    },
+    {
+      "symbol": "510050",
+      "name": "上证50ETF华夏",
+      "stage": "REBUILDING_QUALIFIED",
+      "first_qualified_date": "2026-11-30",
+      "cross_date": "2026-11-27",
+      "cross_age_sessions": 1.0,
+      "annual": 0.2025452553746716,
+      "r2": 0.15472497425608334,
+      "delta_r2_1": 0.12382723501581572,
+      "avg_amount60": 2791388166.6666665,
+      "strict_eligible": true,
+      "broad_eligible": true,
+      "last_date": "2026-11-30",
+      "history_bars": 5291,
+      "shock10_8": false
+    },
+    {
+      "symbol": "502048",
+      "name": "上证50LOF",
+      "stage": "REBUILDING_QUALIFIED",
+      "first_qualified_date": "2026-11-30",
+      "cross_date": "2026-11-27",
+      "cross_age_sessions": 1.0,
+      "annual": 0.21499290376561397,
+      "r2": 0.14232198340964586,
+      "delta_r2_1": 0.107398591401201,
+      "avg_amount60": 108833.33333333333,
+      "strict_eligible": false,
+      "broad_eligible": false,
+      "last_date": "2026-11-30",
+      "history_bars": 279,
+      "shock10_8": false
+    },
+    {
+      "symbol": "160324",
+      "name": "华夏磐晟LOF",
+      "stage": "REBUILDING_QUALIFIED",
+      "first_qualified_date": "2026-11-30",
+      "cross_date": "2026-11-27",
+      "cross_age_sessions": 1.0,
+      "annual": 0.7019169878986062,
+      "r2": 0.1263787454365778,
+      "delta_r2_1": 0.08649931250951837,
+      "avg_amount60": 2762333.3333333335,
+      "strict_eligible": false,
+      "broad_eligible": false,
+      "last_date": "2026-11-30",
+      "history_bars": 279,
+      "shock10_8": true
+    },
+    {
+      "symbol": "506008",
+      "name": "科创板长城",
+      "stage": "REBUILDING_QUALIFIED",
+      "first_qualified_date": "2026-11-30",
+      "cross_date": "2026-11-27",
+      "cross_age_sessions": 1.0,
+      "annual": 1.4503313264764457,
+      "r2": 0.10722213072307862,
+      "delta_r2_1": 0.09496645248194391,
+      "avg_amount60": 472000.0,
+      "strict_eligible": false,
+      "broad_eligible": false,
+      "last_date": "2026-11-30",
+      "history_bars": 279,
+      "shock10_8": true
+    },
+    {
+      "symbol": "588840",
+      "name": "科创50ETF万家",
+      "stage": "REBUILDING_QUALIFIED",
+      "first_qualified_date": "2026-11-30",
+      "cross_date": "2026-11-27",
+      "cross_age_sessions": 1.0,
+      "annual": 1.614401048846673,
+      "r2": 0.10719179401246126,
+      "delta_r2_1": 0.10312561225088102,
+      "avg_amount60": 11822166.666666666,
+      "strict_eligible": false,
+      "broad_eligible": true,
+      "last_date": "2026-11-30",
+      "history_bars": 421,
+      "shock10_8": true
+    },
+    {
+      "symbol": "589150",
+      "name": "科创50ETF平安",
+      "stage": "REBUILDING_QUALIFIED",
+      "first_qualified_date": "2026-11-30",
+      "cross_date": "2026-11-27",
+      "cross_age_sessions": 1.0,
+      "annual": 1.4920769511487113,
+      "r2": 0.10437639338820137,
+      "delta_r2_1": 0.1032547254666154,
+      "avg_amount60": 29556833.333333332,
+      "strict_eligible": false,
+      "broad_eligible": true,
+      "last_date": "2026-11-30",
+      "history_bars": 218,
+      "shock10_8": true
+    },
+    {
+      "symbol": "588870",
+      "name": "科创50ETF汇添富",
+      "stage": "REBUILDING_QUALIFIED",
+      "first_qualified_date": "2026-11-30",
+      "cross_date": "2026-11-27",
+      "cross_age_sessions": 1.0,
+      "annual": 1.5069182692328829,
+      "r2": 0.10395575448850747,
+      "delta_r2_1": 0.10163135394691003,
+      "avg_amount60": 255986333.33333334,
+      "strict_eligible": true,
+      "broad_eligible": true,
+      "last_date": "2026-11-30",
+      "history_bars": 445,
+      "shock10_8": true
+    },
+    {
+      "symbol": "589360",
+      "name": "科创50ETF国泰",
+      "stage": "REBUILDING_QUALIFIED",
+      "first_qualified_date": "2026-11-30",
+      "cross_date": "2026-11-27",
+      "cross_age_sessions": 1.0,
+      "annual": 1.4914500162697588,
+      "r2": 0.10131567540258224,
+      "delta_r2_1": 0.09885824547385247,
+      "avg_amount60": 71050666.66666667,
+      "strict_eligible": false,
+      "broad_eligible": true,
+      "last_date": "2026-11-30",
+      "history_bars": 106,
+      "shock10_8": true
+    },
+    {
+      "symbol": "589850",
+      "name": "科创50ETF东财",
+      "stage": "REBUILDING_QUALIFIED",
+      "first_qualified_date": "2026-11-30",
+      "cross_date": "2026-11-27",
+      "cross_age_sessions": 1.0,
+      "annual": 1.3929290290940224,
+      "r2": 0.09936070281792908,
+      "delta_r2_1": 0.09834557799577948,
+      "avg_amount60": 239455833.33333334,
+      "strict_eligible": true,
+      "broad_eligible": true,
+      "last_date": "2026-11-30",
+      "history_bars": 279,
+      "shock10_8": true
+    },
+    {
+      "symbol": "588050",
+      "name": "科创50ETF工银",
+      "stage": "REBUILDING_QUALIFIED",
+      "first_qualified_date": "2026-11-30",
+      "cross_date": "2026-11-27",
+      "cross_age_sessions": 1.0,
+      "annual": 1.3952974667711602,
+      "r2": 0.09834622273606819,
+      "delta_r2_1": 0.0977795673787365,
+      "avg_amount60": 395184500.0,
+      "strict_eligible": true,
+      "broad_eligible": true,
+      "last_date": "2026-11-30",
+      "history_bars": 279,
+      "shock10_8": true
+    },
+    {
+      "symbol": "588280",
+      "name": "科创50ETF华安",
+      "stage": "REBUILDING_QUALIFIED",
+      "first_qualified_date": "2026-11-30",
+      "cross_date": "2026-11-27",
+      "cross_age_sessions": 1.0,
+      "annual": 1.3784095501706237,
+      "r2": 0.09783842572476864,
+      "delta_r2_1": 0.09740231110705144,
+      "avg_amount60": 37323000.0,
+      "strict_eligible": true,
+      "broad_eligible": true,
+      "last_date": "2026-11-30",
+      "history_bars": 1234,
+      "shock10_8": true
+    },
+    {
+      "symbol": "588940",
+      "name": "科创50ETF富国",
+      "stage": "REBUILDING_QUALIFIED",
+      "first_qualified_date": "2026-11-30",
+      "cross_date": "2026-11-27",
+      "cross_age_sessions": 1.0,
+      "annual": 1.4287322450055377,
+      "r2": 0.0974043553130095,
+      "delta_r2_1": 0.09618199492292467,
+      "avg_amount60": 203759500.0,
+      "strict_eligible": true,
+      "broad_eligible": true,
+      "last_date": "2026-11-30",
+      "history_bars": 365,
+      "shock10_8": true
+    },
+    {
+      "symbol": "588950",
+      "name": "科创50ETF景顺",
+      "stage": "REBUILDING_QUALIFIED",
+      "first_qualified_date": "2026-11-30",
+      "cross_date": "2026-11-27",
+      "cross_age_sessions": 1.0,
+      "annual": 1.4014270799564388,
+      "r2": 0.09711139423678261,
+      "delta_r2_1": 0.09585095079662709,
+      "avg_amount60": 120998833.33333333,
+      "strict_eligible": true,
+      "broad_eligible": true,
+      "last_date": "2026-11-30",
+      "history_bars": 446,
+      "shock10_8": true
+    },
+    {
+      "symbol": "588040",
+      "name": "科创50ETF鹏华",
+      "stage": "REBUILDING_QUALIFIED",
+      "first_qualified_date": "2026-11-30",
+      "cross_date": "2026-11-27",
+      "cross_age_sessions": 1.0,
+      "annual": 1.3706242279620144,
+      "r2": 0.09661849548406842,
+      "delta_r2_1": 0.09658290740943787,
+      "avg_amount60": 25180666.666666668,
+      "strict_eligible": true,
+      "broad_eligible": true,
+      "last_date": "2026-11-30",
+      "history_bars": 279,
+      "shock10_8": true
+    },
+    {
+      "symbol": "588180",
+      "name": "科创50ETF国联安",
+      "stage": "REBUILDING_QUALIFIED",
+      "first_qualified_date": "2026-11-30",
+      "cross_date": "2026-11-27",
+      "cross_age_sessions": 1.0,
+      "annual": 1.3969609183994236,
+      "r2": 0.09651914550008056,
+      "delta_r2_1": 0.09566957888043193,
+      "avg_amount60": 46656333.333333336,
+      "strict_eligible": true,
+      "broad_eligible": true,
+      "last_date": "2026-11-30",
+      "history_bars": 1313,
+      "shock10_8": true
+    },
+    {
+      "symbol": "588720",
+      "name": "科创50ETF中银",
+      "stage": "REBUILDING_QUALIFIED",
+      "first_qualified_date": "2026-11-30",
+      "cross_date": "2026-11-27",
+      "cross_age_sessions": 1.0,
+      "annual": 1.3468942381609992,
+      "r2": 0.09630902552921905,
+      "delta_r2_1": 0.09602709394042797,
+      "avg_amount60": 12988833.333333334,
+      "strict_eligible": false,
+      "broad_eligible": true,
+      "last_date": "2026-11-30",
+      "history_bars": 396,
+      "shock10_8": true
+    },
+    {
+      "symbol": "588150",
+      "name": "科创50ETF南方",
+      "stage": "REBUILDING_QUALIFIED",
+      "first_qualified_date": "2026-11-30",
+      "cross_date": "2026-11-27",
+      "cross_age_sessions": 1.0,
+      "annual": 1.4289647668367502,
+      "r2": 0.09614731256842246,
+      "delta_r2_1": 0.09436877922649112,
+      "avg_amount60": 49001500.0,
+      "strict_eligible": true,
+      "broad_eligible": true,
+      "last_date": "2026-11-30",
+      "history_bars": 1198,
+      "shock10_8": true
+    },
+    {
+      "symbol": "588000",
+      "name": "科创50ETF华夏",
+      "stage": "REBUILDING_QUALIFIED",
+      "first_qualified_date": "2026-11-30",
+      "cross_date": "2026-11-27",
+      "cross_age_sessions": 1.0,
+      "annual": 1.3458836605928957,
+      "r2": 0.09590091815923685,
+      "delta_r2_1": 0.09575934423033383,
+      "avg_amount60": 9462540166.666666,
+      "strict_eligible": true,
+      "broad_eligible": true,
+      "last_date": "2026-11-30",
+      "history_bars": 1465,
+      "shock10_8": true
+    },
+    {
+      "symbol": "588260",
+      "name": "科创信息ETF华安",
+      "stage": "REBUILDING_QUALIFIED",
+      "first_qualified_date": "2026-11-30",
+      "cross_date": "2026-11-27",
+      "cross_age_sessions": 1.0,
+      "annual": 1.5782855657175894,
+      "r2": 0.09563566828704118,
+      "delta_r2_1": 0.09531425138609195,
+      "avg_amount60": 4984833.333333333,
+      "strict_eligible": false,
+      "broad_eligible": true,
+      "last_date": "2026-11-30",
+      "history_bars": 1095,
+      "shock10_8": true
+    },
+    {
+      "symbol": "588090",
+      "name": "科创50ETF华泰柏瑞",
+      "stage": "REBUILDING_QUALIFIED",
+      "first_qualified_date": "2026-11-30",
+      "cross_date": "2026-11-27",
+      "cross_age_sessions": 1.0,
+      "annual": 1.3696192569184644,
+      "r2": 0.09544105617919707,
+      "delta_r2_1": 0.09526378980234673,
+      "avg_amount60": 227457500.0,
+      "strict_eligible": true,
+      "broad_eligible": true,
+      "last_date": "2026-11-30",
+      "history_bars": 279,
+      "shock10_8": true
+    },
+    {
+      "symbol": "588060",
+      "name": "科创50ETF广发",
+      "stage": "REBUILDING_QUALIFIED",
+      "first_qualified_date": "2026-11-30",
+      "cross_date": "2026-11-27",
+      "cross_age_sessions": 1.0,
+      "annual": 1.3280240256254574,
+      "r2": 0.0927178948365387,
+      "delta_r2_1": 0.09256912578341459,
+      "avg_amount60": 699469333.3333334,
+      "strict_eligible": true,
+      "broad_eligible": true,
+      "last_date": "2026-11-30",
+      "history_bars": 279,
+      "shock10_8": true
+    },
+    {
+      "symbol": "588770",
+      "name": "科创信息ETF摩根",
+      "stage": "REBUILDING_QUALIFIED",
+      "first_qualified_date": "2026-11-30",
+      "cross_date": "2026-11-27",
+      "cross_age_sessions": 1.0,
+      "annual": 1.5162929339270046,
+      "r2": 0.09106728929366059,
+      "delta_r2_1": 0.09106579161403106,
+      "avg_amount60": 11979166.666666666,
+      "strict_eligible": false,
+      "broad_eligible": true,
+      "last_date": "2026-11-30",
+      "history_bars": 411,
+      "shock10_8": true
+    },
+    {
+      "symbol": "588080",
+      "name": "科创50ETF易方达",
+      "stage": "REBUILDING_QUALIFIED",
+      "first_qualified_date": "2026-11-30",
+      "cross_date": "2026-11-27",
+      "cross_age_sessions": 1.0,
+      "annual": 1.3055227035834296,
+      "r2": 0.09099717602420254,
+      "delta_r2_1": 0.09097129168946727,
+      "avg_amount60": 2527304833.3333335,
+      "strict_eligible": true,
+      "broad_eligible": true,
+      "last_date": "2026-11-30",
+      "history_bars": 279,
+      "shock10_8": true
+    },
+    {
+      "symbol": "588100",
+      "name": "科创信息ETF嘉实",
+      "stage": "REBUILDING_QUALIFIED",
+      "first_qualified_date": "2026-11-30",
+      "cross_date": "2026-11-27",
+      "cross_age_sessions": 1.0,
+      "annual": 1.471289605942666,
+      "r2": 0.08732475953078667,
+      "delta_r2_1": 0.08731319890892064,
+      "avg_amount60": 16188166.666666666,
+      "strict_eligible": false,
+      "broad_eligible": true,
+      "last_date": "2026-11-30",
+      "history_bars": 279,
+      "shock10_8": true
+    },
+    {
+      "symbol": "588370",
+      "name": "科创50增强ETF南方",
+      "stage": "REBUILDING_QUALIFIED",
+      "first_qualified_date": "2026-11-30",
+      "cross_date": "2026-11-27",
+      "cross_age_sessions": 1.0,
+      "annual": 1.1895524021879806,
+      "r2": 0.07473979374602124,
+      "delta_r2_1": 0.07473608036790003,
+      "avg_amount60": 10207333.333333334,
+      "strict_eligible": false,
+      "broad_eligible": true,
+      "last_date": "2026-11-30",
+      "history_bars": 960,
+      "shock10_8": true
+    },
+    {
+      "symbol": "516600",
+      "name": "消费服务ETF工银",
+      "stage": "REBUILDING_QUALIFIED",
+      "first_qualified_date": "2026-11-30",
+      "cross_date": "2026-11-27",
+      "cross_age_sessions": 1.0,
+      "annual": 0.12846127589670564,
+      "r2": 0.047725719146298085,
+      "delta_r2_1": 0.04715753606875528,
+      "avg_amount60": 2103500.0,
+      "strict_eligible": false,
+      "broad_eligible": false,
+      "last_date": "2026-11-30",
+      "history_bars": 279,
+      "shock10_8": false
+    }
+  ],
   "qualified_sort": "first_qualified_date descending, cross_date descending, r2 descending, symbol ascending",
   "notification_format": "ols_full_market_v2",
-  "strict_qualified_symbols": [],
+  "strict_qualified_symbols": [
+    "510050",
+    "510100",
+    "588000",
+    "588040",
+    "588050",
+    "588060",
+    "588080",
+    "588090",
+    "588150",
+    "588180",
+    "588280",
+    "588870",
+    "588940",
+    "588950",
+    "589850"
+  ],
   "data_quality_gate": "PASS",
-  "data_version": "2026-09-17 frozen plus Tencent incremental HFQ to 2026-11-27",
+  "data_version": "2026-09-17 frozen plus Tencent incremental HFQ to 2026-11-30",
   "limitation": "Not a full census of historical delisted ETFs; ETF NAV/premium as-of unavailable; current metadata can exclude newly launched symbols",
-  "sha256_snapshot": "7c6ce764ffaeec9e4921e7b6f71eff53951a4b872cc7e1db08aed20e5ac97056"
+  "sha256_snapshot": "5fbf07009da2d7de79e059e1fd398f462ca3e7f09198096ba1a6a99ad68f83aa"
 }
