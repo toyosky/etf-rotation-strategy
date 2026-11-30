@@ -4,7 +4,7 @@
   "pricing": "Tencent HFQ daily bars",
   "cost_per_side": 0.0006,
   "execution_model": "signal at close; execute next trading-day open; settled return measured to following trading-day open; latest execution day also marked to latest close",
-  "generated_from_market_data_through": "2026-11-27",
+  "generated_from_market_data_through": "2026-11-30",
   "backtest_reference": {
     "period": "2015-01-26 → 2026-09-15",
     "baseline": {
@@ -27,7 +27,7 @@
     }
   },
   "latest": {
-    "date": "2026-11-27",
+    "date": "2026-11-30",
     "target": "511220",
     "target_name": "城投债/现金",
     "model_target": "511220",
@@ -41,16 +41,16 @@
     "premium_limit": null,
     "decision": "VOID_HOLD_ROUTED",
     "quadrant": "DEFENSIVE_VOID",
-    "breadth_pct": 14.285714285714286,
-    "gap_percentile": 22.22222222222222,
+    "breadth_pct": 28.571428571428573,
+    "gap_percentile": 26.984126984126984,
     "target_score": 0.0,
     "cash_score": 0.0,
     "carrier_score": 0.0,
-    "completed_through": "2026-11-27",
-    "performance_signal_through": "2026-11-25",
+    "completed_through": "2026-11-30",
+    "performance_signal_through": "2026-11-26",
     "raw_top1": "164824",
     "raw_top1_name": "印度",
-    "raw_top1_score": 1.2593548056879469,
+    "raw_top1_score": 1.0169771160286336,
     "raw_top1_qualifies_cash": true,
     "v1_target": "512800",
     "v1_target_name": "银行",
@@ -58,78 +58,78 @@
   },
   "summary": {
     "baseline": {
-      "total_return": -0.07900149705703419,
+      "total_return": -0.080272716522794,
       "mdd": -0.15853091626752192,
-      "sessions": 47,
+      "sessions": 48,
       "switches": 5,
       "turnover_sides": 10
     },
     "original": {
-      "total_return": -0.151802730142095,
+      "total_return": -0.1714568305298234,
       "mdd": -0.2158318647556765,
-      "sessions": 47,
+      "sessions": 48,
       "switches": 12,
       "turnover_sides": 24
     },
     "freeze_cash": {
-      "total_return": -0.08283444035547505,
+      "total_return": -0.08410036935429421,
       "mdd": -0.15853091626752158,
-      "sessions": 47,
+      "sessions": 48,
       "switches": 5,
       "turnover_sides": 10
     }
   },
   "mark_to_market": {
     "baseline": {
-      "valuation_date": "2026-11-27",
+      "valuation_date": "2026-11-30",
       "available": true,
-      "signal_date": "2026-11-26",
-      "execution_date": "2026-11-27",
+      "signal_date": "2026-11-27",
+      "execution_date": "2026-11-30",
       "target": "511220",
       "target_name": "城投债/现金",
       "decision": "VOID_HOLD_ROUTED",
       "sides": 0,
-      "open": 1.449,
-      "close": 1.447,
-      "gross_return": -0.0013802622498274575,
-      "provisional_return": -0.0013802622498274575,
-      "official_nav": 0.9209985029429658,
-      "mtm_nav": 0.919727283477206,
-      "mtm_total_return": -0.080272716522794
+      "open": 1.447,
+      "close": 1.452,
+      "gross_return": 0.003455425017277136,
+      "provisional_return": 0.003455425017277136,
+      "official_nav": 0.919727283477206,
+      "mtm_nav": 0.9229053321416055,
+      "mtm_total_return": -0.07709466785839447
     },
     "original": {
-      "valuation_date": "2026-11-27",
+      "valuation_date": "2026-11-30",
       "available": true,
-      "signal_date": "2026-11-26",
-      "execution_date": "2026-11-27",
-      "target": "164824",
-      "target_name": "印度",
+      "signal_date": "2026-11-27",
+      "execution_date": "2026-11-30",
+      "target": "512800",
+      "target_name": "银行",
       "decision": "BASE",
-      "sides": 0,
-      "open": 1.381,
-      "close": 1.342,
-      "gross_return": -0.02824040550325846,
-      "provisional_return": -0.02824040550325846,
-      "official_nav": 0.848197269857905,
-      "mtm_nav": 0.824243835010361,
-      "mtm_total_return": -0.17575616498963897
+      "sides": 2,
+      "open": 1.804,
+      "close": 1.804,
+      "gross_return": 0.0,
+      "provisional_return": -0.0011999999999999789,
+      "official_nav": 0.8285431694701766,
+      "mtm_nav": 0.8275489176668124,
+      "mtm_total_return": -0.17245108233318762
     },
     "freeze_cash": {
-      "valuation_date": "2026-11-27",
+      "valuation_date": "2026-11-30",
       "available": true,
-      "signal_date": "2026-11-26",
-      "execution_date": "2026-11-27",
+      "signal_date": "2026-11-27",
+      "execution_date": "2026-11-30",
       "target": "511220",
       "target_name": "城投债/现金",
       "decision": "VOID_HOLD_ROUTED",
       "sides": 0,
-      "open": 1.449,
-      "close": 1.447,
-      "gross_return": -0.0013802622498274575,
-      "provisional_return": -0.0013802622498274575,
-      "official_nav": 0.917165559644525,
-      "mtm_nav": 0.9158996306457058,
-      "mtm_total_return": -0.08410036935429421
+      "open": 1.447,
+      "close": 1.452,
+      "gross_return": 0.003455425017277136,
+      "provisional_return": 0.003455425017277136,
+      "official_nav": 0.9158996306457058,
+      "mtm_nav": 0.9190644531427539,
+      "mtm_total_return": -0.08093554685724613
     }
   },
   "series": {
@@ -787,6 +787,20 @@
         "daily_return": -0.001378359751895264,
         "nav": 0.9209985029429658,
         "drawdown": -0.14746813105737722,
+        "status": "settled",
+        "execution_status": "MODEL",
+        "execution_filter": null,
+        "model_target": "511220"
+      },
+      {
+        "signal_date": "2026-11-26",
+        "execution_date": "2026-11-27",
+        "valuation_date": "2026-11-30",
+        "target": "511220",
+        "target_name": "城投债/现金",
+        "daily_return": -0.0013802622498274575,
+        "nav": 0.919727283477206,
+        "drawdown": -0.14864484861285365,
         "status": "settled",
         "execution_status": "MODEL",
         "execution_filter": null,
@@ -1451,6 +1465,20 @@
         "execution_status": "MODEL",
         "execution_filter": null,
         "model_target": "164824"
+      },
+      {
+        "signal_date": "2026-11-26",
+        "execution_date": "2026-11-27",
+        "valuation_date": "2026-11-30",
+        "target": "164824",
+        "target_name": "印度",
+        "daily_return": -0.023171614771904436,
+        "nav": 0.8285431694701766,
+        "drawdown": -0.19860392845106623,
+        "status": "settled",
+        "execution_status": "MODEL",
+        "execution_filter": null,
+        "model_target": "164824"
       }
     ],
     "freeze_cash": [
@@ -2111,6 +2139,20 @@
         "execution_status": "MODEL",
         "execution_filter": null,
         "model_target": "511220"
+      },
+      {
+        "signal_date": "2026-11-26",
+        "execution_date": "2026-11-27",
+        "valuation_date": "2026-11-30",
+        "target": "511220",
+        "target_name": "城投债/现金",
+        "daily_return": -0.0013802622498274575,
+        "nav": 0.9158996306457058,
+        "drawdown": -0.14864484861285332,
+        "status": "settled",
+        "execution_status": "MODEL",
+        "execution_filter": null,
+        "model_target": "511220"
       }
     ]
   },
@@ -2344,7 +2386,7 @@
       },
       {
         "signal_date": "2026-11-27",
-        "execution_date": "next trading day",
+        "execution_date": "2026-11-30",
         "from": "164824",
         "to": "512800",
         "to_name": "银行",
@@ -2791,12 +2833,19 @@
         "daily_return": 0.04178272980501396,
         "drawdown": -0.08243375858684987,
         "status": "close"
+      },
+      {
+        "date": "2026-11-30",
+        "nav": 0.9320099255583125,
+        "daily_return": 0.004278074866310044,
+        "drawdown": -0.0785083415112856,
+        "status": "close"
       }
     ],
     "mark_to_market": {
-      "valuation_date": "2026-11-27",
-      "nav": 0.9280397022332506,
-      "total_return": -0.07196029776674939
+      "valuation_date": "2026-11-30",
+      "nav": 0.9320099255583125,
+      "total_return": -0.06799007444168748
     }
   },
   "notes": [
