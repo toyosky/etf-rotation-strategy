@@ -1,6 +1,6 @@
 {
   "version": "category-audit-scope-v1",
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-01",
   "source_ols": "data/fundamental-audit-trigger.json:next_strategy_target.model_target",
   "source_rebuild": "data/full-market-rebuild-latest.json:qualified_candidates",
   "data_quality_gate": "PASS",
@@ -13,10 +13,10 @@
     "source": "user confirmed discretionary exits of 159981 and 159529",
     "note": "Actual holding is manually reported and may become stale; never use as automatic broker synchronization."
   },
-  "all_market_rebuild_count": 37,
-  "new_rebuild_count": 37,
-  "unique_symbols": 38,
-  "category_count": 38,
+  "all_market_rebuild_count": 138,
+  "new_rebuild_count": 102,
+  "unique_symbols": 139,
+  "category_count": 136,
   "categories": [
     {
       "category_id": "INDIA_EQUITY",
@@ -26,7 +26,7 @@
       "category_first_qualified_date": null,
       "category_onset_symbols": [],
       "qualification_cohorts": [],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-11-30",
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
       "ols_top1": "164824",
       "new_today_count": 0,
       "needs_review": false,
@@ -52,7 +52,7 @@
       "category_id": "CN_CONSUMER",
       "category_name": "A股消费（不含白酒专项）",
       "drivers": "国内消费需求、零售/食品饮料、盈利与估值",
-      "count": 1,
+      "count": 3,
       "category_first_qualified_date": "2026-11-30",
       "category_onset_symbols": [
         "516600"
@@ -64,13 +64,51 @@
           "symbols": [
             "516600"
           ]
+        },
+        {
+          "date": "2026-12-01",
+          "count": 2,
+          "symbols": [
+            "162415",
+            "510150"
+          ]
         }
       ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-11-30",
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
       "ols_top1": null,
-      "new_today_count": 1,
+      "new_today_count": 2,
       "needs_review": false,
       "members": [
+        {
+          "symbol": "162415",
+          "name": "美国消费LOF",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 0.08942101488732512,
+          "r2": 0.013848125162892355,
+          "new_today": true,
+          "category": "CN_CONSUMER",
+          "classification_rule": "name_specific",
+          "needs_review": false
+        },
+        {
+          "symbol": "510150",
+          "name": "消费ETF招商",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 0.11867563573728535,
+          "r2": 0.044241218734392684,
+          "new_today": true,
+          "category": "CN_CONSUMER",
+          "classification_rule": "name_specific",
+          "needs_review": false
+        },
         {
           "symbol": "516600",
           "name": "消费服务ETF工银",
@@ -79,9 +117,9 @@
           ],
           "first_qualified_date": "2026-11-30",
           "cross_date": "2026-11-27",
-          "annual": 0.12846127589670564,
-          "r2": 0.047725719146298085,
-          "new_today": true,
+          "annual": 0.16663934355802335,
+          "r2": 0.08396799063024174,
+          "new_today": false,
           "category": "CN_CONSUMER",
           "classification_rule": "name_specific",
           "needs_review": false
@@ -89,40 +127,3977 @@
       ]
     },
     {
-      "category_id": "UNCLASSIFIED_160324",
-      "category_name": "待核实：华夏磐晟LOF",
-      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
-      "count": 1,
-      "category_first_qualified_date": "2026-11-30",
+      "category_id": "US_BIOTECH",
+      "category_name": "美国生物科技",
+      "drivers": "研发审批、融资成本、政策与行业盈利",
+      "count": 2,
+      "category_first_qualified_date": "2026-12-01",
       "category_onset_symbols": [
-        "160324"
+        "161127",
+        "513290"
       ],
       "qualification_cohorts": [
         {
-          "date": "2026-11-30",
-          "count": 1,
+          "date": "2026-12-01",
+          "count": 2,
           "symbols": [
-            "160324"
+            "161127",
+            "513290"
           ]
         }
       ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-11-30",
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 2,
+      "needs_review": false,
+      "members": [
+        {
+          "symbol": "161127",
+          "name": "标普生物科技LOF",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 0.6911741492828052,
+          "r2": 0.0997987927431796,
+          "new_today": true,
+          "category": "US_BIOTECH",
+          "classification_rule": "metadata",
+          "needs_review": false
+        },
+        {
+          "symbol": "513290",
+          "name": "纳指生物科技ETF汇添富",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 0.5612636745535973,
+          "r2": 0.06772034864938992,
+          "new_today": true,
+          "category": "US_BIOTECH",
+          "classification_rule": "metadata",
+          "needs_review": false
+        }
+      ]
+    },
+    {
+      "category_id": "SOYBEAN_MEAL",
+      "category_name": "豆粕",
+      "drivers": "大豆供需、压榨、库存、养殖与天气",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "159985"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "159985"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": false,
+      "members": [
+        {
+          "symbol": "159985",
+          "name": "豆粕ETF华夏",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 0.6962757178320622,
+          "r2": 0.24014963761600094,
+          "new_today": true,
+          "category": "SOYBEAN_MEAL",
+          "classification_rule": "metadata",
+          "needs_review": false
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_159012",
+      "category_name": "待核实：科创创业50ETF鹏华",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "159012"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "159012"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
       "ols_top1": null,
       "new_today_count": 1,
       "needs_review": true,
       "members": [
         {
-          "symbol": "160324",
-          "name": "华夏磐晟LOF",
+          "symbol": "159012",
+          "name": "科创创业50ETF鹏华",
           "roles": [
             "REBUILD_QUALIFIED"
           ],
-          "first_qualified_date": "2026-11-30",
-          "cross_date": "2026-11-27",
-          "annual": 0.7019169878986062,
-          "r2": 0.1263787454365778,
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 1.2280834031240038,
+          "r2": 0.08308360472716347,
           "new_today": true,
-          "category": "UNCLASSIFIED_160324",
+          "category": "UNCLASSIFIED_159012",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_159310",
+      "category_name": "待核实：芯片ETF天弘",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "159310"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "159310"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "159310",
+          "name": "芯片ETF天弘",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 1.0606976280637124,
+          "r2": 0.07500807838021062,
+          "new_today": true,
+          "category": "UNCLASSIFIED_159310",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_159327",
+      "category_name": "待核实：半导体设备ETF万家",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "159327"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "159327"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "159327",
+          "name": "半导体设备ETF万家",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 1.6603402698082812,
+          "r2": 0.10276632116634665,
+          "new_today": true,
+          "category": "UNCLASSIFIED_159327",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_159385",
+      "category_name": "待核实：数字经济ETF富国",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "159385"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "159385"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "159385",
+          "name": "数字经济ETF富国",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 1.0778395243955599,
+          "r2": 0.10856119622138283,
+          "new_today": true,
+          "category": "UNCLASSIFIED_159385",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_159389",
+      "category_name": "待核实：数字经济ETF嘉实",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "159389"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "159389"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "159389",
+          "name": "数字经济ETF嘉实",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 1.0703938422248251,
+          "r2": 0.10922376401179479,
+          "new_today": true,
+          "category": "UNCLASSIFIED_159389",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_159516",
+      "category_name": "待核实：半导体设备ETF国泰",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "159516"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "159516"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "159516",
+          "name": "半导体设备ETF国泰",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 1.8138487433695847,
+          "r2": 0.11483817692480092,
+          "new_today": true,
+          "category": "UNCLASSIFIED_159516",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_159558",
+      "category_name": "待核实：半导体设备ETF易方达",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "159558"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "159558"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "159558",
+          "name": "半导体设备ETF易方达",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 1.7714977706492223,
+          "r2": 0.11180881854119795,
+          "new_today": true,
+          "category": "UNCLASSIFIED_159558",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_159560",
+      "category_name": "待核实：芯片ETF景顺",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "159560"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "159560"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "159560",
+          "name": "芯片ETF景顺",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 1.0183201532162829,
+          "r2": 0.06970319141093617,
+          "new_today": true,
+          "category": "UNCLASSIFIED_159560",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_159582",
+      "category_name": "待核实：半导体ETF博时",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "159582"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "159582"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "159582",
+          "name": "半导体ETF博时",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 2.5851354466507366,
+          "r2": 0.18289479016187682,
+          "new_today": true,
+          "category": "UNCLASSIFIED_159582",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_159599",
+      "category_name": "待核实：芯片ETF东财",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "159599"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "159599"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "159599",
+          "name": "芯片ETF东财",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 1.0625798145208707,
+          "r2": 0.07524980588404895,
+          "new_today": true,
+          "category": "UNCLASSIFIED_159599",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_159603",
+      "category_name": "待核实：科创创业ETF天弘",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "159603"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "159603"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "159603",
+          "name": "科创创业ETF天弘",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 1.3510362924381747,
+          "r2": 0.0866399698226411,
+          "new_today": true,
+          "category": "UNCLASSIFIED_159603",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_159630",
+      "category_name": "待核实：A100ETF汇添富",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "159630"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "159630"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "159630",
+          "name": "A100ETF汇添富",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 0.1793990036611337,
+          "r2": 0.03535276929943765,
+          "new_today": true,
+          "category": "UNCLASSIFIED_159630",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_159658",
+      "category_name": "待核实：数字经济ETF华安",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "159658"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "159658"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "159658",
+          "name": "数字经济ETF华安",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 0.5857302401717117,
+          "r2": 0.04098251184922441,
+          "new_today": true,
+          "category": "UNCLASSIFIED_159658",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_159665",
+      "category_name": "待核实：半导体龙头ETF工银",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "159665"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "159665"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "159665",
+          "name": "半导体龙头ETF工银",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 1.0692627528619005,
+          "r2": 0.07203417475558416,
+          "new_today": true,
+          "category": "UNCLASSIFIED_159665",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_159780",
+      "category_name": "待核实：科创创业50ETF南方",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "159780"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "159780"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "159780",
+          "name": "科创创业50ETF南方",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 1.2691287350275653,
+          "r2": 0.08112796047650972,
+          "new_today": true,
+          "category": "UNCLASSIFIED_159780",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_159781",
+      "category_name": "待核实：科创创业ETF易方达",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "159781"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "159781"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "159781",
+          "name": "科创创业ETF易方达",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 1.2719811392988962,
+          "r2": 0.08324945183895505,
+          "new_today": true,
+          "category": "UNCLASSIFIED_159781",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_159782",
+      "category_name": "待核实：双创50ETF银华",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "159782"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "159782"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "159782",
+          "name": "双创50ETF银华",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 1.2794321780963571,
+          "r2": 0.08564900335601189,
+          "new_today": true,
+          "category": "UNCLASSIFIED_159782",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_159783",
+      "category_name": "待核实：科创创业50ETF华夏",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "159783"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "159783"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "159783",
+          "name": "科创创业50ETF华夏",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 1.289423210121209,
+          "r2": 0.08545106982728301,
+          "new_today": true,
+          "category": "UNCLASSIFIED_159783",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_159801",
+      "category_name": "待核实：芯片ETF广发",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "159801"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "159801"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "159801",
+          "name": "芯片ETF广发",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 1.0914486685772173,
+          "r2": 0.0736205419962721,
+          "new_today": true,
+          "category": "UNCLASSIFIED_159801",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_159807",
+      "category_name": "待核实：科技ETF易方达",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "159807"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "159807"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "159807",
+          "name": "科技ETF易方达",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 0.4129211088480811,
+          "r2": 0.0364099418719569,
+          "new_today": true,
+          "category": "UNCLASSIFIED_159807",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_159813",
+      "category_name": "待核实：半导体ETF鹏华",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "159813"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "159813"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "159813",
+          "name": "半导体ETF鹏华",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 1.090489946676655,
+          "r2": 0.07415261687830599,
+          "new_today": true,
+          "category": "UNCLASSIFIED_159813",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_159995",
+      "category_name": "待核实：芯片ETF华夏",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "159995"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "159995"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "159995",
+          "name": "芯片ETF华夏",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 1.1165009290851469,
+          "r2": 0.07544344150674165,
+          "new_today": true,
+          "category": "UNCLASSIFIED_159995",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_159997",
+      "category_name": "待核实：电子ETF天弘",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "159997"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "159997"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "159997",
+          "name": "电子ETF天弘",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 0.6705981358812552,
+          "r2": 0.04056505474415828,
+          "new_today": true,
+          "category": "UNCLASSIFIED_159997",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_160133",
+      "category_name": "待核实：南方天元LOF",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "160133"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "160133"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "160133",
+          "name": "南方天元LOF",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 0.14908169532388404,
+          "r2": 0.03140213300285166,
+          "new_today": true,
+          "category": "UNCLASSIFIED_160133",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_160921",
+      "category_name": "待核实：多策略LOF",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "160921"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "160921"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "160921",
+          "name": "多策略LOF",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 0.08085547944655658,
+          "r2": 0.01282338531676952,
+          "new_today": true,
+          "category": "UNCLASSIFIED_160921",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_161232",
+      "category_name": "待核实：国投瑞盛LOF",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "161232"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "161232"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "161232",
+          "name": "国投瑞盛LOF",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 0.14047125667315918,
+          "r2": 0.09035684616246287,
+          "new_today": true,
+          "category": "UNCLASSIFIED_161232",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_161607",
+      "category_name": "待核实：巨潮100LOF",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "161607"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "161607"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "161607",
+          "name": "巨潮100LOF",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 0.12385344748815674,
+          "r2": 0.15133189620357412,
+          "new_today": true,
+          "category": "UNCLASSIFIED_161607",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_161903",
+      "category_name": "待核实：万家行业优选LOF",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "161903"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "161903"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "161903",
+          "name": "万家行业优选LOF",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 0.3723542264568436,
+          "r2": 0.053419054647713016,
+          "new_today": true,
+          "category": "UNCLASSIFIED_161903",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_162307",
+      "category_name": "待核实：海富通A100LOF",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "162307"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "162307"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "162307",
+          "name": "海富通A100LOF",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 0.03769095996472127,
+          "r2": 0.0045980790721483755,
+          "new_today": true,
+          "category": "UNCLASSIFIED_162307",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_163116",
+      "category_name": "待核实：申万电子LOF",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "163116"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "163116"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "163116",
+          "name": "申万电子LOF",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 0.8209598325595888,
+          "r2": 0.04879493258019618,
+          "new_today": true,
+          "category": "UNCLASSIFIED_163116",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_163407",
+      "category_name": "待核实：兴全沪深300LOF",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "163407"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "163407"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "163407",
+          "name": "兴全沪深300LOF",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 0.11123443712175352,
+          "r2": 0.03137080118716984,
+          "new_today": true,
+          "category": "UNCLASSIFIED_163407",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_165509",
+      "category_name": "待核实：中信保诚增强LOF",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "165509"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "165509"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "165509",
+          "name": "中信保诚增强LOF",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 0.04290235242592488,
+          "r2": 0.037971204994571406,
+          "new_today": true,
+          "category": "UNCLASSIFIED_165509",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_501079",
+      "category_name": "待核实：科创大成LOF",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "501079"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "501079"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "501079",
+          "name": "科创大成LOF",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 0.3785547409063468,
+          "r2": 0.052842301829785554,
+          "new_today": true,
+          "category": "UNCLASSIFIED_501079",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_501083",
+      "category_name": "待核实：科创银华LOF",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "501083"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "501083"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "501083",
+          "name": "科创银华LOF",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 0.6241028040494618,
+          "r2": 0.07214440360949204,
+          "new_today": true,
+          "category": "UNCLASSIFIED_501083",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_501200",
+      "category_name": "待核实：科创加银LOF",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "501200"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "501200"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "501200",
+          "name": "科创加银LOF",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 1.2750497704820183,
+          "r2": 0.08279407243770776,
+          "new_today": true,
+          "category": "UNCLASSIFIED_501200",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_502013",
+      "category_name": "待核实：一带一路LOF",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "502013"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "502013"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "502013",
+          "name": "一带一路LOF",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 0.154601530641161,
+          "r2": 0.0809598384544491,
+          "new_today": true,
+          "category": "UNCLASSIFIED_502013",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_506001",
+      "category_name": "待核实：万家科创板",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "506001"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "506001"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "506001",
+          "name": "万家科创板",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 0.28988235871254764,
+          "r2": 0.02840004064636681,
+          "new_today": true,
+          "category": "UNCLASSIFIED_506001",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_506003",
+      "category_name": "待核实：富国科创板",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "506003"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "506003"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "506003",
+          "name": "富国科创板",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 0.49466518896598055,
+          "r2": 0.051572241051607515,
+          "new_today": true,
+          "category": "UNCLASSIFIED_506003",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_506005",
+      "category_name": "待核实：科创板博时",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "506005"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "506005"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "506005",
+          "name": "科创板博时",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 1.5779423714874556,
+          "r2": 0.18167391228423202,
+          "new_today": true,
+          "category": "UNCLASSIFIED_506005",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_510010",
+      "category_name": "待核实：180治理ETF交银",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "510010"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "510010"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "510010",
+          "name": "180治理ETF交银",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 0.03435505975668196,
+          "r2": 0.03400499443183791,
+          "new_today": true,
+          "category": "UNCLASSIFIED_510010",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_510040",
+      "category_name": "待核实：上证180ETF鹏华",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "510040"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "510040"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "510040",
+          "name": "上证180ETF鹏华",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 0.13812221217450427,
+          "r2": 0.0394044286968005,
+          "new_today": true,
+          "category": "UNCLASSIFIED_510040",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_510180",
+      "category_name": "待核实：上证180ETF华安",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "510180"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "510180"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "510180",
+          "name": "上证180ETF华安",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 0.10823227373993283,
+          "r2": 0.04221522974754488,
+          "new_today": true,
+          "category": "UNCLASSIFIED_510180",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_510270",
+      "category_name": "待核实：国企ETF中银",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "510270"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "510270"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "510270",
+          "name": "国企ETF中银",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 0.07977678165685109,
+          "r2": 0.06590414089471142,
+          "new_today": true,
+          "category": "UNCLASSIFIED_510270",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_510670",
+      "category_name": "待核实：上证180ETF华夏",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "510670"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "510670"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "510670",
+          "name": "上证180ETF华夏",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 0.14180165357319963,
+          "r2": 0.04328657005265413,
+          "new_today": true,
+          "category": "UNCLASSIFIED_510670",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_512070",
+      "category_name": "待核实：证券保险ETF易方达",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "512070"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "512070"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "512070",
+          "name": "证券保险ETF易方达",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 0.21889785507614024,
+          "r2": 0.07944773635189961,
+          "new_today": true,
+          "category": "UNCLASSIFIED_512070",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_512150",
+      "category_name": "待核实：富时A50ETF汇安",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "512150"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "512150"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "512150",
+          "name": "富时A50ETF汇安",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 0.25448892455516825,
+          "r2": 0.08559155390124618,
+          "new_today": true,
+          "category": "UNCLASSIFIED_512150",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_512550",
+      "category_name": "待核实：富时A50ETF嘉实",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "512550"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "512550"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "512550",
+          "name": "富时A50ETF嘉实",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 0.2193953216211466,
+          "r2": 0.06377817725270818,
+          "new_today": true,
+          "category": "UNCLASSIFIED_512550",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_512760",
+      "category_name": "待核实：芯片ETF国泰",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "512760"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "512760"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "512760",
+          "name": "芯片ETF国泰",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 0.9340540450593926,
+          "r2": 0.06313646554042751,
+          "new_today": true,
+          "category": "UNCLASSIFIED_512760",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_515260",
+      "category_name": "待核实：电子ETF华宝",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "515260"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "515260"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "515260",
+          "name": "电子ETF华宝",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 0.8995053410414031,
+          "r2": 0.0637871831078558,
+          "new_today": true,
+          "category": "UNCLASSIFIED_515260",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_515320",
+      "category_name": "待核实：电子50ETF华安",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "515320"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "515320"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "515320",
+          "name": "电子50ETF华安",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 0.8811343458950209,
+          "r2": 0.06756073962352993,
+          "new_today": true,
+          "category": "UNCLASSIFIED_515320",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_515910",
+      "category_name": "待核实：质量ETF中金",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "515910"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "515910"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "515910",
+          "name": "质量ETF中金",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 0.186993703718783,
+          "r2": 0.02919801990899873,
+          "new_today": true,
+          "category": "UNCLASSIFIED_515910",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_516350",
+      "category_name": "待核实：芯片ETF易方达",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "516350"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "516350"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "516350",
+          "name": "芯片ETF易方达",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 1.0566296658367387,
+          "r2": 0.07214749819088717,
+          "new_today": true,
+          "category": "UNCLASSIFIED_516350",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_516640",
+      "category_name": "待核实：芯片ETF富国",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "516640"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "516640"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "516640",
+          "name": "芯片ETF富国",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 1.0716338041820692,
+          "r2": 0.07400208600513125,
+          "new_today": true,
+          "category": "UNCLASSIFIED_516640",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_516920",
+      "category_name": "待核实：芯片ETF汇添富",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "516920"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "516920"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "516920",
+          "name": "芯片ETF汇添富",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 1.0432843317095744,
+          "r2": 0.07133276761535812,
+          "new_today": true,
+          "category": "UNCLASSIFIED_516920",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_517850",
+      "category_name": "待核实：张江ETF汇添富",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "517850"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "517850"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "517850",
+          "name": "张江ETF汇添富",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 0.6786492760583178,
+          "r2": 0.06817674126666451,
+          "new_today": true,
+          "category": "UNCLASSIFIED_517850",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_517950",
+      "category_name": "待核实：沪深港科技50ETF交银",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "517950"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "517950"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "517950",
+          "name": "沪深港科技50ETF交银",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 0.624443052534382,
+          "r2": 0.08013248522546246,
+          "new_today": true,
+          "category": "UNCLASSIFIED_517950",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_530180",
+      "category_name": "待核实：上证180ETF易方达",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "530180"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "530180"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "530180",
+          "name": "上证180ETF易方达",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 0.14506674530064556,
+          "r2": 0.04495631145384571,
+          "new_today": true,
+          "category": "UNCLASSIFIED_530180",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_530300",
+      "category_name": "待核实：上证180ETF华泰柏瑞",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "530300"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "530300"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "530300",
+          "name": "上证180ETF华泰柏瑞",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 0.15330249932620132,
+          "r2": 0.05084906635043873,
+          "new_today": true,
+          "category": "UNCLASSIFIED_530300",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_530580",
+      "category_name": "待核实：上证180ETF南方",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "530580"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "530580"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "530580",
+          "name": "上证180ETF南方",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 0.16501921902597583,
+          "r2": 0.058356886251968776,
+          "new_today": true,
+          "category": "UNCLASSIFIED_530580",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_530680",
+      "category_name": "待核实：上证180ETF兴业",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "530680"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "530680"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "530680",
+          "name": "上证180ETF兴业",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 0.14232708415595696,
+          "r2": 0.04068968944216944,
+          "new_today": true,
+          "category": "UNCLASSIFIED_530680",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_530800",
+      "category_name": "待核实：上证180ETF银华",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "530800"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "530800"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "530800",
+          "name": "上证180ETF银华",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 0.15029961047940965,
+          "r2": 0.04400719108741924,
+          "new_today": true,
+          "category": "UNCLASSIFIED_530800",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_560300",
+      "category_name": "待核实：电信ETF汇添富",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "560300"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "560300"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "560300",
+          "name": "电信ETF汇添富",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 0.31291844033451155,
+          "r2": 0.07943700730395631,
+          "new_today": true,
+          "category": "UNCLASSIFIED_560300",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_560690",
+      "category_name": "待核实：电信ETF鹏华",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "560690"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "560690"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "560690",
+          "name": "电信ETF鹏华",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 0.2543640350903833,
+          "r2": 0.06703365936907957,
+          "new_today": true,
+          "category": "UNCLASSIFIED_560690",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_560780",
+      "category_name": "待核实：半导体设备ETF广发",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "560780"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "560780"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "560780",
+          "name": "半导体设备ETF广发",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 1.7016795262739093,
+          "r2": 0.1053256317735426,
+          "new_today": true,
+          "category": "UNCLASSIFIED_560780",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_560990",
+      "category_name": "待核实：科技先锋ETF中金",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "560990"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "560990"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "560990",
+          "name": "科技先锋ETF中金",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 0.4300397157238327,
+          "r2": 0.046463172573931066,
+          "new_today": true,
+          "category": "UNCLASSIFIED_560990",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_561000",
+      "category_name": "待核实：沪深300增强ETF华安",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "561000"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "561000"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "561000",
+          "name": "沪深300增强ETF华安",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 0.17006714040609494,
+          "r2": 0.046342050089872466,
+          "new_today": true,
+          "category": "UNCLASSIFIED_561000",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_561220",
+      "category_name": "待核实：数字经济ETF工银",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "561220"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "561220"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "561220",
+          "name": "数字经济ETF工银",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 1.1088159063937932,
+          "r2": 0.11084609960430614,
+          "new_today": true,
+          "category": "UNCLASSIFIED_561220",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_561300",
+      "category_name": "待核实：沪深300增强ETF国泰",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "561300"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "561300"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "561300",
+          "name": "沪深300增强ETF国泰",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 0.22489588055173226,
+          "r2": 0.05011152910551353,
+          "new_today": true,
+          "category": "UNCLASSIFIED_561300",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_561980",
+      "category_name": "待核实：半导体设备ETF招商",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "561980"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "561980"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "561980",
+          "name": "半导体设备ETF招商",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 2.5581873767161425,
+          "r2": 0.18455479050376278,
+          "new_today": true,
+          "category": "UNCLASSIFIED_561980",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_562590",
+      "category_name": "待核实：半导体设备ETF华夏",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "562590"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "562590"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "562590",
+          "name": "半导体设备ETF华夏",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 1.7040383238227692,
+          "r2": 0.10624959369201936,
+          "new_today": true,
+          "category": "UNCLASSIFIED_562590",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_563010",
+      "category_name": "待核实：电信ETF易方达",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "563010"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "563010"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "563010",
+          "name": "电信ETF易方达",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 0.2684514305214327,
+          "r2": 0.06754315688396273,
+          "new_today": true,
+          "category": "UNCLASSIFIED_563010",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_588170",
+      "category_name": "待核实：科创半导体ETF华夏",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "588170"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "588170"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "588170",
+          "name": "科创半导体ETF华夏",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 4.064026697259747,
+          "r2": 0.18067116299727304,
+          "new_today": true,
+          "category": "UNCLASSIFIED_588170",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_588200",
+      "category_name": "待核实：科创芯片ETF嘉实",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "588200"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "588200"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "588200",
+          "name": "科创芯片ETF嘉实",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 3.0835075636837717,
+          "r2": 0.1775060028589771,
+          "new_today": true,
+          "category": "UNCLASSIFIED_588200",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_588290",
+      "category_name": "待核实：科创芯片ETF华安",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "588290"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "588290"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "588290",
+          "name": "科创芯片ETF华安",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 3.01659614377919,
+          "r2": 0.17514861338481147,
+          "new_today": true,
+          "category": "UNCLASSIFIED_588290",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_588300",
+      "category_name": "待核实：科创创业50ETF招商",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "588300"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "588300"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "588300",
+          "name": "科创创业50ETF招商",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 1.2660712233256493,
+          "r2": 0.08367809280065863,
+          "new_today": true,
+          "category": "UNCLASSIFIED_588300",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_588310",
+      "category_name": "待核实：科创创业ETF方正富邦",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "588310"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "588310"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "588310",
+          "name": "科创创业ETF方正富邦",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 1.1420095805994768,
+          "r2": 0.07657380731229124,
+          "new_today": true,
+          "category": "UNCLASSIFIED_588310",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_588320",
+      "category_name": "待核实：双创50增强ETF广发",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "588320"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "588320"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "588320",
+          "name": "双创50增强ETF广发",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 0.815643477999106,
+          "r2": 0.04420241267494951,
+          "new_today": true,
+          "category": "UNCLASSIFIED_588320",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_588330",
+      "category_name": "待核实：双创50ETF华宝",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "588330"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "588330"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "588330",
+          "name": "双创50ETF华宝",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 1.3436332122330814,
+          "r2": 0.0868386657115322,
+          "new_today": true,
+          "category": "UNCLASSIFIED_588330",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_588350",
+      "category_name": "待核实：科创创业50ETF鹏扬",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "588350"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "588350"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "588350",
+          "name": "科创创业50ETF鹏扬",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 1.203261009263635,
+          "r2": 0.07903420673461514,
+          "new_today": true,
+          "category": "UNCLASSIFIED_588350",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_588360",
+      "category_name": "待核实：科创创业ETF国泰",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "588360"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "588360"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "588360",
+          "name": "科创创业ETF国泰",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 1.2641644181211742,
+          "r2": 0.08322906735086344,
+          "new_today": true,
+          "category": "UNCLASSIFIED_588360",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_588380",
+      "category_name": "待核实：科创创业ETF富国",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "588380"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "588380"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "588380",
+          "name": "科创创业ETF富国",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 1.296488099968852,
+          "r2": 0.08415272113971861,
+          "new_today": true,
+          "category": "UNCLASSIFIED_588380",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_588390",
+      "category_name": "待核实：科创创业ETF博时",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "588390"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "588390"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "588390",
+          "name": "科创创业ETF博时",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 1.2540267891063164,
+          "r2": 0.08542753134154069,
+          "new_today": true,
+          "category": "UNCLASSIFIED_588390",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_588400",
+      "category_name": "待核实：科创创业ETF嘉实",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "588400"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "588400"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "588400",
+          "name": "科创创业ETF嘉实",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 1.2121807636411432,
+          "r2": 0.07918488611446572,
+          "new_today": true,
+          "category": "UNCLASSIFIED_588400",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_588450",
+      "category_name": "待核实：科创50增强ETF招商",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "588450"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "588450"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "588450",
+          "name": "科创50增强ETF招商",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 2.547072903608515,
+          "r2": 0.15660728401090895,
+          "new_today": true,
+          "category": "UNCLASSIFIED_588450",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_588460",
+      "category_name": "待核实：科创50增强ETF鹏华",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "588460"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "588460"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "588460",
+          "name": "科创50增强ETF鹏华",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 1.4596883047125506,
+          "r2": 0.10390746493272152,
+          "new_today": true,
+          "category": "UNCLASSIFIED_588460",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_588660",
+      "category_name": "待核实：科创创业50ETF兴银",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "588660"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "588660"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "588660",
+          "name": "科创创业50ETF兴银",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 1.191934529975394,
+          "r2": 0.08081186011330799,
+          "new_today": true,
+          "category": "UNCLASSIFIED_588660",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_588710",
+      "category_name": "待核实：科创半导体设备ETF华泰柏瑞",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "588710"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "588710"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "588710",
+          "name": "科创半导体设备ETF华泰柏瑞",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 4.567124181074536,
+          "r2": 0.19009129183672113,
+          "new_today": true,
+          "category": "UNCLASSIFIED_588710",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_588750",
+      "category_name": "待核实：科创芯片ETF汇添富",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "588750"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "588750"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "588750",
+          "name": "科创芯片ETF汇添富",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 3.0378093494071274,
+          "r2": 0.17500880204131763,
+          "new_today": true,
+          "category": "UNCLASSIFIED_588750",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_588810",
+      "category_name": "待核实：科创芯片ETF富国",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "588810"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "588810"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "588810",
+          "name": "科创芯片ETF富国",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 3.0156659268126127,
+          "r2": 0.17537208786835756,
+          "new_today": true,
+          "category": "UNCLASSIFIED_588810",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_588890",
+      "category_name": "待核实：科创芯片ETF南方",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "588890"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "588890"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "588890",
+          "name": "科创芯片ETF南方",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 2.9874629809442834,
+          "r2": 0.17006045381479273,
+          "new_today": true,
+          "category": "UNCLASSIFIED_588890",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_588920",
+      "category_name": "待核实：科创芯片ETF鹏华",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "588920"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "588920"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "588920",
+          "name": "科创芯片ETF鹏华",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 2.9822791970318345,
+          "r2": 0.17745824445737046,
+          "new_today": true,
+          "category": "UNCLASSIFIED_588920",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_588990",
+      "category_name": "待核实：科创芯片ETF博时",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "588990"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "588990"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "588990",
+          "name": "科创芯片ETF博时",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 2.993758752225351,
+          "r2": 0.17274182458545928,
+          "new_today": true,
+          "category": "UNCLASSIFIED_588990",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_589020",
+      "category_name": "待核实：科创半导体设备ETF鹏华",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "589020"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "589020"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "589020",
+          "name": "科创半导体设备ETF鹏华",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 4.309034500341017,
+          "r2": 0.18847289870462225,
+          "new_today": true,
+          "category": "UNCLASSIFIED_589020",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_589100",
+      "category_name": "待核实：科创芯片ETF国泰",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "589100"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "589100"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "589100",
+          "name": "科创芯片ETF国泰",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 2.9645421119066233,
+          "r2": 0.17066071652235826,
+          "new_today": true,
+          "category": "UNCLASSIFIED_589100",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_589130",
+      "category_name": "待核实：科创芯片ETF易方达",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "589130"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "589130"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "589130",
+          "name": "科创芯片ETF易方达",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 2.9476081836183496,
+          "r2": 0.17149782761134424,
+          "new_today": true,
+          "category": "UNCLASSIFIED_589130",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_589160",
+      "category_name": "待核实：科创芯片ETF广发",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "589160"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "589160"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "589160",
+          "name": "科创芯片ETF广发",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 2.9750723769161525,
+          "r2": 0.17220158416139975,
+          "new_today": true,
+          "category": "UNCLASSIFIED_589160",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_589190",
+      "category_name": "待核实：科创芯片ETF华宝",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-01",
+      "category_onset_symbols": [
+        "589190"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "symbols": [
+            "589190"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "589190",
+          "name": "科创芯片ETF华宝",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-01",
+          "cross_date": "2026-11-30",
+          "annual": 3.065571316443708,
+          "r2": 0.18192358911967643,
+          "new_today": true,
+          "category": "UNCLASSIFIED_589190",
           "classification_rule": "unclassified",
           "needs_review": true
         }
@@ -146,9 +4121,9 @@
           ]
         }
       ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-11-30",
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
       "ols_top1": null,
-      "new_today_count": 1,
+      "new_today_count": 0,
       "needs_review": true,
       "members": [
         {
@@ -159,9 +4134,9 @@
           ],
           "first_qualified_date": "2026-11-30",
           "cross_date": "2026-11-27",
-          "annual": 0.21499290376561397,
-          "r2": 0.14232198340964586,
-          "new_today": true,
+          "annual": 0.2766880801999214,
+          "r2": 0.22133427643863746,
+          "new_today": false,
           "category": "UNCLASSIFIED_502048",
           "classification_rule": "unclassified",
           "needs_review": true
@@ -186,9 +4161,9 @@
           ]
         }
       ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-11-30",
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
       "ols_top1": null,
-      "new_today_count": 1,
+      "new_today_count": 0,
       "needs_review": true,
       "members": [
         {
@@ -199,9 +4174,9 @@
           ],
           "first_qualified_date": "2026-11-30",
           "cross_date": "2026-11-27",
-          "annual": 1.4503313264764457,
-          "r2": 0.10722213072307862,
-          "new_today": true,
+          "annual": 2.127236891891602,
+          "r2": 0.17884072568767717,
+          "new_today": false,
           "category": "UNCLASSIFIED_506008",
           "classification_rule": "unclassified",
           "needs_review": true
@@ -226,9 +4201,9 @@
           ]
         }
       ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-11-30",
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
       "ols_top1": null,
-      "new_today_count": 1,
+      "new_today_count": 0,
       "needs_review": true,
       "members": [
         {
@@ -239,9 +4214,9 @@
           ],
           "first_qualified_date": "2026-11-30",
           "cross_date": "2026-11-27",
-          "annual": 0.29745236403727526,
-          "r2": 0.1632714126156879,
-          "new_today": true,
+          "annual": 0.34829184918813727,
+          "r2": 0.22537613344012397,
+          "new_today": false,
           "category": "UNCLASSIFIED_510020",
           "classification_rule": "unclassified",
           "needs_review": true
@@ -266,9 +4241,9 @@
           ]
         }
       ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-11-30",
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
       "ols_top1": null,
-      "new_today_count": 1,
+      "new_today_count": 0,
       "needs_review": true,
       "members": [
         {
@@ -279,9 +4254,9 @@
           ],
           "first_qualified_date": "2026-11-30",
           "cross_date": "2026-11-27",
-          "annual": 0.2025452553746716,
-          "r2": 0.15472497425608334,
-          "new_today": true,
+          "annual": 0.2699155481445781,
+          "r2": 0.247688808903185,
+          "new_today": false,
           "category": "UNCLASSIFIED_510050",
           "classification_rule": "unclassified",
           "needs_review": true
@@ -306,9 +4281,9 @@
           ]
         }
       ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-11-30",
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
       "ols_top1": null,
-      "new_today_count": 1,
+      "new_today_count": 0,
       "needs_review": true,
       "members": [
         {
@@ -319,9 +4294,9 @@
           ],
           "first_qualified_date": "2026-11-30",
           "cross_date": "2026-11-27",
-          "annual": 0.24189733321912077,
-          "r2": 0.17026969556548943,
-          "new_today": true,
+          "annual": 0.32261421693065806,
+          "r2": 0.26655084937093276,
+          "new_today": false,
           "category": "UNCLASSIFIED_510100",
           "classification_rule": "unclassified",
           "needs_review": true
@@ -346,9 +4321,9 @@
           ]
         }
       ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-11-30",
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
       "ols_top1": null,
-      "new_today_count": 1,
+      "new_today_count": 0,
       "needs_review": true,
       "members": [
         {
@@ -359,9 +4334,9 @@
           ],
           "first_qualified_date": "2026-11-30",
           "cross_date": "2026-11-27",
-          "annual": 0.2803393358692807,
-          "r2": 0.20353155158790237,
-          "new_today": true,
+          "annual": 0.36126006703595603,
+          "r2": 0.3000381505214669,
+          "new_today": false,
           "category": "UNCLASSIFIED_510190",
           "classification_rule": "unclassified",
           "needs_review": true
@@ -386,9 +4361,9 @@
           ]
         }
       ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-11-30",
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
       "ols_top1": null,
-      "new_today_count": 1,
+      "new_today_count": 0,
       "needs_review": true,
       "members": [
         {
@@ -399,9 +4374,9 @@
           ],
           "first_qualified_date": "2026-11-30",
           "cross_date": "2026-11-27",
-          "annual": 0.2605021561106322,
-          "r2": 0.18297267647353543,
-          "new_today": true,
+          "annual": 0.3688052416860741,
+          "r2": 0.29519298682505946,
+          "new_today": false,
           "category": "UNCLASSIFIED_510600",
           "classification_rule": "unclassified",
           "needs_review": true
@@ -426,9 +4401,9 @@
           ]
         }
       ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-11-30",
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
       "ols_top1": null,
-      "new_today_count": 1,
+      "new_today_count": 0,
       "needs_review": true,
       "members": [
         {
@@ -439,9 +4414,9 @@
           ],
           "first_qualified_date": "2026-11-30",
           "cross_date": "2026-11-27",
-          "annual": 0.2766010042616285,
-          "r2": 0.1961340829473146,
-          "new_today": true,
+          "annual": 0.36117283388544763,
+          "r2": 0.294045298121944,
+          "new_today": false,
           "category": "UNCLASSIFIED_510680",
           "classification_rule": "unclassified",
           "needs_review": true
@@ -466,9 +4441,9 @@
           ]
         }
       ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-11-30",
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
       "ols_top1": null,
-      "new_today_count": 1,
+      "new_today_count": 0,
       "needs_review": true,
       "members": [
         {
@@ -479,9 +4454,9 @@
           ],
           "first_qualified_date": "2026-11-30",
           "cross_date": "2026-11-27",
-          "annual": 0.2870305001205644,
-          "r2": 0.18357542888504674,
-          "new_today": true,
+          "annual": 0.3858361986476262,
+          "r2": 0.28371774626204094,
+          "new_today": false,
           "category": "UNCLASSIFIED_510710",
           "classification_rule": "unclassified",
           "needs_review": true
@@ -506,9 +4481,9 @@
           ]
         }
       ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-11-30",
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
       "ols_top1": null,
-      "new_today_count": 1,
+      "new_today_count": 0,
       "needs_review": true,
       "members": [
         {
@@ -519,9 +4494,9 @@
           ],
           "first_qualified_date": "2026-11-30",
           "cross_date": "2026-11-27",
-          "annual": 0.2809890083851181,
-          "r2": 0.18654230663684934,
-          "new_today": true,
+          "annual": 0.37509630438134045,
+          "r2": 0.28660612819135267,
+          "new_today": false,
           "category": "UNCLASSIFIED_510800",
           "classification_rule": "unclassified",
           "needs_review": true
@@ -546,9 +4521,9 @@
           ]
         }
       ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-11-30",
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
       "ols_top1": null,
-      "new_today_count": 1,
+      "new_today_count": 0,
       "needs_review": true,
       "members": [
         {
@@ -559,9 +4534,9 @@
           ],
           "first_qualified_date": "2026-11-30",
           "cross_date": "2026-11-27",
-          "annual": 0.2810906079900277,
-          "r2": 0.16790115769005287,
-          "new_today": true,
+          "annual": 0.36815194407637875,
+          "r2": 0.2588838012944883,
+          "new_today": false,
           "category": "UNCLASSIFIED_510850",
           "classification_rule": "unclassified",
           "needs_review": true
@@ -586,9 +4561,9 @@
           ]
         }
       ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-11-30",
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
       "ols_top1": null,
-      "new_today_count": 1,
+      "new_today_count": 0,
       "needs_review": true,
       "members": [
         {
@@ -599,9 +4574,9 @@
           ],
           "first_qualified_date": "2026-11-30",
           "cross_date": "2026-11-27",
-          "annual": 0.26566162617302336,
-          "r2": 0.18101900840676877,
-          "new_today": true,
+          "annual": 0.35677552493569586,
+          "r2": 0.2816524082654541,
+          "new_today": false,
           "category": "UNCLASSIFIED_510950",
           "classification_rule": "unclassified",
           "needs_review": true
@@ -626,9 +4601,9 @@
           ]
         }
       ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-11-30",
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
       "ols_top1": null,
-      "new_today_count": 1,
+      "new_today_count": 0,
       "needs_review": true,
       "members": [
         {
@@ -639,9 +4614,9 @@
           ],
           "first_qualified_date": "2026-11-30",
           "cross_date": "2026-11-27",
-          "annual": 0.27085544418563545,
-          "r2": 0.16943973884622587,
-          "new_today": true,
+          "annual": 0.36789261779834304,
+          "r2": 0.268512933529258,
+          "new_today": false,
           "category": "UNCLASSIFIED_530000",
           "classification_rule": "unclassified",
           "needs_review": true
@@ -666,9 +4641,9 @@
           ]
         }
       ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-11-30",
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
       "ols_top1": null,
-      "new_today_count": 1,
+      "new_today_count": 0,
       "needs_review": true,
       "members": [
         {
@@ -679,9 +4654,9 @@
           ],
           "first_qualified_date": "2026-11-30",
           "cross_date": "2026-11-27",
-          "annual": 0.2501893890487479,
-          "r2": 0.17157400850071913,
-          "new_today": true,
+          "annual": 0.3528206677003265,
+          "r2": 0.27937050247174555,
+          "new_today": false,
           "category": "UNCLASSIFIED_530050",
           "classification_rule": "unclassified",
           "needs_review": true
@@ -706,9 +4681,9 @@
           ]
         }
       ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-11-30",
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
       "ols_top1": null,
-      "new_today_count": 1,
+      "new_today_count": 0,
       "needs_review": true,
       "members": [
         {
@@ -719,9 +4694,9 @@
           ],
           "first_qualified_date": "2026-11-30",
           "cross_date": "2026-11-27",
-          "annual": 1.3458836605928957,
-          "r2": 0.09590091815923685,
-          "new_today": true,
+          "annual": 2.540698198625212,
+          "r2": 0.1972678504352373,
+          "new_today": false,
           "category": "UNCLASSIFIED_588000",
           "classification_rule": "unclassified",
           "needs_review": true
@@ -746,9 +4721,9 @@
           ]
         }
       ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-11-30",
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
       "ols_top1": null,
-      "new_today_count": 1,
+      "new_today_count": 0,
       "needs_review": true,
       "members": [
         {
@@ -759,9 +4734,9 @@
           ],
           "first_qualified_date": "2026-11-30",
           "cross_date": "2026-11-27",
-          "annual": 1.3706242279620144,
-          "r2": 0.09661849548406842,
-          "new_today": true,
+          "annual": 2.5441444415513828,
+          "r2": 0.1960156529504089,
+          "new_today": false,
           "category": "UNCLASSIFIED_588040",
           "classification_rule": "unclassified",
           "needs_review": true
@@ -786,9 +4761,9 @@
           ]
         }
       ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-11-30",
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
       "ols_top1": null,
-      "new_today_count": 1,
+      "new_today_count": 0,
       "needs_review": true,
       "members": [
         {
@@ -799,9 +4774,9 @@
           ],
           "first_qualified_date": "2026-11-30",
           "cross_date": "2026-11-27",
-          "annual": 1.3952974667711602,
-          "r2": 0.09834622273606819,
-          "new_today": true,
+          "annual": 2.581624406955453,
+          "r2": 0.19810983240589064,
+          "new_today": false,
           "category": "UNCLASSIFIED_588050",
           "classification_rule": "unclassified",
           "needs_review": true
@@ -826,9 +4801,9 @@
           ]
         }
       ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-11-30",
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
       "ols_top1": null,
-      "new_today_count": 1,
+      "new_today_count": 0,
       "needs_review": true,
       "members": [
         {
@@ -839,9 +4814,9 @@
           ],
           "first_qualified_date": "2026-11-30",
           "cross_date": "2026-11-27",
-          "annual": 1.3280240256254574,
-          "r2": 0.0927178948365387,
-          "new_today": true,
+          "annual": 2.515658162538761,
+          "r2": 0.19271523519325018,
+          "new_today": false,
           "category": "UNCLASSIFIED_588060",
           "classification_rule": "unclassified",
           "needs_review": true
@@ -866,9 +4841,9 @@
           ]
         }
       ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-11-30",
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
       "ols_top1": null,
-      "new_today_count": 1,
+      "new_today_count": 0,
       "needs_review": true,
       "members": [
         {
@@ -879,9 +4854,9 @@
           ],
           "first_qualified_date": "2026-11-30",
           "cross_date": "2026-11-27",
-          "annual": 1.3055227035834296,
-          "r2": 0.09099717602420254,
-          "new_today": true,
+          "annual": 2.468283460556827,
+          "r2": 0.18999564513919498,
+          "new_today": false,
           "category": "UNCLASSIFIED_588080",
           "classification_rule": "unclassified",
           "needs_review": true
@@ -906,9 +4881,9 @@
           ]
         }
       ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-11-30",
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
       "ols_top1": null,
-      "new_today_count": 1,
+      "new_today_count": 0,
       "needs_review": true,
       "members": [
         {
@@ -919,9 +4894,9 @@
           ],
           "first_qualified_date": "2026-11-30",
           "cross_date": "2026-11-27",
-          "annual": 1.3696192569184644,
-          "r2": 0.09544105617919707,
-          "new_today": true,
+          "annual": 2.537961917656111,
+          "r2": 0.1938826508267415,
+          "new_today": false,
           "category": "UNCLASSIFIED_588090",
           "classification_rule": "unclassified",
           "needs_review": true
@@ -946,9 +4921,9 @@
           ]
         }
       ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-11-30",
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
       "ols_top1": null,
-      "new_today_count": 1,
+      "new_today_count": 0,
       "needs_review": true,
       "members": [
         {
@@ -959,9 +4934,9 @@
           ],
           "first_qualified_date": "2026-11-30",
           "cross_date": "2026-11-27",
-          "annual": 1.471289605942666,
-          "r2": 0.08732475953078667,
-          "new_today": true,
+          "annual": 2.8031198735168537,
+          "r2": 0.18215564102625426,
+          "new_today": false,
           "category": "UNCLASSIFIED_588100",
           "classification_rule": "unclassified",
           "needs_review": true
@@ -986,9 +4961,9 @@
           ]
         }
       ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-11-30",
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
       "ols_top1": null,
-      "new_today_count": 1,
+      "new_today_count": 0,
       "needs_review": true,
       "members": [
         {
@@ -999,9 +4974,9 @@
           ],
           "first_qualified_date": "2026-11-30",
           "cross_date": "2026-11-27",
-          "annual": 1.4289647668367502,
-          "r2": 0.09614731256842246,
-          "new_today": true,
+          "annual": 2.719252762063639,
+          "r2": 0.19722793952074924,
+          "new_today": false,
           "category": "UNCLASSIFIED_588150",
           "classification_rule": "unclassified",
           "needs_review": true
@@ -1026,9 +5001,9 @@
           ]
         }
       ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-11-30",
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
       "ols_top1": null,
-      "new_today_count": 1,
+      "new_today_count": 0,
       "needs_review": true,
       "members": [
         {
@@ -1039,9 +5014,9 @@
           ],
           "first_qualified_date": "2026-11-30",
           "cross_date": "2026-11-27",
-          "annual": 1.3969609183994236,
-          "r2": 0.09651914550008056,
-          "new_today": true,
+          "annual": 2.587441121583971,
+          "r2": 0.19534922777004549,
+          "new_today": false,
           "category": "UNCLASSIFIED_588180",
           "classification_rule": "unclassified",
           "needs_review": true
@@ -1066,9 +5041,9 @@
           ]
         }
       ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-11-30",
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
       "ols_top1": null,
-      "new_today_count": 1,
+      "new_today_count": 0,
       "needs_review": true,
       "members": [
         {
@@ -1079,9 +5054,9 @@
           ],
           "first_qualified_date": "2026-11-30",
           "cross_date": "2026-11-27",
-          "annual": 1.5782855657175894,
-          "r2": 0.09563566828704118,
-          "new_today": true,
+          "annual": 2.979507437084333,
+          "r2": 0.193343456699127,
+          "new_today": false,
           "category": "UNCLASSIFIED_588260",
           "classification_rule": "unclassified",
           "needs_review": true
@@ -1106,9 +5081,9 @@
           ]
         }
       ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-11-30",
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
       "ols_top1": null,
-      "new_today_count": 1,
+      "new_today_count": 0,
       "needs_review": true,
       "members": [
         {
@@ -1119,9 +5094,9 @@
           ],
           "first_qualified_date": "2026-11-30",
           "cross_date": "2026-11-27",
-          "annual": 1.3784095501706237,
-          "r2": 0.09783842572476864,
-          "new_today": true,
+          "annual": 2.561770022121047,
+          "r2": 0.19830368016578148,
+          "new_today": false,
           "category": "UNCLASSIFIED_588280",
           "classification_rule": "unclassified",
           "needs_review": true
@@ -1146,9 +5121,9 @@
           ]
         }
       ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-11-30",
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
       "ols_top1": null,
-      "new_today_count": 1,
+      "new_today_count": 0,
       "needs_review": true,
       "members": [
         {
@@ -1159,9 +5134,9 @@
           ],
           "first_qualified_date": "2026-11-30",
           "cross_date": "2026-11-27",
-          "annual": 1.1895524021879806,
-          "r2": 0.07473979374602124,
-          "new_today": true,
+          "annual": 2.125921073820336,
+          "r2": 0.15677779897100164,
+          "new_today": false,
           "category": "UNCLASSIFIED_588370",
           "classification_rule": "unclassified",
           "needs_review": true
@@ -1186,9 +5161,9 @@
           ]
         }
       ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-11-30",
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
       "ols_top1": null,
-      "new_today_count": 1,
+      "new_today_count": 0,
       "needs_review": true,
       "members": [
         {
@@ -1199,9 +5174,9 @@
           ],
           "first_qualified_date": "2026-11-30",
           "cross_date": "2026-11-27",
-          "annual": 1.3468942381609992,
-          "r2": 0.09630902552921905,
-          "new_today": true,
+          "annual": 2.4688588080124063,
+          "r2": 0.1942217206705389,
+          "new_today": false,
           "category": "UNCLASSIFIED_588720",
           "classification_rule": "unclassified",
           "needs_review": true
@@ -1226,9 +5201,9 @@
           ]
         }
       ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-11-30",
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
       "ols_top1": null,
-      "new_today_count": 1,
+      "new_today_count": 0,
       "needs_review": true,
       "members": [
         {
@@ -1239,9 +5214,9 @@
           ],
           "first_qualified_date": "2026-11-30",
           "cross_date": "2026-11-27",
-          "annual": 1.5162929339270046,
-          "r2": 0.09106728929366059,
-          "new_today": true,
+          "annual": 2.930320744994448,
+          "r2": 0.1894203689985594,
+          "new_today": false,
           "category": "UNCLASSIFIED_588770",
           "classification_rule": "unclassified",
           "needs_review": true
@@ -1266,9 +5241,9 @@
           ]
         }
       ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-11-30",
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
       "ols_top1": null,
-      "new_today_count": 1,
+      "new_today_count": 0,
       "needs_review": true,
       "members": [
         {
@@ -1279,9 +5254,9 @@
           ],
           "first_qualified_date": "2026-11-30",
           "cross_date": "2026-11-27",
-          "annual": 1.614401048846673,
-          "r2": 0.10719179401246126,
-          "new_today": true,
+          "annual": 2.791665081866743,
+          "r2": 0.20042640987471294,
+          "new_today": false,
           "category": "UNCLASSIFIED_588840",
           "classification_rule": "unclassified",
           "needs_review": true
@@ -1306,9 +5281,9 @@
           ]
         }
       ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-11-30",
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
       "ols_top1": null,
-      "new_today_count": 1,
+      "new_today_count": 0,
       "needs_review": true,
       "members": [
         {
@@ -1319,9 +5294,9 @@
           ],
           "first_qualified_date": "2026-11-30",
           "cross_date": "2026-11-27",
-          "annual": 1.5069182692328829,
-          "r2": 0.10395575448850747,
-          "new_today": true,
+          "annual": 2.720322475011178,
+          "r2": 0.20225964229186022,
+          "new_today": false,
           "category": "UNCLASSIFIED_588870",
           "classification_rule": "unclassified",
           "needs_review": true
@@ -1346,9 +5321,9 @@
           ]
         }
       ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-11-30",
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
       "ols_top1": null,
-      "new_today_count": 1,
+      "new_today_count": 0,
       "needs_review": true,
       "members": [
         {
@@ -1359,9 +5334,9 @@
           ],
           "first_qualified_date": "2026-11-30",
           "cross_date": "2026-11-27",
-          "annual": 1.4287322450055377,
-          "r2": 0.0974043553130095,
-          "new_today": true,
+          "annual": 2.6132897868620693,
+          "r2": 0.194504641183891,
+          "new_today": false,
           "category": "UNCLASSIFIED_588940",
           "classification_rule": "unclassified",
           "needs_review": true
@@ -1386,9 +5361,9 @@
           ]
         }
       ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-11-30",
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
       "ols_top1": null,
-      "new_today_count": 1,
+      "new_today_count": 0,
       "needs_review": true,
       "members": [
         {
@@ -1399,9 +5374,9 @@
           ],
           "first_qualified_date": "2026-11-30",
           "cross_date": "2026-11-27",
-          "annual": 1.4014270799564388,
-          "r2": 0.09711139423678261,
-          "new_today": true,
+          "annual": 2.5401598920261925,
+          "r2": 0.19336819096663316,
+          "new_today": false,
           "category": "UNCLASSIFIED_588950",
           "classification_rule": "unclassified",
           "needs_review": true
@@ -1426,9 +5401,9 @@
           ]
         }
       ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-11-30",
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
       "ols_top1": null,
-      "new_today_count": 1,
+      "new_today_count": 0,
       "needs_review": true,
       "members": [
         {
@@ -1439,9 +5414,9 @@
           ],
           "first_qualified_date": "2026-11-30",
           "cross_date": "2026-11-27",
-          "annual": 1.4920769511487113,
-          "r2": 0.10437639338820137,
-          "new_today": true,
+          "annual": 2.6548639319899503,
+          "r2": 0.2015197696289921,
+          "new_today": false,
           "category": "UNCLASSIFIED_589150",
           "classification_rule": "unclassified",
           "needs_review": true
@@ -1466,9 +5441,9 @@
           ]
         }
       ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-11-30",
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
       "ols_top1": null,
-      "new_today_count": 1,
+      "new_today_count": 0,
       "needs_review": true,
       "members": [
         {
@@ -1479,9 +5454,9 @@
           ],
           "first_qualified_date": "2026-11-30",
           "cross_date": "2026-11-27",
-          "annual": 1.4914500162697588,
-          "r2": 0.10131567540258224,
-          "new_today": true,
+          "annual": 2.6541045143889312,
+          "r2": 0.19672479778684515,
+          "new_today": false,
           "category": "UNCLASSIFIED_589360",
           "classification_rule": "unclassified",
           "needs_review": true
@@ -1506,9 +5481,9 @@
           ]
         }
       ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-11-30",
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-01",
       "ols_top1": null,
-      "new_today_count": 1,
+      "new_today_count": 0,
       "needs_review": true,
       "members": [
         {
@@ -1519,9 +5494,9 @@
           ],
           "first_qualified_date": "2026-11-30",
           "cross_date": "2026-11-27",
-          "annual": 1.3929290290940224,
-          "r2": 0.09936070281792908,
-          "new_today": true,
+          "annual": 2.5307893927533875,
+          "r2": 0.19765011030753277,
+          "new_today": false,
           "category": "UNCLASSIFIED_589850",
           "classification_rule": "unclassified",
           "needs_review": true
