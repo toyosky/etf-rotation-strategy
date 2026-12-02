@@ -4,7 +4,7 @@
   "pricing": "Tencent HFQ daily bars",
   "cost_per_side": 0.0006,
   "execution_model": "signal at close; execute next trading-day open; settled return measured to following trading-day open; latest execution day also marked to latest close",
-  "generated_from_market_data_through": "2026-12-01",
+  "generated_from_market_data_through": "2026-12-02",
   "backtest_reference": {
     "period": "2015-01-26 → 2026-09-15",
     "baseline": {
@@ -27,7 +27,7 @@
     }
   },
   "latest": {
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "target": "511220",
     "target_name": "城投债/现金",
     "model_target": "511220",
@@ -41,93 +41,93 @@
     "premium_limit": null,
     "decision": "VOID_HOLD_ROUTED",
     "quadrant": "DEFENSIVE_VOID",
-    "breadth_pct": 28.571428571428573,
-    "gap_percentile": 30.158730158730158,
+    "breadth_pct": 42.857142857142854,
+    "gap_percentile": 8.73015873015873,
     "target_score": 0.0,
     "cash_score": 0.0,
     "carrier_score": 0.0,
-    "completed_through": "2026-12-01",
-    "performance_signal_through": "2026-11-27",
+    "completed_through": "2026-12-02",
+    "performance_signal_through": "2026-11-30",
     "raw_top1": "164824",
     "raw_top1_name": "印度",
-    "raw_top1_score": 0.9557402291376896,
+    "raw_top1_score": 0.724930392573434,
     "raw_top1_qualifies_cash": true,
-    "v1_target": "159985",
-    "v1_target_name": "豆粕",
+    "v1_target": "164824",
+    "v1_target_name": "印度",
     "simulation_disclaimer": "Model NAV may include hypothetical fills without dated premium clearance; not actual performance."
   },
   "summary": {
     "baseline": {
-      "total_return": -0.07709466785839447,
+      "total_return": -0.07518783865975465,
       "mdd": -0.15853091626752192,
-      "sessions": 49,
+      "sessions": 50,
       "switches": 5,
       "turnover_sides": 10
     },
     "original": {
-      "total_return": -0.17612092232284082,
+      "total_return": -0.17428600232801417,
       "mdd": -0.2158318647556765,
-      "sessions": 49,
+      "sessions": 50,
       "switches": 13,
       "turnover_sides": 26
     },
     "freeze_cash": {
-      "total_return": -0.08093554685724613,
+      "total_return": -0.0790366533590171,
       "mdd": -0.15853091626752158,
-      "sessions": 49,
+      "sessions": 50,
       "switches": 5,
       "turnover_sides": 10
     }
   },
   "mark_to_market": {
     "baseline": {
-      "valuation_date": "2026-12-01",
+      "valuation_date": "2026-12-02",
       "available": true,
-      "signal_date": "2026-11-30",
-      "execution_date": "2026-12-01",
+      "signal_date": "2026-12-01",
+      "execution_date": "2026-12-02",
       "target": "511220",
       "target_name": "城投债/现金",
       "decision": "VOID_HOLD_ROUTED",
       "sides": 0,
-      "open": 1.452,
+      "open": 1.455,
       "close": 1.455,
-      "gross_return": 0.0020661157024794985,
-      "provisional_return": 0.0020661157024794985,
-      "official_nav": 0.9229053321416055,
+      "gross_return": 0.0,
+      "provisional_return": 0.0,
+      "official_nav": 0.9248121613402454,
       "mtm_nav": 0.9248121613402454,
       "mtm_total_return": -0.07518783865975465
     },
     "original": {
-      "valuation_date": "2026-12-01",
+      "valuation_date": "2026-12-02",
       "available": true,
-      "signal_date": "2026-11-30",
-      "execution_date": "2026-12-01",
-      "target": "512800",
-      "target_name": "银行",
+      "signal_date": "2026-12-01",
+      "execution_date": "2026-12-02",
+      "target": "159985",
+      "target_name": "豆粕",
       "decision": "BASE",
-      "sides": 0,
-      "open": 1.796,
-      "close": 1.808,
-      "gross_return": 0.006681514476614803,
-      "provisional_return": 0.006681514476614803,
-      "official_nav": 0.8238790776771592,
-      "mtm_nav": 0.8293838376616391,
-      "mtm_total_return": -0.17061616233836085
+      "sides": 2,
+      "open": 2.283,
+      "close": 2.289,
+      "gross_return": 0.0026281208935612366,
+      "provisional_return": 0.0014249671484889426,
+      "official_nav": 0.8257139976719858,
+      "mtm_nav": 0.8268906129927159,
+      "mtm_total_return": -0.17310938700728407
     },
     "freeze_cash": {
-      "valuation_date": "2026-12-01",
+      "valuation_date": "2026-12-02",
       "available": true,
-      "signal_date": "2026-11-30",
-      "execution_date": "2026-12-01",
+      "signal_date": "2026-12-01",
+      "execution_date": "2026-12-02",
       "target": "511220",
       "target_name": "城投债/现金",
       "decision": "VOID_HOLD_ROUTED",
       "sides": 0,
-      "open": 1.452,
+      "open": 1.455,
       "close": 1.455,
-      "gross_return": 0.0020661157024794985,
-      "provisional_return": 0.0020661157024794985,
-      "official_nav": 0.9190644531427539,
+      "gross_return": 0.0,
+      "provisional_return": 0.0,
+      "official_nav": 0.9209633466409829,
       "mtm_nav": 0.9209633466409829,
       "mtm_total_return": -0.0790366533590171
     }
@@ -815,6 +815,20 @@
         "daily_return": 0.003455425017277136,
         "nav": 0.9229053321416055,
         "drawdown": -0.14570305472416267,
+        "status": "settled",
+        "execution_status": "MODEL",
+        "execution_filter": null,
+        "model_target": "511220"
+      },
+      {
+        "signal_date": "2026-11-30",
+        "execution_date": "2026-12-01",
+        "valuation_date": "2026-12-02",
+        "target": "511220",
+        "target_name": "城投债/现金",
+        "daily_return": 0.0020661157024794985,
+        "nav": 0.9248121613402454,
+        "drawdown": -0.14393797839094802,
         "status": "settled",
         "execution_status": "MODEL",
         "execution_filter": null,
@@ -1507,6 +1521,20 @@
         "execution_status": "MODEL",
         "execution_filter": null,
         "model_target": "512800"
+      },
+      {
+        "signal_date": "2026-11-30",
+        "execution_date": "2026-12-01",
+        "valuation_date": "2026-12-02",
+        "target": "512800",
+        "target_name": "银行",
+        "daily_return": 0.00222717149220486,
+        "nav": 0.8257139976719858,
+        "drawdown": -0.20134040284172094,
+        "status": "settled",
+        "execution_status": "MODEL",
+        "execution_filter": null,
+        "model_target": "512800"
       }
     ],
     "freeze_cash": [
@@ -2195,6 +2223,20 @@
         "execution_status": "MODEL",
         "execution_filter": null,
         "model_target": "511220"
+      },
+      {
+        "signal_date": "2026-11-30",
+        "execution_date": "2026-12-01",
+        "valuation_date": "2026-12-02",
+        "target": "511220",
+        "target_name": "城投债/现金",
+        "daily_return": 0.0020661157024794985,
+        "nav": 0.9209633466409829,
+        "drawdown": -0.14393797839094769,
+        "status": "settled",
+        "execution_status": "MODEL",
+        "execution_filter": null,
+        "model_target": "511220"
       }
     ]
   },
@@ -2439,10 +2481,21 @@
       },
       {
         "signal_date": "2026-12-01",
-        "execution_date": "next trading day",
+        "execution_date": "2026-12-02",
         "from": "512800",
         "to": "159985",
         "to_name": "豆粕",
+        "decision": "BASE",
+        "execution_status": "MODEL",
+        "execution_filter": null,
+        "note": null
+      },
+      {
+        "signal_date": "2026-12-02",
+        "execution_date": "next trading day",
+        "from": "159985",
+        "to": "164824",
+        "to_name": "印度",
         "decision": "BASE",
         "execution_status": "MODEL",
         "execution_filter": null,
@@ -2896,16 +2949,23 @@
       },
       {
         "date": "2026-12-01",
-        "nav": 0.9270471464019852,
-        "daily_return": -0.005324813631522818,
-        "drawdown": -0.08341511285574088,
+        "nav": 0.9275434243176178,
+        "daily_return": -0.004792332268370503,
+        "drawdown": -0.08292443572129538,
+        "status": "close"
+      },
+      {
+        "date": "2026-12-02",
+        "nav": 0.9250620347394541,
+        "daily_return": -0.002675227394328461,
+        "drawdown": -0.08537782139352301,
         "status": "close"
       }
     ],
     "mark_to_market": {
-      "valuation_date": "2026-12-01",
-      "nav": 0.9270471464019852,
-      "total_return": -0.07295285359801484
+      "valuation_date": "2026-12-02",
+      "nav": 0.9250620347394541,
+      "total_return": -0.07493796526054586
     }
   },
   "notes": [
