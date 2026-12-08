@@ -1,7 +1,7 @@
 {
   "tracking_start": "2026-09-14",
   "performance_anchor": "2026-09-14 15:00 close",
-  "settled_through": "2026-12-07",
+  "settled_through": "2026-12-08",
   "cost_per_side": 0.0006,
   "execution_rules": {
     "09:31_drop_ratio": 0.97,
@@ -447,9 +447,17 @@
         },
         {
           "date": "2026-12-07",
-          "nav": 0.947874865066264,
-          "return": 0.0019299430666794848,
-          "holding": "511220",
+          "nav": 0.9452788520902755,
+          "return": -0.0008141144340441109,
+          "holding": "513290",
+          "status": "settled",
+          "note": "switch"
+        },
+        {
+          "date": "2026-12-08",
+          "nav": 0.9485050597765903,
+          "return": 0.0034129692832762792,
+          "holding": "513290",
           "status": "settled",
           "note": "hold"
         }
@@ -499,11 +507,20 @@
           "sell_1400": 2.091,
           "buy_1405": 10.448,
           "blocked": null
+        },
+        {
+          "date": "2026-12-07",
+          "from": "511220",
+          "desired": "513290",
+          "actual": "513290",
+          "sell_1400": 10.367,
+          "buy_1405": 2.051,
+          "blocked": null
         }
       ],
-      "settled_return": -0.05212513493373605,
-      "latest_nav": 0.947874865066264,
-      "latest_holding": "511220"
+      "settled_return": -0.051494940223409724,
+      "latest_nav": 0.9485050597765903,
+      "latest_holding": "513290"
     },
     "original": {
       "label": "Original V1",
@@ -942,9 +959,17 @@
         },
         {
           "date": "2026-12-07",
-          "nav": 0.7814620716736825,
-          "return": 0.014979573309124028,
-          "holding": "159985",
+          "nav": 0.774939449329662,
+          "return": 0.0065078525646844465,
+          "holding": "513290",
+          "status": "settled",
+          "note": "switch"
+        },
+        {
+          "date": "2026-12-08",
+          "nav": 0.7775842938666231,
+          "return": 0.0034129692832762792,
+          "holding": "513290",
           "status": "settled",
           "note": "hold"
         }
@@ -1084,11 +1109,20 @@
           "sell_1400": null,
           "buy_1405": 2.251,
           "blocked": null
+        },
+        {
+          "date": "2026-12-07",
+          "from": "159985",
+          "desired": "513290",
+          "actual": "513290",
+          "sell_1400": 2.22,
+          "buy_1405": 2.051,
+          "blocked": null
         }
       ],
-      "settled_return": -0.21853792832631747,
-      "latest_nav": 0.7814620716736825,
-      "latest_holding": "159985"
+      "settled_return": -0.2224157061333769,
+      "latest_nav": 0.7775842938666231,
+      "latest_holding": "513290"
     },
     "freeze_cash": {
       "label": "Freeze → Cash",
@@ -1527,9 +1561,17 @@
         },
         {
           "date": "2026-12-07",
-          "nav": 0.9911713260701258,
-          "return": 0.0019299430666794848,
-          "holding": "511220",
+          "nav": 0.98845673396653,
+          "return": -0.0008141144340442219,
+          "holding": "513290",
+          "status": "settled",
+          "note": "switch"
+        },
+        {
+          "date": "2026-12-08",
+          "nav": 0.9918303064374053,
+          "return": 0.0034129692832762792,
+          "holding": "513290",
           "status": "settled",
           "note": "hold"
         }
@@ -1579,11 +1621,20 @@
           "sell_1400": 2.091,
           "buy_1405": 10.448,
           "blocked": null
+        },
+        {
+          "date": "2026-12-07",
+          "from": "511220",
+          "desired": "513290",
+          "actual": "513290",
+          "sell_1400": 10.367,
+          "buy_1405": 2.051,
+          "blocked": null
         }
       ],
-      "settled_return": -0.008828673929874187,
-      "latest_nav": 0.9911713260701258,
-      "latest_holding": "511220"
+      "settled_return": -0.008169693562594671,
+      "latest_nav": 0.9918303064374053,
+      "latest_holding": "513290"
     }
   },
   "note": "Minute forward execution model. 2026-09-14 is the signal anchor and NAV is fixed at 1.0 at that close; no 2026-09-14 intraday return is backfilled. Tencent five-day timeline is used only to bridge the 2026-09-14 start; canonical m1 is used when available. No data before 2026-09-14."
