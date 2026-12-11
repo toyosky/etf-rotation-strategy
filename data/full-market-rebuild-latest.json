@@ -3,28 +3,28 @@
   "source": "Tencent HFQ latest daily bar merged with frozen 2026-09-17 Supabase archive",
   "update_method": "research only, no live PostgreSQL writes",
   "snapshot_symbols": 2003,
-  "snapshot_rows": 1482569,
+  "snapshot_rows": 1482585,
   "listed_requested": 2024,
-  "requested_for_update": 133,
-  "symbols_with_asof_close": 1946,
-  "asof_coverage": 0.9614624505928854,
-  "refresh_rows": 2636,
+  "requested_for_update": 78,
+  "symbols_with_asof_close": 1962,
+  "asof_coverage": 0.9693675889328063,
+  "refresh_rows": 1401,
   "refresh_batches": {
-    "jobs": 12,
-    "existing": 110,
+    "jobs": 7,
+    "existing": 55,
     "bootstrap": 23,
     "recovery": [
       {
         "round": 1,
-        "remaining": 84,
-        "rows": 635,
-        "batches": 15
+        "remaining": 66,
+        "rows": 444,
+        "batches": 12
       },
       {
         "round": 2,
-        "remaining": 78,
-        "rows": 628,
-        "batches": 15
+        "remaining": 62,
+        "rows": 409,
+        "batches": 12
       }
     ]
   },
@@ -411,7 +411,7 @@
       "symbols": [
         "161628"
       ],
-      "error": "{'code': 'SKILL_006', 'message': '查询dayK线失败：fetch failed'}"
+      "error": "Empty Tencent kline response"
     },
     {
       "symbols": [
@@ -512,17 +512,17 @@
   ],
   "query_error_count": 81,
   "overlap_revision": {
-    "count": 2581,
+    "count": 1385,
     "median_abs_pct": 0.0,
     "over_1pct": 0,
     "over_5pct": 0
   },
   "stage_counts": {
-    "NONE": 1582,
+    "NONE": 1597,
     "REBUILDING_QUALIFIED": 243,
     "REBUILD_WATCH": 81,
-    "DATA_STALE": 55,
-    "CROSS_DETECTED": 39,
+    "CROSS_DETECTED": 40,
+    "DATA_STALE": 39,
     "DATA_MISSING": 23,
     "EXCLUDED_CASH_MANAGEMENT": 1
   },
@@ -5001,5 +5001,5 @@
   "data_quality_gate": "PASS",
   "data_version": "2026-09-17 frozen plus Tencent incremental HFQ to 2026-12-11",
   "limitation": "Not a full census of historical delisted ETFs; ETF NAV/premium as-of unavailable; current metadata can exclude newly launched symbols",
-  "sha256_snapshot": "006f14e90bd49fd6a7d8127d3339f4fddc93839a76ad4875c01358c8e55cd1da"
+  "sha256_snapshot": "0a886af2982d4a1b60df08d8f7822a6fbcec4970d09bc4d653e42e31362a960d"
 }
