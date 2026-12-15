@@ -3,32 +3,38 @@
   "source": "Tencent HFQ latest daily bar merged with frozen 2026-09-17 Supabase archive",
   "update_method": "research only, no live PostgreSQL writes",
   "snapshot_symbols": 2003,
-  "snapshot_rows": 1486485,
+  "snapshot_rows": 1486518,
   "listed_requested": 2024,
-  "requested_for_update": 106,
-  "symbols_with_asof_close": 1928,
-  "asof_coverage": 0.9525691699604744,
-  "refresh_rows": 2830,
+  "requested_for_update": 96,
+  "symbols_with_asof_close": 1961,
+  "asof_coverage": 0.9688735177865613,
+  "refresh_rows": 1608,
   "refresh_batches": {
     "jobs": 9,
-    "existing": 83,
+    "existing": 73,
     "bootstrap": 23,
     "recovery": [
       {
         "round": 1,
-        "remaining": 103,
-        "rows": 958,
-        "batches": 18
+        "remaining": 63,
+        "rows": 379,
+        "batches": 11
       },
       {
         "round": 2,
-        "remaining": 96,
-        "rows": 917,
-        "batches": 18
+        "remaining": 63,
+        "rows": 379,
+        "batches": 11
       }
     ]
   },
   "query_batch_errors": [
+    {
+      "symbols": [
+        "563280"
+      ],
+      "error": "Empty Tencent kline response"
+    },
     {
       "symbols": [
         "165512"
@@ -50,12 +56,6 @@
     {
       "symbols": [
         "530080"
-      ],
-      "error": "Empty Tencent kline response"
-    },
-    {
-      "symbols": [
-        "563280"
       ],
       "error": "Empty Tencent kline response"
     },
@@ -512,21 +512,21 @@
   ],
   "query_error_count": 84,
   "overlap_revision": {
-    "count": 2820,
+    "count": 1575,
     "median_abs_pct": 0.0,
     "over_1pct": 0,
     "over_5pct": 0
   },
   "stage_counts": {
-    "NONE": 1578,
-    "REBUILDING_QUALIFIED": 271,
-    "DATA_STALE": 73,
-    "CROSS_DETECTED": 56,
+    "NONE": 1603,
+    "REBUILDING_QUALIFIED": 276,
+    "CROSS_DETECTED": 58,
+    "DATA_STALE": 40,
     "DATA_MISSING": 23,
-    "REBUILD_WATCH": 22,
+    "REBUILD_WATCH": 23,
     "EXCLUDED_CASH_MANAGEMENT": 1
   },
-  "raw_qualified": 271,
+  "raw_qualified": 276,
   "strict_qualified": 70,
   "raw_qualified_symbols": [
     "160639",
@@ -537,6 +537,7 @@
     "159119",
     "159745",
     "159096",
+    "501307",
     "517090",
     "159787",
     "563680",
@@ -599,6 +600,7 @@
     "560490",
     "159839",
     "516150",
+    "160326",
     "166009",
     "562080",
     "159761",
@@ -609,6 +611,7 @@
     "159859",
     "516890",
     "516360",
+    "511970",
     "160135",
     "516950",
     "159619",
@@ -648,6 +651,7 @@
     "163907",
     "562700",
     "159306",
+    "161219",
     "164403",
     "159565",
     "159229",
@@ -671,6 +675,7 @@
     "560870",
     "159157",
     "560860",
+    "511950",
     "160916",
     "161820",
     "562390",
@@ -936,6 +941,23 @@
       "broad_eligible": true,
       "last_date": "2026-12-15",
       "history_bars": 72,
+      "shock10_8": false
+    },
+    {
+      "symbol": "501307",
+      "name": "沪港深红利LOF",
+      "stage": "REBUILDING_QUALIFIED",
+      "first_qualified_date": "2026-12-15",
+      "cross_date": "2026-12-14",
+      "cross_age_sessions": 1.0,
+      "annual": 0.14266880210918576,
+      "r2": 0.11303069222919804,
+      "delta_r2_1": 0.10203742091670542,
+      "avg_amount60": 161078.56666666668,
+      "strict_eligible": false,
+      "broad_eligible": false,
+      "last_date": "2026-12-15",
+      "history_bars": 290,
       "shock10_8": false
     },
     {
@@ -1993,6 +2015,23 @@
       "shock10_8": false
     },
     {
+      "symbol": "160326",
+      "name": "优选配置FOF-LOF",
+      "stage": "REBUILDING_QUALIFIED",
+      "first_qualified_date": "2026-12-15",
+      "cross_date": "2026-12-14",
+      "cross_age_sessions": 1.0,
+      "annual": 0.06277399895450797,
+      "r2": 0.00640197125416031,
+      "delta_r2_1": 0.005468993635661001,
+      "avg_amount60": 27522.466666666667,
+      "strict_eligible": false,
+      "broad_eligible": false,
+      "last_date": "2026-12-15",
+      "history_bars": 275,
+      "shock10_8": false
+    },
+    {
       "symbol": "166009",
       "name": "中欧动力LOF",
       "stage": "REBUILDING_QUALIFIED",
@@ -2160,6 +2199,23 @@
       "broad_eligible": false,
       "last_date": "2026-12-15",
       "history_bars": 1358,
+      "shock10_8": false
+    },
+    {
+      "symbol": "511970",
+      "name": "国寿货币ETF",
+      "stage": "REBUILDING_QUALIFIED",
+      "first_qualified_date": "2026-12-15",
+      "cross_date": "2026-12-11",
+      "cross_age_sessions": 2.0,
+      "annual": 0.00011995833599831585,
+      "r2": 0.015186106267848332,
+      "delta_r2_1": 0.015155212942418284,
+      "avg_amount60": 481335.0,
+      "strict_eligible": false,
+      "broad_eligible": false,
+      "last_date": "2026-12-15",
+      "history_bars": 282,
       "shock10_8": false
     },
     {
@@ -2826,6 +2882,23 @@
       "shock10_8": false
     },
     {
+      "symbol": "161219",
+      "name": "国投新兴产业LOF",
+      "stage": "REBUILDING_QUALIFIED",
+      "first_qualified_date": "2026-12-14",
+      "cross_date": "2026-12-11",
+      "cross_age_sessions": 2.0,
+      "annual": 0.24319813105570143,
+      "r2": 0.16374785533698388,
+      "delta_r2_1": 0.10535421606454476,
+      "avg_amount60": 17032.883333333335,
+      "strict_eligible": false,
+      "broad_eligible": false,
+      "last_date": "2026-12-15",
+      "history_bars": 260,
+      "shock10_8": false
+    },
+    {
       "symbol": "164403",
       "name": "农业精选LOF",
       "stage": "REBUILDING_QUALIFIED",
@@ -3214,6 +3287,23 @@
       "broad_eligible": true,
       "last_date": "2026-12-15",
       "history_bars": 913,
+      "shock10_8": false
+    },
+    {
+      "symbol": "511950",
+      "name": "添利货币ETF广发",
+      "stage": "REBUILDING_QUALIFIED",
+      "first_qualified_date": "2026-12-14",
+      "cross_date": "2026-12-11",
+      "cross_age_sessions": 2.0,
+      "annual": 4.81601332409376e-05,
+      "r2": 0.0018085827679691358,
+      "delta_r2_1": 0.00025181946801522415,
+      "avg_amount60": 213833.35,
+      "strict_eligible": false,
+      "broad_eligible": false,
+      "last_date": "2026-12-15",
+      "history_bars": 280,
       "shock10_8": false
     },
     {
@@ -5487,5 +5577,5 @@
   "data_quality_gate": "PASS",
   "data_version": "2026-09-17 frozen plus Tencent incremental HFQ to 2026-12-15",
   "limitation": "Not a full census of historical delisted ETFs; ETF NAV/premium as-of unavailable; current metadata can exclude newly launched symbols",
-  "sha256_snapshot": "86da580bcb7629e4de0fb43a8e61174d9c133adb2050c768c239f8e9493f8d9a"
+  "sha256_snapshot": "04b5113cfcba4ec1f17ff29a5de5521cca3ef4b53abbef7c2fbfde2264f984fd"
 }
