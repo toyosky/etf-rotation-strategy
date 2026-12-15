@@ -5,13 +5,13 @@
   "snapshot_symbols": 2003,
   "snapshot_rows": 1486518,
   "listed_requested": 2024,
-  "requested_for_update": 96,
+  "requested_for_update": 63,
   "symbols_with_asof_close": 1961,
   "asof_coverage": 0.9688735177865613,
-  "refresh_rows": 1608,
+  "refresh_rows": 1137,
   "refresh_batches": {
-    "jobs": 9,
-    "existing": 73,
+    "jobs": 6,
+    "existing": 40,
     "bootstrap": 23,
     "recovery": [
       {
@@ -29,12 +29,6 @@
     ]
   },
   "query_batch_errors": [
-    {
-      "symbols": [
-        "563280"
-      ],
-      "error": "Empty Tencent kline response"
-    },
     {
       "symbols": [
         "165512"
@@ -56,6 +50,12 @@
     {
       "symbols": [
         "530080"
+      ],
+      "error": "Empty Tencent kline response"
+    },
+    {
+      "symbols": [
+        "563280"
       ],
       "error": "Empty Tencent kline response"
     },
@@ -512,7 +512,7 @@
   ],
   "query_error_count": 84,
   "overlap_revision": {
-    "count": 1575,
+    "count": 1137,
     "median_abs_pct": 0.0,
     "over_1pct": 0,
     "over_5pct": 0
