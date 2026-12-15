@@ -1,28 +1,28 @@
 {
   "contract": "ETF_REBUILD_CONTEXT_V1_RESEARCH_ONLY",
   "source": {
-    "original_rows": 1482589,
-    "valid_rows": 1482589,
+    "original_rows": 1486475,
+    "valid_rows": 1486475,
     "raw_symbols": 2003,
     "duplicates": 0,
-    "as_of": "2026-12-11",
-    "sha256": "172896cd1b372883133f1e4a4ad6ab17b907dc85da32f0accd1ec9bc3e338eb8",
+    "as_of": "2026-12-15",
+    "sha256": "a693c87651db59678cfcf8e1cb96ab2c200c7fada261c3f2ff2f41dbeb8b03e9",
     "current_metadata_count": 2026
   },
   "quality": {
-    "raw_eligible_symbol_days": 712535,
-    "representative_group_days": 143037,
+    "raw_eligible_symbol_days": 714654,
+    "representative_group_days": 143334,
     "representative_symbols": 282,
     "distinct_proxy_groups": 158,
-    "raw_symbol_qualified_events": 18123,
-    "representative_before_group_cooldown": 3677,
-    "distinct_group_events": 3662,
+    "raw_symbol_qualified_events": 18195,
+    "representative_before_group_cooldown": 3689,
+    "distinct_group_events": 3674,
     "skipped_symbols": {
       "metadata_missing": 0,
       "not_equity": 88,
       "unsupported_index_group": 404,
       "cash_or_leveraged": 0,
-      "short_or_illiquid": 337
+      "short_or_illiquid": 335
     },
     "narrow_classification_warning": "Underlying_key is a coarse 2026 taxonomy, not exact tracked-index identity."
   },
@@ -34,310 +34,286 @@
   },
   "signal_source": "15d weighted log OLS, first improvement R2 within D1-D3 after slope crosses 0, D2 filter, 20-session per-symbol and proxy cooldown",
   "latest_day": {
-    "date": "2026-12-11",
-    "active_proxies": 149,
-    "positive_proxies": 99,
-    "trend_breadth15_pct": 66.443,
-    "new_rebuild_5d": 21,
-    "rebuild_diffusion5_pct": 14.094,
-    "matured_cohorts20": 83,
-    "matured_success20": 45,
-    "persistence_d5_pct": 54.2169,
+    "date": "2026-12-15",
+    "active_proxies": 148,
+    "positive_proxies": 80,
+    "trend_breadth15_pct": 54.0541,
+    "new_rebuild_5d": 27,
+    "rebuild_diffusion5_pct": 18.2432,
+    "matured_cohorts20": 77,
+    "matured_success20": 46,
+    "persistence_d5_pct": 59.7403,
     "qualified_today": 0
   },
   "latest_top_sectors": [
     {
-      "date": "2026-12-11",
+      "date": "2026-12-15",
       "region": "CN",
       "sector": "CONSUMER",
-      "sector_median_ret10": 0.060991,
+      "sector_median_ret10": 0.050697,
       "proxy_count": 3,
-      "region_median_ret10": -0.0076,
-      "sector_rs10_pp": 6.859137,
+      "region_median_ret10": -0.016935,
+      "sector_rs10_pp": 6.763257,
       "sector_strength_valid": true,
       "sector_rs10_rank_pct": 100.0
     },
     {
-      "date": "2026-12-11",
-      "region": "HK",
-      "sector": "HEALTHCARE",
-      "sector_median_ret10": 0.027264,
-      "proxy_count": 3,
-      "region_median_ret10": -0.016622,
-      "sector_rs10_pp": 4.388622,
-      "sector_strength_valid": true,
-      "sector_rs10_rank_pct": 100.0
-    },
-    {
-      "date": "2026-12-11",
+      "date": "2026-12-15",
       "region": "CN",
       "sector": "HEALTHCARE",
-      "sector_median_ret10": 0.00742,
+      "sector_median_ret10": 0.010024,
       "proxy_count": 4,
-      "region_median_ret10": -0.0076,
-      "sector_rs10_pp": 1.502035,
+      "region_median_ret10": -0.016935,
+      "sector_rs10_pp": 2.695935,
       "sector_strength_valid": true,
       "sector_rs10_rank_pct": 90.909091
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-15",
       "region": "CN",
-      "sector": "TECHNOLOGY",
-      "sector_median_ret10": 0.003436,
-      "proxy_count": 9,
-      "region_median_ret10": -0.0076,
-      "sector_rs10_pp": 1.103669,
+      "sector": "CASH_FLOW",
+      "sector_median_ret10": 0.001389,
+      "proxy_count": 4,
+      "region_median_ret10": -0.016935,
+      "sector_rs10_pp": 1.832493,
       "sector_strength_valid": true,
       "sector_rs10_rank_pct": 81.818182
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-15",
       "region": "CN",
-      "sector": "MATERIALS",
-      "sector_median_ret10": 0.000196,
-      "proxy_count": 6,
-      "region_median_ret10": -0.0076,
-      "sector_rs10_pp": 0.779608,
+      "sector": "ENERGY",
+      "sector_median_ret10": -0.001209,
+      "proxy_count": 3,
+      "region_median_ret10": -0.016935,
+      "sector_rs10_pp": 1.572629,
       "sector_strength_valid": true,
       "sector_rs10_rank_pct": 72.727273
     },
     {
-      "date": "2026-12-11",
-      "region": "CN",
-      "sector": "INDUSTRIALS",
-      "sector_median_ret10": -0.003643,
-      "proxy_count": 6,
-      "region_median_ret10": -0.0076,
-      "sector_rs10_pp": 0.395747,
-      "sector_strength_valid": true,
-      "sector_rs10_rank_pct": 63.636364
-    },
-    {
-      "date": "2026-12-11",
-      "region": "CN",
-      "sector": "ENERGY",
-      "sector_median_ret10": -0.003672,
-      "proxy_count": 3,
-      "region_median_ret10": -0.0076,
-      "sector_rs10_pp": 0.392829,
-      "sector_strength_valid": true,
-      "sector_rs10_rank_pct": 54.545455
-    },
-    {
-      "date": "2026-12-11",
+      "date": "2026-12-15",
       "region": "HK",
-      "sector": "BROAD",
-      "sector_median_ret10": -0.017546,
-      "proxy_count": 6,
-      "region_median_ret10": -0.016622,
-      "sector_rs10_pp": -0.092409,
-      "sector_strength_valid": true,
-      "sector_rs10_rank_pct": 66.666667
-    },
-    {
-      "date": "2026-12-11",
-      "region": "CN",
-      "sector": "CASH_FLOW",
-      "sector_median_ret10": -0.008607,
-      "proxy_count": 4,
-      "region_median_ret10": -0.0076,
-      "sector_rs10_pp": -0.100632,
-      "sector_strength_valid": true,
-      "sector_rs10_rank_pct": 45.454545
-    },
-    {
-      "date": "2026-12-11",
-      "region": "CN",
-      "sector": "CHINA_GROWTH",
-      "sector_median_ret10": -0.011416,
+      "sector": "TECHNOLOGY",
+      "sector_median_ret10": 0.002242,
       "proxy_count": 3,
-      "region_median_ret10": -0.0076,
-      "sector_rs10_pp": -0.381526,
-      "sector_strength_valid": true,
-      "sector_rs10_rank_pct": 36.363636
-    },
-    {
-      "date": "2026-12-11",
-      "region": "US",
-      "sector": "BROAD",
-      "sector_median_ret10": -0.0358,
-      "proxy_count": 5,
-      "region_median_ret10": -0.031805,
-      "sector_rs10_pp": -0.399479,
+      "region_median_ret10": -0.007246,
+      "sector_rs10_pp": 0.948853,
       "sector_strength_valid": true,
       "sector_rs10_rank_pct": 100.0
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-15",
+      "region": "CN",
+      "sector": "MATERIALS",
+      "sector_median_ret10": -0.008427,
+      "proxy_count": 6,
+      "region_median_ret10": -0.016935,
+      "sector_rs10_pp": 0.850852,
+      "sector_strength_valid": true,
+      "sector_rs10_rank_pct": 63.636364
+    },
+    {
+      "date": "2026-12-15",
+      "region": "HK",
+      "sector": "HEALTHCARE",
+      "sector_median_ret10": -0.004082,
+      "proxy_count": 3,
+      "region_median_ret10": -0.007246,
+      "sector_rs10_pp": 0.316474,
+      "sector_strength_valid": true,
+      "sector_rs10_rank_pct": 66.666667
+    },
+    {
+      "date": "2026-12-15",
+      "region": "US",
+      "sector": "BROAD",
+      "sector_median_ret10": -0.034657,
+      "proxy_count": 5,
+      "region_median_ret10": -0.036508,
+      "sector_rs10_pp": 0.185135,
+      "sector_strength_valid": true,
+      "sector_rs10_rank_pct": 100.0
+    },
+    {
+      "date": "2026-12-15",
+      "region": "CN",
+      "sector": "BROAD",
+      "sector_median_ret10": -0.022322,
+      "proxy_count": 14,
+      "region_median_ret10": -0.016935,
+      "sector_rs10_pp": -0.538624,
+      "sector_strength_valid": true,
+      "sector_rs10_rank_pct": 54.545455
+    },
+    {
+      "date": "2026-12-15",
+      "region": "CN",
+      "sector": "CHINA_GROWTH",
+      "sector_median_ret10": -0.022817,
+      "proxy_count": 3,
+      "region_median_ret10": -0.016935,
+      "sector_rs10_pp": -0.588198,
+      "sector_strength_valid": true,
+      "sector_rs10_rank_pct": 45.454545
+    },
+    {
+      "date": "2026-12-15",
+      "region": "CN",
+      "sector": "INDUSTRIALS",
+      "sector_median_ret10": -0.023896,
+      "proxy_count": 6,
+      "region_median_ret10": -0.016935,
+      "sector_rs10_pp": -0.696067,
+      "sector_strength_valid": true,
+      "sector_rs10_rank_pct": 36.363636
+    },
+    {
+      "date": "2026-12-15",
       "region": "CN",
       "sector": "DEFENSE",
-      "sector_median_ret10": -0.011613,
+      "sector_median_ret10": -0.030195,
       "proxy_count": 5,
-      "region_median_ret10": -0.0076,
-      "sector_rs10_pp": -0.401264,
+      "region_median_ret10": -0.016935,
+      "sector_rs10_pp": -1.32599,
       "sector_strength_valid": true,
       "sector_rs10_rank_pct": 27.272727
     }
   ],
   "latest_bottom_sectors": [
     {
-      "date": "2026-12-11",
+      "date": "2026-12-15",
       "region": "CN",
-      "sector": "TECHNOLOGY",
-      "sector_median_ret10": 0.003436,
-      "proxy_count": 9,
-      "region_median_ret10": -0.0076,
-      "sector_rs10_pp": 1.103669,
-      "sector_strength_valid": true,
-      "sector_rs10_rank_pct": 81.818182
-    },
-    {
-      "date": "2026-12-11",
-      "region": "CN",
-      "sector": "MATERIALS",
-      "sector_median_ret10": 0.000196,
-      "proxy_count": 6,
-      "region_median_ret10": -0.0076,
-      "sector_rs10_pp": 0.779608,
+      "sector": "ENERGY",
+      "sector_median_ret10": -0.001209,
+      "proxy_count": 3,
+      "region_median_ret10": -0.016935,
+      "sector_rs10_pp": 1.572629,
       "sector_strength_valid": true,
       "sector_rs10_rank_pct": 72.727273
     },
     {
-      "date": "2026-12-11",
-      "region": "CN",
-      "sector": "INDUSTRIALS",
-      "sector_median_ret10": -0.003643,
-      "proxy_count": 6,
-      "region_median_ret10": -0.0076,
-      "sector_rs10_pp": 0.395747,
-      "sector_strength_valid": true,
-      "sector_rs10_rank_pct": 63.636364
-    },
-    {
-      "date": "2026-12-11",
-      "region": "CN",
-      "sector": "ENERGY",
-      "sector_median_ret10": -0.003672,
-      "proxy_count": 3,
-      "region_median_ret10": -0.0076,
-      "sector_rs10_pp": 0.392829,
-      "sector_strength_valid": true,
-      "sector_rs10_rank_pct": 54.545455
-    },
-    {
-      "date": "2026-12-11",
+      "date": "2026-12-15",
       "region": "HK",
-      "sector": "BROAD",
-      "sector_median_ret10": -0.017546,
-      "proxy_count": 6,
-      "region_median_ret10": -0.016622,
-      "sector_rs10_pp": -0.092409,
-      "sector_strength_valid": true,
-      "sector_rs10_rank_pct": 66.666667
-    },
-    {
-      "date": "2026-12-11",
-      "region": "CN",
-      "sector": "CASH_FLOW",
-      "sector_median_ret10": -0.008607,
-      "proxy_count": 4,
-      "region_median_ret10": -0.0076,
-      "sector_rs10_pp": -0.100632,
-      "sector_strength_valid": true,
-      "sector_rs10_rank_pct": 45.454545
-    },
-    {
-      "date": "2026-12-11",
-      "region": "CN",
-      "sector": "CHINA_GROWTH",
-      "sector_median_ret10": -0.011416,
+      "sector": "TECHNOLOGY",
+      "sector_median_ret10": 0.002242,
       "proxy_count": 3,
-      "region_median_ret10": -0.0076,
-      "sector_rs10_pp": -0.381526,
-      "sector_strength_valid": true,
-      "sector_rs10_rank_pct": 36.363636
-    },
-    {
-      "date": "2026-12-11",
-      "region": "US",
-      "sector": "BROAD",
-      "sector_median_ret10": -0.0358,
-      "proxy_count": 5,
-      "region_median_ret10": -0.031805,
-      "sector_rs10_pp": -0.399479,
+      "region_median_ret10": -0.007246,
+      "sector_rs10_pp": 0.948853,
       "sector_strength_valid": true,
       "sector_rs10_rank_pct": 100.0
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-15",
+      "region": "CN",
+      "sector": "MATERIALS",
+      "sector_median_ret10": -0.008427,
+      "proxy_count": 6,
+      "region_median_ret10": -0.016935,
+      "sector_rs10_pp": 0.850852,
+      "sector_strength_valid": true,
+      "sector_rs10_rank_pct": 63.636364
+    },
+    {
+      "date": "2026-12-15",
+      "region": "HK",
+      "sector": "HEALTHCARE",
+      "sector_median_ret10": -0.004082,
+      "proxy_count": 3,
+      "region_median_ret10": -0.007246,
+      "sector_rs10_pp": 0.316474,
+      "sector_strength_valid": true,
+      "sector_rs10_rank_pct": 66.666667
+    },
+    {
+      "date": "2026-12-15",
+      "region": "US",
+      "sector": "BROAD",
+      "sector_median_ret10": -0.034657,
+      "proxy_count": 5,
+      "region_median_ret10": -0.036508,
+      "sector_rs10_pp": 0.185135,
+      "sector_strength_valid": true,
+      "sector_rs10_rank_pct": 100.0
+    },
+    {
+      "date": "2026-12-15",
+      "region": "CN",
+      "sector": "BROAD",
+      "sector_median_ret10": -0.022322,
+      "proxy_count": 14,
+      "region_median_ret10": -0.016935,
+      "sector_rs10_pp": -0.538624,
+      "sector_strength_valid": true,
+      "sector_rs10_rank_pct": 54.545455
+    },
+    {
+      "date": "2026-12-15",
+      "region": "CN",
+      "sector": "CHINA_GROWTH",
+      "sector_median_ret10": -0.022817,
+      "proxy_count": 3,
+      "region_median_ret10": -0.016935,
+      "sector_rs10_pp": -0.588198,
+      "sector_strength_valid": true,
+      "sector_rs10_rank_pct": 45.454545
+    },
+    {
+      "date": "2026-12-15",
+      "region": "CN",
+      "sector": "INDUSTRIALS",
+      "sector_median_ret10": -0.023896,
+      "proxy_count": 6,
+      "region_median_ret10": -0.016935,
+      "sector_rs10_pp": -0.696067,
+      "sector_strength_valid": true,
+      "sector_rs10_rank_pct": 36.363636
+    },
+    {
+      "date": "2026-12-15",
       "region": "CN",
       "sector": "DEFENSE",
-      "sector_median_ret10": -0.011613,
+      "sector_median_ret10": -0.030195,
       "proxy_count": 5,
-      "region_median_ret10": -0.0076,
-      "sector_rs10_pp": -0.401264,
+      "region_median_ret10": -0.016935,
+      "sector_rs10_pp": -1.32599,
       "sector_strength_valid": true,
       "sector_rs10_rank_pct": 27.272727
     },
     {
-      "date": "2026-12-11",
-      "region": "CN",
-      "sector": "BROAD",
-      "sector_median_ret10": -0.024428,
-      "proxy_count": 14,
-      "region_median_ret10": -0.0076,
-      "sector_rs10_pp": -1.682728,
-      "sector_strength_valid": true,
-      "sector_rs10_rank_pct": 18.181818
-    },
-    {
-      "date": "2026-12-11",
+      "date": "2026-12-15",
       "region": "HK",
-      "sector": "TECHNOLOGY",
-      "sector_median_ret10": -0.050661,
-      "proxy_count": 3,
-      "region_median_ret10": -0.016622,
-      "sector_rs10_pp": -3.403845,
+      "sector": "BROAD",
+      "sector_median_ret10": -0.020834,
+      "proxy_count": 6,
+      "region_median_ret10": -0.007246,
+      "sector_rs10_pp": -1.358796,
       "sector_strength_valid": true,
       "sector_rs10_rank_pct": 33.333333
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-15",
+      "region": "CN",
+      "sector": "TECHNOLOGY",
+      "sector_median_ret10": -0.054149,
+      "proxy_count": 8,
+      "region_median_ret10": -0.016935,
+      "sector_rs10_pp": -3.721306,
+      "sector_strength_valid": true,
+      "sector_rs10_rank_pct": 18.181818
+    },
+    {
+      "date": "2026-12-15",
       "region": "CN",
       "sector": "GROWTH",
-      "sector_median_ret10": -0.053639,
+      "sector_median_ret10": -0.065627,
       "proxy_count": 8,
-      "region_median_ret10": -0.0076,
-      "sector_rs10_pp": -4.603922,
+      "region_median_ret10": -0.016935,
+      "sector_rs10_pp": -4.869108,
       "sector_strength_valid": true,
       "sector_rs10_rank_pct": 9.090909
     }
   ],
   "history_120_sessions": [
-    {
-      "date": "2026-06-18",
-      "active_proxies": 144,
-      "positive_proxies": 79,
-      "trend_breadth15_pct": 54.8611,
-      "new_rebuild_5d": 52,
-      "rebuild_diffusion5_pct": 36.1111,
-      "matured_cohorts20": 32,
-      "matured_success20": 16,
-      "persistence_d5_pct": 50.0,
-      "qualified_today": 25
-    },
-    {
-      "date": "2026-06-22",
-      "active_proxies": 144,
-      "positive_proxies": 90,
-      "trend_breadth15_pct": 62.5,
-      "new_rebuild_5d": 57,
-      "rebuild_diffusion5_pct": 39.5833,
-      "matured_cohorts20": 33,
-      "matured_success20": 17,
-      "persistence_d5_pct": 51.5152,
-      "qualified_today": 6
-    },
     {
       "date": "2026-06-23",
       "active_proxies": 144,
@@ -1735,54 +1711,78 @@
       "active_proxies": 149,
       "positive_proxies": 119,
       "trend_breadth15_pct": 79.8658,
-      "new_rebuild_5d": 31,
-      "rebuild_diffusion5_pct": 20.8054,
+      "new_rebuild_5d": 40,
+      "rebuild_diffusion5_pct": 26.8456,
       "matured_cohorts20": 96,
       "matured_success20": 57,
       "persistence_d5_pct": 59.375,
-      "qualified_today": 0
+      "qualified_today": 9
     },
     {
       "date": "2026-12-11",
       "active_proxies": 149,
-      "positive_proxies": 99,
-      "trend_breadth15_pct": 66.443,
-      "new_rebuild_5d": 21,
-      "rebuild_diffusion5_pct": 14.094,
+      "positive_proxies": 104,
+      "trend_breadth15_pct": 69.7987,
+      "new_rebuild_5d": 31,
+      "rebuild_diffusion5_pct": 20.8054,
       "matured_cohorts20": 83,
-      "matured_success20": 45,
-      "persistence_d5_pct": 54.2169,
+      "matured_success20": 44,
+      "persistence_d5_pct": 53.012,
+      "qualified_today": 1
+    },
+    {
+      "date": "2026-12-14",
+      "active_proxies": 149,
+      "positive_proxies": 92,
+      "trend_breadth15_pct": 61.745,
+      "new_rebuild_5d": 29,
+      "rebuild_diffusion5_pct": 19.4631,
+      "matured_cohorts20": 78,
+      "matured_success20": 43,
+      "persistence_d5_pct": 55.1282,
+      "qualified_today": 2
+    },
+    {
+      "date": "2026-12-15",
+      "active_proxies": 148,
+      "positive_proxies": 80,
+      "trend_breadth15_pct": 54.0541,
+      "new_rebuild_5d": 27,
+      "rebuild_diffusion5_pct": 18.2432,
+      "matured_cohorts20": 77,
+      "matured_success20": 46,
+      "persistence_d5_pct": 59.7403,
       "qualified_today": 0
     }
   ],
   "validation": {
-    "all_events": 3597,
+    "all_events": 3599,
     "train": {
       "n": 2037,
       "mean_net10_pct": -0.0049,
       "win10_pct": 40.8
     },
     "validation": {
-      "n": 1560,
-      "mean_net10_pct": -0.335,
-      "win10_pct": 46.03
+      "n": 1562,
+      "mean_net10_pct": -0.3386,
+      "win10_pct": 45.97
     },
     "feature_tests": {
       "rebuild_diffusion5_pct": {
         "train_threshold_low": 11.6667,
         "train_threshold_high": 37.2549,
-        "test_coverage": 1560,
+        "test_coverage": 1562,
         "high": {
           "n": 418,
           "mean_net10_pct": 0.8971,
           "win10_pct": 58.37
         },
         "low": {
-          "n": 435,
-          "mean_net10_pct": -0.285,
-          "win10_pct": 42.76
+          "n": 437,
+          "mean_net10_pct": -0.2979,
+          "win10_pct": 42.56
         },
-        "high_minus_low_net10_pp": 1.1821,
+        "high_minus_low_net10_pp": 1.195,
         "year": {
           "2025": {
             "high": {
@@ -1803,9 +1803,9 @@
               "win10_pct": 38.93
             },
             "low": {
-              "n": 236,
-              "mean_net10_pct": -1.4461,
-              "win10_pct": 36.02
+              "n": 238,
+              "mean_net10_pct": -1.4601,
+              "win10_pct": 35.71
             }
           }
         }
@@ -1813,7 +1813,7 @@
       "persistence_d5_pct": {
         "train_threshold_low": 54.5455,
         "train_threshold_high": 73.4694,
-        "test_coverage": 1560,
+        "test_coverage": 1562,
         "high": {
           "n": 834,
           "mean_net10_pct": -0.683,
@@ -1855,18 +1855,18 @@
       "sector_rs10_pp": {
         "train_threshold_low": -0.2823,
         "train_threshold_high": 1.3445,
-        "test_coverage": 807,
+        "test_coverage": 808,
         "high": {
-          "n": 262,
-          "mean_net10_pct": -1.0984,
-          "win10_pct": 44.66
+          "n": 263,
+          "mean_net10_pct": -1.0998,
+          "win10_pct": 44.49
         },
         "low": {
           "n": 210,
           "mean_net10_pct": -0.6462,
           "win10_pct": 44.29
         },
-        "high_minus_low_net10_pp": -0.4522,
+        "high_minus_low_net10_pp": -0.4536,
         "year": {
           "2025": {
             "high": {
@@ -1882,9 +1882,9 @@
           },
           "2026": {
             "high": {
-              "n": 166,
-              "mean_net10_pct": -2.1401,
-              "win10_pct": 42.17
+              "n": 167,
+              "mean_net10_pct": -2.136,
+              "win10_pct": 41.92
             },
             "low": {
               "n": 105,
