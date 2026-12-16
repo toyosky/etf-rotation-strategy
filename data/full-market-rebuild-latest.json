@@ -3,28 +3,28 @@
   "source": "Tencent HFQ latest daily bar merged with frozen 2026-09-17 Supabase archive",
   "update_method": "research only, no live PostgreSQL writes",
   "snapshot_symbols": 2003,
-  "snapshot_rows": 1488467,
+  "snapshot_rows": 1488479,
   "listed_requested": 2024,
-  "requested_for_update": 91,
-  "symbols_with_asof_close": 1949,
-  "asof_coverage": 0.9629446640316206,
-  "refresh_rows": 1806,
+  "requested_for_update": 75,
+  "symbols_with_asof_close": 1961,
+  "asof_coverage": 0.9688735177865613,
+  "refresh_rows": 1309,
   "refresh_batches": {
-    "jobs": 8,
-    "existing": 68,
+    "jobs": 7,
+    "existing": 52,
     "bootstrap": 23,
     "recovery": [
       {
         "round": 1,
-        "remaining": 78,
-        "rows": 536,
-        "batches": 14
+        "remaining": 68,
+        "rows": 403,
+        "batches": 12
       },
       {
         "round": 2,
-        "remaining": 75,
-        "rows": 539,
-        "batches": 14
+        "remaining": 63,
+        "rows": 408,
+        "batches": 12
       }
     ]
   },
@@ -512,21 +512,21 @@
   ],
   "query_error_count": 84,
   "overlap_revision": {
-    "count": 1790,
+    "count": 1297,
     "median_abs_pct": 0.0,
     "over_1pct": 0,
     "over_5pct": 0
   },
   "stage_counts": {
-    "NONE": 1668,
-    "REBUILDING_QUALIFIED": 215,
-    "DATA_STALE": 52,
-    "CROSS_DETECTED": 48,
+    "NONE": 1677,
+    "REBUILDING_QUALIFIED": 217,
+    "CROSS_DETECTED": 49,
+    "DATA_STALE": 40,
     "DATA_MISSING": 23,
     "REBUILD_WATCH": 17,
     "EXCLUDED_CASH_MANAGEMENT": 1
   },
-  "raw_qualified": 215,
+  "raw_qualified": 217,
   "strict_qualified": 55,
   "raw_qualified_symbols": [
     "501064",
@@ -631,6 +631,7 @@
     "161030",
     "159787",
     "159042",
+    "501307",
     "159085",
     "516750",
     "563780",
@@ -743,6 +744,7 @@
     "560860",
     "159903",
     "163109",
+    "161820",
     "160916"
   ],
   "qualified_candidates": [
@@ -2478,6 +2480,23 @@
       "broad_eligible": false,
       "last_date": "2026-12-16",
       "history_bars": 130,
+      "shock10_8": false
+    },
+    {
+      "symbol": "501307",
+      "name": "沪港深红利LOF",
+      "stage": "REBUILDING_QUALIFIED",
+      "first_qualified_date": "2026-12-15",
+      "cross_date": "2026-12-14",
+      "cross_age_sessions": 2.0,
+      "annual": 0.15275065780754082,
+      "r2": 0.15056014625912428,
+      "delta_r2_1": 0.037529454029926246,
+      "avg_amount60": 161140.05,
+      "strict_eligible": false,
+      "broad_eligible": false,
+      "last_date": "2026-12-16",
+      "history_bars": 291,
       "shock10_8": false
     },
     {
@@ -4385,6 +4404,23 @@
       "shock10_8": false
     },
     {
+      "symbol": "161820",
+      "name": "银华纯债LOF",
+      "stage": "REBUILDING_QUALIFIED",
+      "first_qualified_date": "2026-12-14",
+      "cross_date": "2026-12-10",
+      "cross_age_sessions": 3.0,
+      "annual": 0.030894873955513047,
+      "r2": 0.40121579090276727,
+      "delta_r2_1": 0.12726457552081627,
+      "avg_amount60": 104027.21666666666,
+      "strict_eligible": false,
+      "broad_eligible": false,
+      "last_date": "2026-12-16",
+      "history_bars": 266,
+      "shock10_8": false
+    },
+    {
       "symbol": "160916",
       "name": "优选LOF",
       "stage": "REBUILDING_QUALIFIED",
@@ -4464,5 +4500,5 @@
   "data_quality_gate": "PASS",
   "data_version": "2026-09-17 frozen plus Tencent incremental HFQ to 2026-12-16",
   "limitation": "Not a full census of historical delisted ETFs; ETF NAV/premium as-of unavailable; current metadata can exclude newly launched symbols",
-  "sha256_snapshot": "008713ce73bd35fd703884123aff4ad8d03b9d30faff13ecc70626ba928d7b81"
+  "sha256_snapshot": "c22ef5f2be3489bfc3668051c9dff9639208b058af080ba0ff5fd6f537fcb81c"
 }
