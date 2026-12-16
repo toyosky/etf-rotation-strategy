@@ -3,41 +3,41 @@
   "source": "Tencent HFQ latest daily bar merged with frozen 2026-09-17 Supabase archive",
   "update_method": "research only, no live PostgreSQL writes",
   "snapshot_symbols": 2003,
-  "snapshot_rows": 1488479,
+  "snapshot_rows": 1488484,
   "listed_requested": 2024,
-  "requested_for_update": 75,
-  "symbols_with_asof_close": 1961,
-  "asof_coverage": 0.9688735177865613,
-  "refresh_rows": 1309,
+  "requested_for_update": 63,
+  "symbols_with_asof_close": 1966,
+  "asof_coverage": 0.9713438735177866,
+  "refresh_rows": 903,
   "refresh_batches": {
-    "jobs": 7,
-    "existing": 52,
+    "jobs": 6,
+    "existing": 40,
     "bootstrap": 23,
     "recovery": [
       {
         "round": 1,
-        "remaining": 68,
-        "rows": 403,
-        "batches": 12
+        "remaining": 58,
+        "rows": 281,
+        "batches": 10
       },
       {
         "round": 2,
-        "remaining": 63,
-        "rows": 408,
-        "batches": 12
+        "remaining": 58,
+        "rows": 281,
+        "batches": 10
       }
     ]
   },
   "query_batch_errors": [
     {
       "symbols": [
-        "159528"
+        "165512"
       ],
       "error": "Empty Tencent kline response"
     },
     {
       "symbols": [
-        "165512"
+        "159528"
       ],
       "error": "Empty Tencent kline response"
     },
@@ -69,31 +69,31 @@
       "symbols": [
         "164905"
       ],
-      "error": "Empty Tencent kline response"
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
     },
     {
       "symbols": [
         "164908"
       ],
-      "error": "Empty Tencent kline response"
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
     },
     {
       "symbols": [
         "165310"
       ],
-      "error": "Empty Tencent kline response"
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
     },
     {
       "symbols": [
         "165312"
       ],
-      "error": "Empty Tencent kline response"
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
     },
     {
       "symbols": [
         "165523"
       ],
-      "error": "Empty Tencent kline response"
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
     },
     {
       "symbols": [
@@ -117,7 +117,7 @@
       "symbols": [
         "167503"
       ],
-      "error": "Empty Tencent kline response"
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
     },
     {
       "symbols": [
@@ -141,25 +141,25 @@
       "symbols": [
         "160516"
       ],
-      "error": "Empty Tencent kline response"
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
     },
     {
       "symbols": [
         "160634"
       ],
-      "error": "Empty Tencent kline response"
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
     },
     {
       "symbols": [
         "160636"
       ],
-      "error": "Empty Tencent kline response"
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
     },
     {
       "symbols": [
         "161628"
       ],
-      "error": "Empty Tencent kline response"
+      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
     },
     {
       "symbols": [
@@ -512,16 +512,16 @@
   ],
   "query_error_count": 84,
   "overlap_revision": {
-    "count": 1297,
+    "count": 898,
     "median_abs_pct": 0.0,
     "over_1pct": 0,
     "over_5pct": 0
   },
   "stage_counts": {
-    "NONE": 1677,
+    "NONE": 1682,
     "REBUILDING_QUALIFIED": 217,
     "CROSS_DETECTED": 49,
-    "DATA_STALE": 40,
+    "DATA_STALE": 35,
     "DATA_MISSING": 23,
     "REBUILD_WATCH": 17,
     "EXCLUDED_CASH_MANAGEMENT": 1
@@ -4500,5 +4500,5 @@
   "data_quality_gate": "PASS",
   "data_version": "2026-09-17 frozen plus Tencent incremental HFQ to 2026-12-16",
   "limitation": "Not a full census of historical delisted ETFs; ETF NAV/premium as-of unavailable; current metadata can exclude newly launched symbols",
-  "sha256_snapshot": "c22ef5f2be3489bfc3668051c9dff9639208b058af080ba0ff5fd6f537fcb81c"
+  "sha256_snapshot": "3e01c1d0bcef7aa3c01c64c0fd1dfa1c9654f8107341b1b807307c0effcc64a0"
 }
