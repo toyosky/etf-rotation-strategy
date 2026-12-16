@@ -4,7 +4,7 @@
   "pricing": "Tencent HFQ daily bars",
   "cost_per_side": 0.0006,
   "execution_model": "signal at close; execute next trading-day open; settled return measured to following trading-day open; latest execution day also marked to latest close",
-  "generated_from_market_data_through": "2026-12-15",
+  "generated_from_market_data_through": "2026-12-16",
   "backtest_reference": {
     "period": "2015-01-26 → 2026-09-15",
     "baseline": {
@@ -27,7 +27,7 @@
     }
   },
   "latest": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "target": "513290",
     "target_name": "纳指生物",
     "model_target": "513290",
@@ -41,95 +41,95 @@
     "premium_limit": null,
     "decision": "VOID_FREEZE_VALID",
     "quadrant": "DEFENSIVE_VOID",
-    "breadth_pct": 35.714285714285715,
-    "gap_percentile": 8.73015873015873,
-    "target_score": 0.18041597172627694,
+    "breadth_pct": 28.571428571428573,
+    "gap_percentile": 0.3968253968253968,
+    "target_score": 0.04069822440684012,
     "cash_score": 0.0,
     "carrier_score": 0.0,
-    "completed_through": "2026-12-15",
-    "performance_signal_through": "2026-12-11",
+    "completed_through": "2026-12-16",
+    "performance_signal_through": "2026-12-14",
     "raw_top1": "513290",
     "raw_top1_name": "纳指生物",
-    "raw_top1_score": 0.18041597172627694,
+    "raw_top1_score": 0.04069822440684012,
     "raw_top1_qualifies_cash": true,
-    "v1_target": "164824",
-    "v1_target_name": "印度",
+    "v1_target": "513290",
+    "v1_target_name": "纳指生物",
     "simulation_disclaimer": "Model NAV may include hypothetical fills without dated premium clearance; not actual performance."
   },
   "summary": {
     "baseline": {
-      "total_return": -0.12044034850984331,
-      "mdd": -0.18582643605245808,
-      "sessions": 59,
+      "total_return": -0.13049245881258797,
+      "mdd": -0.19513127678328712,
+      "sessions": 60,
       "switches": 6,
       "turnover_sides": 12
     },
     "original": {
-      "total_return": -0.22847061283026815,
-      "mdd": -0.2537496623648948,
-      "sessions": 59,
-      "switches": 17,
-      "turnover_sides": 34
+      "total_return": -0.2405074760525735,
+      "mdd": -0.2653921394929071,
+      "sessions": 60,
+      "switches": 18,
+      "turnover_sides": 36
     },
     "freeze_cash": {
-      "total_return": -0.12410083466805677,
-      "mdd": -0.18582643605245763,
-      "sessions": 59,
+      "total_return": -0.13411111084327898,
+      "mdd": -0.19513127678328668,
+      "sessions": 60,
       "switches": 6,
       "turnover_sides": 12
     }
   },
   "mark_to_market": {
     "baseline": {
-      "valuation_date": "2026-12-15",
+      "valuation_date": "2026-12-16",
       "available": true,
-      "signal_date": "2026-12-14",
-      "execution_date": "2026-12-15",
+      "signal_date": "2026-12-15",
+      "execution_date": "2026-12-16",
       "target": "513290",
       "target_name": "纳指生物",
       "decision": "VOID_FREEZE_VALID",
       "sides": 0,
-      "open": 1.925,
-      "close": 1.932,
-      "gross_return": 0.0036363636363636598,
-      "provisional_return": 0.0036363636363636598,
-      "official_nav": 0.8795596514901567,
-      "mtm_nav": 0.8827580502228481,
-      "mtm_total_return": -0.11724194977715185
+      "open": 1.903,
+      "close": 1.897,
+      "gross_return": -0.0031529164477140936,
+      "provisional_return": -0.0031529164477140936,
+      "official_nav": 0.869507541187412,
+      "mtm_nav": 0.8667660565593908,
+      "mtm_total_return": -0.13323394344060924
     },
     "original": {
-      "valuation_date": "2026-12-15",
+      "valuation_date": "2026-12-16",
       "available": true,
-      "signal_date": "2026-12-14",
-      "execution_date": "2026-12-15",
-      "target": "159985",
-      "target_name": "豆粕",
+      "signal_date": "2026-12-15",
+      "execution_date": "2026-12-16",
+      "target": "164824",
+      "target_name": "印度",
       "decision": "BASE",
       "sides": 2,
-      "open": 2.15,
-      "close": 2.129,
-      "gross_return": -0.009767441860465076,
-      "provisional_return": -0.010955720930232449,
-      "official_nav": 0.7715293871697319,
-      "mtm_nav": 0.763076726514427,
-      "mtm_total_return": -0.23692327348557296
+      "open": 1.359,
+      "close": 1.362,
+      "gross_return": 0.002207505518763808,
+      "provisional_return": 0.0010048565121412167,
+      "official_nav": 0.7594925239474265,
+      "mtm_nav": 0.7602557049560377,
+      "mtm_total_return": -0.23974429504396233
     },
     "freeze_cash": {
-      "valuation_date": "2026-12-15",
+      "valuation_date": "2026-12-16",
       "available": true,
-      "signal_date": "2026-12-14",
-      "execution_date": "2026-12-15",
+      "signal_date": "2026-12-15",
+      "execution_date": "2026-12-16",
       "target": "513290",
       "target_name": "纳指生物",
       "decision": "VOID_FREEZE_VALID",
       "sides": 0,
-      "open": 1.925,
-      "close": 1.932,
-      "gross_return": 0.0036363636363636598,
-      "provisional_return": 0.0036363636363636598,
-      "official_nav": 0.8758991653319432,
-      "mtm_nav": 0.8790842532058776,
-      "mtm_total_return": -0.12091574679412243
+      "open": 1.903,
+      "close": 1.897,
+      "gross_return": -0.0031529164477140936,
+      "provisional_return": -0.0031529164477140936,
+      "official_nav": 0.865888889156721,
+      "mtm_nav": 0.863158813836206,
+      "mtm_total_return": -0.13684118616379404
     }
   },
   "series": {
@@ -955,6 +955,20 @@
         "daily_return": -0.0041386445938954575,
         "nav": 0.8795596514901567,
         "drawdown": -0.18582643605245808,
+        "status": "settled",
+        "execution_status": "MODEL",
+        "execution_filter": null,
+        "model_target": "513290"
+      },
+      {
+        "signal_date": "2026-12-14",
+        "execution_date": "2026-12-15",
+        "valuation_date": "2026-12-16",
+        "target": "513290",
+        "target_name": "纳指生物",
+        "daily_return": -0.011428571428571455,
+        "nav": 0.869507541187412,
+        "drawdown": -0.19513127678328712,
         "status": "settled",
         "execution_status": "MODEL",
         "execution_filter": null,
@@ -1787,6 +1801,20 @@
         "execution_status": "MODEL",
         "execution_filter": null,
         "model_target": "159981"
+      },
+      {
+        "signal_date": "2026-12-14",
+        "execution_date": "2026-12-15",
+        "valuation_date": "2026-12-16",
+        "target": "159985",
+        "target_name": "豆粕",
+        "daily_return": -0.015601302325581212,
+        "nav": 0.7594925239474265,
+        "drawdown": -0.2653921394929071,
+        "status": "settled",
+        "execution_status": "MODEL",
+        "execution_filter": null,
+        "model_target": "159985"
       }
     ],
     "freeze_cash": [
@@ -2615,6 +2643,20 @@
         "execution_status": "MODEL",
         "execution_filter": null,
         "model_target": "513290"
+      },
+      {
+        "signal_date": "2026-12-14",
+        "execution_date": "2026-12-15",
+        "valuation_date": "2026-12-16",
+        "target": "513290",
+        "target_name": "纳指生物",
+        "daily_return": -0.011428571428571455,
+        "nav": 0.865888889156721,
+        "drawdown": -0.19513127678328668,
+        "status": "settled",
+        "execution_status": "MODEL",
+        "execution_filter": null,
+        "model_target": "513290"
       }
     ]
   },
@@ -2925,10 +2967,21 @@
       },
       {
         "signal_date": "2026-12-15",
-        "execution_date": "next trading day",
+        "execution_date": "2026-12-16",
         "from": "159985",
         "to": "164824",
         "to_name": "印度",
+        "decision": "BASE",
+        "execution_status": "MODEL",
+        "execution_filter": null,
+        "note": null
+      },
+      {
+        "signal_date": "2026-12-16",
+        "execution_date": "next trading day",
+        "from": "164824",
+        "to": "513290",
+        "to_name": "纳指生物",
         "decision": "BASE",
         "execution_status": "MODEL",
         "execution_filter": null,
@@ -3467,12 +3520,19 @@
         "daily_return": -0.0010893246187363426,
         "drawdown": -0.10009813542688906,
         "status": "close"
+      },
+      {
+        "date": "2026-12-16",
+        "nav": 0.9106699751861042,
+        "daily_return": 0.0005452562704471031,
+        "drawdown": -0.09960745829244355,
+        "status": "close"
       }
     ],
     "mark_to_market": {
-      "valuation_date": "2026-12-15",
-      "nav": 0.9101736972704715,
-      "total_return": -0.08982630272952852
+      "valuation_date": "2026-12-16",
+      "nav": 0.9106699751861042,
+      "total_return": -0.08933002481389585
     }
   },
   "notes": [
