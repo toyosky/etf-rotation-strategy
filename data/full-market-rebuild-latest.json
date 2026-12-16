@@ -3,121 +3,43 @@
   "source": "Tencent HFQ latest daily bar merged with frozen 2026-09-17 Supabase archive",
   "update_method": "research only, no live PostgreSQL writes",
   "snapshot_symbols": 2003,
-  "snapshot_rows": 1488451,
+  "snapshot_rows": 1488467,
   "listed_requested": 2024,
-  "requested_for_update": 2024,
-  "symbols_with_asof_close": 1933,
-  "asof_coverage": 0.9550395256916996,
-  "refresh_rows": 32919,
+  "requested_for_update": 91,
+  "symbols_with_asof_close": 1949,
+  "asof_coverage": 0.9629446640316206,
+  "refresh_rows": 1806,
   "refresh_batches": {
-    "jobs": 169,
-    "existing": 2001,
+    "jobs": 8,
+    "existing": 68,
     "bootstrap": 23,
     "recovery": [
       {
         "round": 1,
-        "remaining": 91,
-        "rows": 1070,
-        "batches": 19
+        "remaining": 78,
+        "rows": 536,
+        "batches": 14
       },
       {
         "round": 2,
-        "remaining": 91,
-        "rows": 718,
-        "batches": 16
+        "remaining": 75,
+        "rows": 539,
+        "batches": 14
       }
     ]
   },
   "query_batch_errors": [
     {
       "symbols": [
-        "159371"
-      ],
-      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
-    },
-    {
-      "symbols": [
         "159528"
       ],
       "error": "Empty Tencent kline response"
     },
     {
       "symbols": [
-        "159658"
-      ],
-      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
-    },
-    {
-      "symbols": [
-        "159659"
-      ],
-      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
-    },
-    {
-      "symbols": [
-        "160635"
-      ],
-      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
-    },
-    {
-      "symbols": [
-        "159837"
-      ],
-      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
-    },
-    {
-      "symbols": [
-        "163418"
-      ],
-      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
-    },
-    {
-      "symbols": [
-        "163503"
-      ],
-      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
-    },
-    {
-      "symbols": [
-        "162703"
-      ],
-      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
-    },
-    {
-      "symbols": [
-        "162711"
-      ],
-      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
-    },
-    {
-      "symbols": [
         "165512"
       ],
-      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
-    },
-    {
-      "symbols": [
-        "501306"
-      ],
-      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
-    },
-    {
-      "symbols": [
-        "501307"
-      ],
-      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
-    },
-    {
-      "symbols": [
-        "510040"
-      ],
-      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
-    },
-    {
-      "symbols": [
-        "510050"
-      ],
-      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+      "error": "Empty Tencent kline response"
     },
     {
       "symbols": [
@@ -127,75 +49,15 @@
     },
     {
       "symbols": [
-        "515050"
-      ],
-      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
-    },
-    {
-      "symbols": [
-        "518680"
-      ],
-      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
-    },
-    {
-      "symbols": [
-        "520820"
-      ],
-      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
-    },
-    {
-      "symbols": [
-        "520830"
-      ],
-      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
-    },
-    {
-      "symbols": [
         "530080"
       ],
       "error": "Empty Tencent kline response"
     },
     {
       "symbols": [
-        "560710"
-      ],
-      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
-    },
-    {
-      "symbols": [
-        "561000"
-      ],
-      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
-    },
-    {
-      "symbols": [
-        "561010"
-      ],
-      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
-    },
-    {
-      "symbols": [
         "563280"
       ],
-      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
-    },
-    {
-      "symbols": [
-        "589330"
-      ],
-      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
-    },
-    {
-      "symbols": [
-        "589520"
-      ],
-      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
-    },
-    {
-      "symbols": [
-        "589550"
-      ],
-      "error": "{'code': 'SKILL_006_2', 'message': '查询dayK线失败：error_type=2 suggest=2 msg=服务限频'}"
+      "error": "Empty Tencent kline response"
     },
     {
       "symbols": [
@@ -506,27 +368,165 @@
     {
       "symbols": [
         "159528"
+      ],
+      "error": "Empty Tencent kline response"
+    },
+    {
+      "symbols": [
+        "165512"
+      ],
+      "error": "Empty Tencent kline response"
+    },
+    {
+      "symbols": [
+        "512390"
+      ],
+      "error": "Empty Tencent kline response"
+    },
+    {
+      "symbols": [
+        "530080"
+      ],
+      "error": "Empty Tencent kline response"
+    },
+    {
+      "symbols": [
+        "563280"
+      ],
+      "error": "Empty Tencent kline response"
+    },
+    {
+      "symbols": [
+        "160137"
+      ],
+      "error": "Empty Tencent kline response"
+    },
+    {
+      "symbols": [
+        "160420"
+      ],
+      "error": "Empty Tencent kline response"
+    },
+    {
+      "symbols": [
+        "160516"
+      ],
+      "error": "Empty Tencent kline response"
+    },
+    {
+      "symbols": [
+        "160634"
+      ],
+      "error": "Empty Tencent kline response"
+    },
+    {
+      "symbols": [
+        "160636"
+      ],
+      "error": "Empty Tencent kline response"
+    },
+    {
+      "symbols": [
+        "161628"
+      ],
+      "error": "Empty Tencent kline response"
+    },
+    {
+      "symbols": [
+        "161721"
+      ],
+      "error": "Empty Tencent kline response"
+    },
+    {
+      "symbols": [
+        "161723"
+      ],
+      "error": "Empty Tencent kline response"
+    },
+    {
+      "symbols": [
+        "162107"
+      ],
+      "error": "Empty Tencent kline response"
+    },
+    {
+      "symbols": [
+        "163209"
+      ],
+      "error": "Empty Tencent kline response"
+    },
+    {
+      "symbols": [
+        "164401"
+      ],
+      "error": "Empty Tencent kline response"
+    },
+    {
+      "symbols": [
+        "164402"
+      ],
+      "error": "Empty Tencent kline response"
+    },
+    {
+      "symbols": [
+        "164818"
+      ],
+      "error": "Empty Tencent kline response"
+    },
+    {
+      "symbols": [
+        "164905"
+      ],
+      "error": "Empty Tencent kline response"
+    },
+    {
+      "symbols": [
+        "164908"
+      ],
+      "error": "Empty Tencent kline response"
+    },
+    {
+      "symbols": [
+        "165310"
+      ],
+      "error": "Empty Tencent kline response"
+    },
+    {
+      "symbols": [
+        "165312"
+      ],
+      "error": "Empty Tencent kline response"
+    },
+    {
+      "symbols": [
+        "165523"
+      ],
+      "error": "Empty Tencent kline response"
+    },
+    {
+      "symbols": [
+        "165524"
       ],
       "error": "Empty Tencent kline response"
     }
   ],
-  "query_error_count": 107,
+  "query_error_count": 84,
   "overlap_revision": {
-    "count": 30986,
+    "count": 1790,
     "median_abs_pct": 0.0,
-    "over_1pct": 136,
-    "over_5pct": 1
+    "over_1pct": 0,
+    "over_5pct": 0
   },
   "stage_counts": {
-    "NONE": 1656,
-    "REBUILDING_QUALIFIED": 211,
-    "DATA_STALE": 68,
+    "NONE": 1668,
+    "REBUILDING_QUALIFIED": 215,
+    "DATA_STALE": 52,
     "CROSS_DETECTED": 48,
     "DATA_MISSING": 23,
     "REBUILD_WATCH": 17,
     "EXCLUDED_CASH_MANAGEMENT": 1
   },
-  "raw_qualified": 211,
+  "raw_qualified": 215,
   "strict_qualified": 55,
   "raw_qualified_symbols": [
     "501064",
@@ -562,6 +562,7 @@
     "563620",
     "159916",
     "159290",
+    "168301",
     "159541",
     "159902",
     "159550",
@@ -620,6 +621,7 @@
     "159708",
     "159087",
     "158017",
+    "161728",
     "159082",
     "159096",
     "159119",
@@ -676,6 +678,7 @@
     "517200",
     "159508",
     "517050",
+    "501065",
     "159859",
     "160326",
     "511830",
@@ -739,7 +742,8 @@
     "159157",
     "560860",
     "159903",
-    "163109"
+    "163109",
+    "160916"
   ],
   "qualified_candidates": [
     {
@@ -1301,6 +1305,23 @@
       "broad_eligible": true,
       "last_date": "2026-12-16",
       "history_bars": 301,
+      "shock10_8": false
+    },
+    {
+      "symbol": "168301",
+      "name": "东海祥龙LOF",
+      "stage": "REBUILDING_QUALIFIED",
+      "first_qualified_date": "2026-12-16",
+      "cross_date": "2026-12-15",
+      "cross_age_sessions": 1.0,
+      "annual": 0.029907841917734768,
+      "r2": 0.019927359598710837,
+      "delta_r2_1": 0.019424216119967475,
+      "avg_amount60": 24002.75,
+      "strict_eligible": false,
+      "broad_eligible": false,
+      "last_date": "2026-12-16",
+      "history_bars": 284,
       "shock10_8": false
     },
     {
@@ -2290,6 +2311,23 @@
       "shock10_8": false
     },
     {
+      "symbol": "161728",
+      "name": "招商优选LOF",
+      "stage": "REBUILDING_QUALIFIED",
+      "first_qualified_date": "2026-12-15",
+      "cross_date": "2026-12-14",
+      "cross_age_sessions": 2.0,
+      "annual": 0.36447287794728633,
+      "r2": 0.19990865641111022,
+      "delta_r2_1": 0.08467932010689716,
+      "avg_amount60": 34344.8,
+      "strict_eligible": false,
+      "broad_eligible": false,
+      "last_date": "2026-12-16",
+      "history_bars": 283,
+      "shock10_8": false
+    },
+    {
       "symbol": "159082",
       "name": "化工ETF华夏",
       "stage": "REBUILDING_QUALIFIED",
@@ -3239,6 +3277,23 @@
       "broad_eligible": false,
       "last_date": "2026-12-16",
       "history_bars": 1418,
+      "shock10_8": false
+    },
+    {
+      "symbol": "501065",
+      "name": "经典成长",
+      "stage": "REBUILDING_QUALIFIED",
+      "first_qualified_date": "2026-12-15",
+      "cross_date": "2026-12-14",
+      "cross_age_sessions": 2.0,
+      "annual": 0.033458178896447865,
+      "r2": 0.016166464556545468,
+      "delta_r2_1": 0.01475794237774597,
+      "avg_amount60": 27185.25,
+      "strict_eligible": false,
+      "broad_eligible": false,
+      "last_date": "2026-12-16",
+      "history_bars": 272,
       "shock10_8": false
     },
     {
@@ -4328,6 +4383,23 @@
       "last_date": "2026-12-16",
       "history_bars": 291,
       "shock10_8": false
+    },
+    {
+      "symbol": "160916",
+      "name": "优选LOF",
+      "stage": "REBUILDING_QUALIFIED",
+      "first_qualified_date": "2026-12-14",
+      "cross_date": "2026-12-10",
+      "cross_age_sessions": 3.0,
+      "annual": 0.2614417816436916,
+      "r2": 0.303464866779519,
+      "delta_r2_1": 0.11199592418774995,
+      "avg_amount60": 115464.5,
+      "strict_eligible": false,
+      "broad_eligible": false,
+      "last_date": "2026-12-16",
+      "history_bars": 287,
+      "shock10_8": false
     }
   ],
   "qualified_sort": "first_qualified_date descending, cross_date descending, r2 descending, symbol ascending",
@@ -4392,5 +4464,5 @@
   "data_quality_gate": "PASS",
   "data_version": "2026-09-17 frozen plus Tencent incremental HFQ to 2026-12-16",
   "limitation": "Not a full census of historical delisted ETFs; ETF NAV/premium as-of unavailable; current metadata can exclude newly launched symbols",
-  "sha256_snapshot": "058719b312c436533c9c1aeebc28a74bcf51591e2859e597160676f9c5131650"
+  "sha256_snapshot": "008713ce73bd35fd703884123aff4ad8d03b9d30faff13ecc70626ba928d7b81"
 }
