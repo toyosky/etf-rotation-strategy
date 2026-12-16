@@ -1,7 +1,7 @@
 {
   "tracking_start": "2026-09-14",
   "performance_anchor": "2026-09-14 15:00 close",
-  "settled_through": "2026-12-15",
+  "settled_through": "2026-12-16",
   "cost_per_side": 0.0006,
   "execution_rules": {
     "09:31_drop_ratio": 0.97,
@@ -503,11 +503,11 @@
         },
         {
           "date": "2026-12-16",
-          "nav": 0.8752240566160082,
-          "return": -0.017080745341614856,
+          "nav": 0.8779893774899924,
+          "return": -0.013975155279503104,
           "holding": "513290",
-          "status": "mark_to_market",
-          "note": "partial_day"
+          "status": "settled",
+          "note": "hold"
         }
       ],
       "trades": [
@@ -566,8 +566,8 @@
           "blocked": null
         }
       ],
-      "settled_return": -0.10956667857707858,
-      "latest_nav": 0.8752240566160082,
+      "settled_return": -0.1220106225100076,
+      "latest_nav": 0.8779893774899924,
       "latest_holding": "513290"
     },
     "original": {
@@ -1063,11 +1063,11 @@
         },
         {
           "date": "2026-12-16",
-          "nav": 0.7210412198368352,
-          "return": 0.0007342143906019505,
-          "holding": "164824",
-          "status": "mark_to_market",
-          "note": "partial_day"
+          "nav": 0.718214087246954,
+          "return": -0.0031895672649780993,
+          "holding": "513290",
+          "status": "settled",
+          "note": "switch"
         }
       ],
       "trades": [
@@ -1250,11 +1250,20 @@
           "sell_1400": 2.141,
           "buy_1405": 1.361,
           "blocked": null
+        },
+        {
+          "date": "2026-12-16",
+          "from": "164824",
+          "desired": "513290",
+          "actual": "513290",
+          "sell_1400": 1.36,
+          "buy_1405": 1.906,
+          "blocked": null
         }
       ],
-      "settled_return": -0.27948779059591367,
-      "latest_nav": 0.7210412198368352,
-      "latest_holding": "164824"
+      "settled_return": -0.281785912753046,
+      "latest_nav": 0.718214087246954,
+      "latest_holding": "513290"
     },
     "freeze_cash": {
       "label": "Freeze → Cash",
@@ -1749,11 +1758,11 @@
         },
         {
           "date": "2026-12-16",
-          "nav": 0.9152020174560896,
-          "return": -0.017080745341614856,
+          "nav": 0.9180936510025542,
+          "return": -0.013975155279503104,
           "holding": "513290",
-          "status": "mark_to_market",
-          "note": "partial_day"
+          "status": "settled",
+          "note": "hold"
         }
       ],
       "trades": [
@@ -1812,8 +1821,8 @@
           "blocked": null
         }
       ],
-      "settled_return": -0.06889399803835439,
-      "latest_nav": 0.9152020174560896,
+      "settled_return": -0.08190634899744575,
+      "latest_nav": 0.9180936510025542,
       "latest_holding": "513290"
     }
   },
