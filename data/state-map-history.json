@@ -1,19 +1,5 @@
 [
   {
-    "date": "2025-12-09",
-    "breadth_count": 7,
-    "breadth_total": 14,
-    "breadth_pct": 50.0,
-    "cash_score": 0.0,
-    "top1": "161226",
-    "top1_score": 30.660823,
-    "top2": "513290",
-    "top2_score": 2.083418,
-    "gap_raw": 28.577405,
-    "gap_percentile": 99.6,
-    "quadrant": "TREND_EXPANSION"
-  },
-  {
     "date": "2025-12-10",
     "breadth_count": 7,
     "breadth_total": 14,
@@ -3525,6 +3511,20 @@
     "top2_score": 0.492584,
     "gap_raw": 0.063894,
     "gap_percentile": 4.4,
+    "quadrant": "DEFENSIVE_VOID"
+  },
+  {
+    "date": "2026-12-23",
+    "breadth_count": 6,
+    "breadth_total": 14,
+    "breadth_pct": 42.9,
+    "cash_score": 0.0,
+    "top1": "159981",
+    "top1_score": 0.672545,
+    "top2": "513290",
+    "top2_score": 0.512801,
+    "gap_raw": 0.159745,
+    "gap_percentile": 11.1,
     "quadrant": "DEFENSIVE_VOID",
     "updated_by": "github_action",
     "definition": "breadth=share(score>cash_score); leadership=rolling252 percentile(top1_score-top2_score)"
