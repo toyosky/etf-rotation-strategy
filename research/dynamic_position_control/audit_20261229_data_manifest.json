@@ -1,0 +1,143 @@
+{
+  "cutoff": "2026-12-25",
+  "readme_blob": "35a9ca7b89da760cb87bfba9c1f0ad838a995ee9",
+  "sql": "select symbol,count(*) n,count(distinct date) nd,min(date) first,max(date) last,count(*) filter(where open<=0 or close<=0 or low<=0 or high<low or open is null or close is null or low is null or high is null) bad,md5(string_agg(json_build_array(date,open,high,low,close,amount)::text,'|' order by date)) hash from public.daily_bars where symbol in ('159934','159985','161226','513100','159957','159509','513290','159529','159981','501018','513530','511380','164824','511220','513500') and date<='2026-12-25' group by symbol order by symbol",
+  "rows": [
+    {
+      "symbol": "159509",
+      "n": 821,
+      "nd": 821,
+      "first": "2023-08-08",
+      "last": "2026-12-25",
+      "bad": 0,
+      "hash": "722c7305968a3bc46bcf34d857670cc5"
+    },
+    {
+      "symbol": "159529",
+      "n": 696,
+      "nd": 696,
+      "first": "2024-02-02",
+      "last": "2026-12-25",
+      "bad": 0,
+      "hash": "15ade70452b5e4a0cbc4ce055a8cd63a"
+    },
+    {
+      "symbol": "159934",
+      "n": 3169,
+      "nd": 3169,
+      "first": "2013-12-16",
+      "last": "2026-12-25",
+      "bad": 0,
+      "hash": "b0c169b610f15c574b958595f59a03bf"
+    },
+    {
+      "symbol": "159957",
+      "n": 2178,
+      "nd": 2178,
+      "first": "2018-01-04",
+      "last": "2026-12-25",
+      "bad": 0,
+      "hash": "fe766df1c5a784da6eb2ca76afa63868"
+    },
+    {
+      "symbol": "159981",
+      "n": 1682,
+      "nd": 1682,
+      "first": "2020-01-17",
+      "last": "2026-12-25",
+      "bad": 0,
+      "hash": "8682f81d41776a2e90b465c97cd63520"
+    },
+    {
+      "symbol": "159985",
+      "n": 1712,
+      "nd": 1712,
+      "first": "2019-12-05",
+      "last": "2026-12-25",
+      "bad": 0,
+      "hash": "17103cdfcd2c5814a5745257344d08c9"
+    },
+    {
+      "symbol": "161226",
+      "n": 2758,
+      "nd": 2758,
+      "first": "2015-08-17",
+      "last": "2026-12-25",
+      "bad": 0,
+      "hash": "2c704e67f186bf38828d938101d13d8d"
+    },
+    {
+      "symbol": "164824",
+      "n": 2038,
+      "nd": 2038,
+      "first": "2018-08-01",
+      "last": "2026-12-25",
+      "bad": 0,
+      "hash": "4e17dd47b153d8186065e951acc590bc"
+    },
+    {
+      "symbol": "501018",
+      "n": 2549,
+      "nd": 2549,
+      "first": "2016-06-28",
+      "last": "2026-12-25",
+      "bad": 0,
+      "hash": "57b8ad588947abd244a0a354f6bae8fd"
+    },
+    {
+      "symbol": "511220",
+      "n": 2918,
+      "nd": 2918,
+      "first": "2014-12-16",
+      "last": "2026-12-25",
+      "bad": 0,
+      "hash": "92052779382fed33b8cb74cf1c8e751c"
+    },
+    {
+      "symbol": "511380",
+      "n": 1632,
+      "nd": 1632,
+      "first": "2020-04-07",
+      "last": "2026-12-25",
+      "bad": 0,
+      "hash": "caf1a8b0c96230d5f37ffeb4520cf0e6"
+    },
+    {
+      "symbol": "513100",
+      "n": 3311,
+      "nd": 3311,
+      "first": "2013-05-15",
+      "last": "2026-12-25",
+      "bad": 0,
+      "hash": "cf9a6bc50587ac25b5770cfecd12c8c3"
+    },
+    {
+      "symbol": "513290",
+      "n": 1049,
+      "nd": 1049,
+      "first": "2022-08-29",
+      "last": "2026-12-25",
+      "bad": 0,
+      "hash": "38848a68aeaa42378386486e28d96e7c"
+    },
+    {
+      "symbol": "513500",
+      "n": 3147,
+      "nd": 3147,
+      "first": "2014-01-15",
+      "last": "2026-12-25",
+      "bad": 0,
+      "hash": "eeb335ed3eaa9817be94a8e863fcdb38"
+    },
+    {
+      "symbol": "513530",
+      "n": 1135,
+      "nd": 1135,
+      "first": "2022-04-25",
+      "last": "2026-12-25",
+      "bad": 0,
+      "hash": "1a99d0ca9a935ee795872e5a959ff64b"
+    }
+  ],
+  "total": 30795
+}
