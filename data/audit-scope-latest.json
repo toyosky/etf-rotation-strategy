@@ -1,6 +1,6 @@
 {
   "version": "category-audit-scope-v1",
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-28",
   "source_ols": "data/fundamental-audit-trigger.json:next_strategy_target.model_target",
   "source_rebuild": "data/full-market-rebuild-latest.json:qualified_candidates",
   "data_quality_gate": "PASS",
@@ -13,32 +13,21 @@
     "source": "user confirmed discretionary exits of 159981 and 159529",
     "note": "Actual holding is manually reported and may become stale; never use as automatic broker synchronization."
   },
-  "all_market_rebuild_count": 109,
-  "new_rebuild_count": 29,
-  "unique_symbols": 110,
-  "category_count": 30,
+  "all_market_rebuild_count": 66,
+  "new_rebuild_count": 28,
+  "unique_symbols": 67,
+  "category_count": 26,
   "categories": [
     {
       "category_id": "US_TECH",
       "category_name": "美股科技",
       "drivers": "科技盈利、半导体需求、利率和权重集中",
-      "count": 5,
-      "category_first_qualified_date": "2026-12-23",
+      "count": 2,
+      "category_first_qualified_date": "2026-12-25",
       "category_onset_symbols": [
-        "159501",
-        "159509",
-        "161130"
+        "161128"
       ],
       "qualification_cohorts": [
-        {
-          "date": "2026-12-23",
-          "count": 3,
-          "symbols": [
-            "159501",
-            "159509",
-            "161130"
-          ]
-        },
         {
           "date": "2026-12-25",
           "count": 1,
@@ -47,9 +36,9 @@
           ]
         }
       ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-25",
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-28",
       "ols_top1": "513100",
-      "new_today_count": 1,
+      "new_today_count": 0,
       "needs_review": false,
       "members": [
         {
@@ -75,53 +64,8 @@
           ],
           "first_qualified_date": "2026-12-25",
           "cross_date": "2026-12-24",
-          "annual": 0.28382612792611117,
-          "r2": 0.047274783923601627,
-          "new_today": true,
-          "category": "US_TECH",
-          "classification_rule": "metadata",
-          "needs_review": false
-        },
-        {
-          "symbol": "159501",
-          "name": "纳指ETF嘉实",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-23",
-          "cross_date": "2026-12-22",
-          "annual": 0.9006713948915375,
-          "r2": 0.3787548546430657,
-          "new_today": false,
-          "category": "US_TECH",
-          "classification_rule": "metadata",
-          "needs_review": false
-        },
-        {
-          "symbol": "159509",
-          "name": "纳指科技ETF景顺",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-23",
-          "cross_date": "2026-12-22",
-          "annual": 1.4603877837628176,
-          "r2": 0.30567477736021986,
-          "new_today": false,
-          "category": "US_TECH",
-          "classification_rule": "metadata",
-          "needs_review": false
-        },
-        {
-          "symbol": "161130",
-          "name": "纳斯达克100LOF",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-23",
-          "cross_date": "2026-12-22",
-          "annual": 0.7128434532208381,
-          "r2": 0.3294645721892788,
+          "annual": 0.3206291397376251,
+          "r2": 0.06598684682468836,
           "new_today": false,
           "category": "US_TECH",
           "classification_rule": "metadata",
@@ -133,369 +77,95 @@
       "category_id": "HK_BROAD",
       "category_name": "港股宽基",
       "drivers": "港股指数权重、南向资金、离岸流动性与政策",
-      "count": 69,
-      "category_first_qualified_date": "2026-12-23",
+      "count": 21,
+      "category_first_qualified_date": "2026-12-24",
       "category_onset_symbols": [
-        "159040",
-        "159117",
-        "159118",
-        "159127",
-        "159179",
-        "159220",
-        "159266",
-        "159281",
-        "159333",
-        "159568",
-        "159792",
-        "159850",
-        "159954",
-        "159960",
-        "513040",
-        "513090",
-        "513630",
-        "513690",
-        "513720",
-        "513770",
-        "513910",
-        "520610",
-        "520630",
-        "520650",
-        "520660",
-        "520740",
-        "520790",
-        "520810",
-        "520900",
-        "520910"
+        "158000",
+        "159091",
+        "159277",
+        "159302",
+        "159331",
+        "159519",
+        "160125",
+        "501305",
+        "513170",
+        "513190",
+        "513530",
+        "513810",
+        "513820",
+        "513830"
       ],
       "qualification_cohorts": [
         {
-          "date": "2026-12-23",
-          "count": 30,
-          "symbols": [
-            "159040",
-            "159117",
-            "159118",
-            "159127",
-            "159179",
-            "159220",
-            "159266",
-            "159281",
-            "159333",
-            "159568",
-            "159792",
-            "159850",
-            "159954",
-            "159960",
-            "513040",
-            "513090",
-            "513630",
-            "513690",
-            "513720",
-            "513770",
-            "513910",
-            "520610",
-            "520630",
-            "520650",
-            "520660",
-            "520740",
-            "520790",
-            "520810",
-            "520900",
-            "520910"
-          ]
-        },
-        {
           "date": "2026-12-24",
-          "count": 23,
+          "count": 14,
           "symbols": [
             "158000",
             "159091",
-            "159109",
             "159277",
             "159302",
-            "159318",
             "159331",
             "159519",
-            "159788",
             "160125",
-            "160717",
-            "161831",
             "501305",
             "513170",
             "513190",
             "513530",
             "513810",
             "513820",
-            "513830",
-            "513990",
-            "520560",
-            "520940",
-            "520950"
+            "513830"
           ]
         },
         {
           "date": "2026-12-25",
-          "count": 16,
+          "count": 5,
           "symbols": [
             "159271",
-            "159312",
-            "159365",
-            "159711",
-            "159712",
-            "159920",
             "501301",
             "513140",
-            "513210",
-            "513600",
-            "513660",
-            "513900",
             "520770",
-            "520820",
-            "520960",
             "526070"
+          ]
+        },
+        {
+          "date": "2026-12-28",
+          "count": 2,
+          "symbols": [
+            "160924",
+            "501306"
           ]
         }
       ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-25",
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-28",
       "ols_top1": null,
-      "new_today_count": 16,
+      "new_today_count": 2,
       "needs_review": false,
       "members": [
         {
-          "symbol": "159271",
-          "name": "恒生ETF鹏华",
+          "symbol": "160924",
+          "name": "恒生指数LOF",
           "roles": [
             "REBUILD_QUALIFIED"
           ],
-          "first_qualified_date": "2026-12-25",
-          "cross_date": "2026-12-24",
-          "annual": 0.1187376435409977,
-          "r2": 0.055949119446775386,
+          "first_qualified_date": "2026-12-28",
+          "cross_date": "2026-12-25",
+          "annual": 0.0713287471414823,
+          "r2": 0.032264227956457,
           "new_today": true,
           "category": "HK_BROAD",
           "classification_rule": "metadata",
           "needs_review": false
         },
         {
-          "symbol": "159312",
-          "name": "恒指港股通ETF广发",
+          "symbol": "501306",
+          "name": "港股高股息LOFC",
           "roles": [
             "REBUILD_QUALIFIED"
           ],
-          "first_qualified_date": "2026-12-25",
-          "cross_date": "2026-12-24",
-          "annual": 0.23196334442721178,
-          "r2": 0.14662256344465074,
-          "new_today": true,
-          "category": "HK_BROAD",
-          "classification_rule": "metadata",
-          "needs_review": false
-        },
-        {
-          "symbol": "159365",
-          "name": "恒指港股通ETF富国",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-25",
-          "cross_date": "2026-12-24",
-          "annual": 0.1654091730631908,
-          "r2": 0.10015192348371238,
-          "new_today": true,
-          "category": "HK_BROAD",
-          "classification_rule": "metadata",
-          "needs_review": false
-        },
-        {
-          "symbol": "159711",
-          "name": "港股通50ETF华夏",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-25",
-          "cross_date": "2026-12-24",
-          "annual": 0.07145812077613467,
-          "r2": 0.013924242538639553,
-          "new_today": true,
-          "category": "HK_BROAD",
-          "classification_rule": "metadata",
-          "needs_review": false
-        },
-        {
-          "symbol": "159712",
-          "name": "港股通50ETF国泰",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-25",
-          "cross_date": "2026-12-24",
-          "annual": 0.10413730683078937,
-          "r2": 0.027314479302546824,
-          "new_today": true,
-          "category": "HK_BROAD",
-          "classification_rule": "metadata",
-          "needs_review": false
-        },
-        {
-          "symbol": "159920",
-          "name": "恒生ETF华夏",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-25",
-          "cross_date": "2026-12-24",
-          "annual": 0.2375013361329119,
-          "r2": 0.17871603189764695,
-          "new_today": true,
-          "category": "HK_BROAD",
-          "classification_rule": "metadata",
-          "needs_review": false
-        },
-        {
-          "symbol": "501301",
-          "name": "香港大盘LOF",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-25",
-          "cross_date": "2026-12-24",
-          "annual": 0.2577351465660196,
-          "r2": 0.1996919509217403,
-          "new_today": true,
-          "category": "HK_BROAD",
-          "classification_rule": "metadata",
-          "needs_review": false
-        },
-        {
-          "symbol": "513140",
-          "name": "港股通金融ETF华泰柏瑞",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-25",
-          "cross_date": "2026-12-24",
-          "annual": 0.2213813063718968,
-          "r2": 0.06417162495726325,
-          "new_today": true,
-          "category": "HK_BROAD",
-          "classification_rule": "metadata",
-          "needs_review": false
-        },
-        {
-          "symbol": "513210",
-          "name": "恒生ETF易方达",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-25",
-          "cross_date": "2026-12-24",
-          "annual": 0.1900337912863741,
-          "r2": 0.12299547653562792,
-          "new_today": true,
-          "category": "HK_BROAD",
-          "classification_rule": "metadata",
-          "needs_review": false
-        },
-        {
-          "symbol": "513600",
-          "name": "恒生指数ETF南方",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-25",
-          "cross_date": "2026-12-24",
-          "annual": 0.18268302398147607,
-          "r2": 0.11602441738297864,
-          "new_today": true,
-          "category": "HK_BROAD",
-          "classification_rule": "metadata",
-          "needs_review": false
-        },
-        {
-          "symbol": "513660",
-          "name": "恒生ETF华夏",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-25",
-          "cross_date": "2026-12-24",
-          "annual": 0.1961375252397859,
-          "r2": 0.12269579200580205,
-          "new_today": true,
-          "category": "HK_BROAD",
-          "classification_rule": "metadata",
-          "needs_review": false
-        },
-        {
-          "symbol": "513900",
-          "name": "港股通100ETF华安",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-25",
-          "cross_date": "2026-12-24",
-          "annual": 0.3357263840916982,
-          "r2": 0.12033620684084145,
-          "new_today": true,
-          "category": "HK_BROAD",
-          "classification_rule": "metadata",
-          "needs_review": false
-        },
-        {
-          "symbol": "520770",
-          "name": "恒指港股通ETF建信",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-25",
-          "cross_date": "2026-12-24",
-          "annual": 0.1500921515079534,
-          "r2": 0.07191389118638436,
-          "new_today": true,
-          "category": "HK_BROAD",
-          "classification_rule": "metadata",
-          "needs_review": false
-        },
-        {
-          "symbol": "520820",
-          "name": "恒指港股通ETF汇添富",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-25",
-          "cross_date": "2026-12-24",
-          "annual": 0.19139469890063587,
-          "r2": 0.12702052679540876,
-          "new_today": true,
-          "category": "HK_BROAD",
-          "classification_rule": "metadata",
-          "needs_review": false
-        },
-        {
-          "symbol": "520960",
-          "name": "恒指港股通ETF嘉实",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-25",
-          "cross_date": "2026-12-24",
-          "annual": 0.20512433950187203,
-          "r2": 0.13761090762640427,
-          "new_today": true,
-          "category": "HK_BROAD",
-          "classification_rule": "metadata",
-          "needs_review": false
-        },
-        {
-          "symbol": "526070",
-          "name": "恒指港股通ETF博时",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-25",
-          "cross_date": "2026-12-24",
-          "annual": 0.12137630452021653,
-          "r2": 0.07059755204307816,
+          "first_qualified_date": "2026-12-28",
+          "cross_date": "2026-12-25",
+          "annual": 0.23938115088315426,
+          "r2": 0.1493120040680479,
           "new_today": true,
           "category": "HK_BROAD",
           "classification_rule": "metadata",
@@ -509,23 +179,8 @@
           ],
           "first_qualified_date": "2026-12-24",
           "cross_date": "2026-12-23",
-          "annual": 0.6054292844991127,
-          "r2": 0.3375015013372641,
-          "new_today": false,
-          "category": "HK_BROAD",
-          "classification_rule": "metadata",
-          "needs_review": false
-        },
-        {
-          "symbol": "159040",
-          "name": "港股通互联网ETF鹏华",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-23",
-          "cross_date": "2026-12-22",
-          "annual": 0.6158980439789477,
-          "r2": 0.39502779694697765,
+          "annual": 0.6652038282758046,
+          "r2": 0.40857282037033293,
           "new_today": false,
           "category": "HK_BROAD",
           "classification_rule": "metadata",
@@ -539,113 +194,23 @@
           ],
           "first_qualified_date": "2026-12-24",
           "cross_date": "2026-12-23",
-          "annual": 0.6487352488075575,
-          "r2": 0.33629033685133936,
+          "annual": 0.7201251676569562,
+          "r2": 0.41153151736773264,
           "new_today": false,
           "category": "HK_BROAD",
           "classification_rule": "metadata",
           "needs_review": false
         },
         {
-          "symbol": "159109",
-          "name": "恒生50ETF景顺",
+          "symbol": "159271",
+          "name": "恒生ETF鹏华",
           "roles": [
             "REBUILD_QUALIFIED"
           ],
-          "first_qualified_date": "2026-12-24",
-          "cross_date": "2026-12-23",
-          "annual": 0.3889406455347464,
-          "r2": 0.28390506879112976,
-          "new_today": false,
-          "category": "HK_BROAD",
-          "classification_rule": "metadata",
-          "needs_review": false
-        },
-        {
-          "symbol": "159117",
-          "name": "港股通红利低波ETF鹏华",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-23",
-          "cross_date": "2026-12-22",
-          "annual": 0.3678605255695222,
-          "r2": 0.5038753194067809,
-          "new_today": false,
-          "category": "HK_BROAD",
-          "classification_rule": "metadata",
-          "needs_review": false
-        },
-        {
-          "symbol": "159118",
-          "name": "港股通红利低波ETF华夏",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-23",
-          "cross_date": "2026-12-22",
-          "annual": 0.39947165804549645,
-          "r2": 0.503638651939349,
-          "new_today": false,
-          "category": "HK_BROAD",
-          "classification_rule": "metadata",
-          "needs_review": false
-        },
-        {
-          "symbol": "159127",
-          "name": "港股通红利ETF南方",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-23",
-          "cross_date": "2026-12-22",
-          "annual": 0.5670104888181895,
-          "r2": 0.44782935339938745,
-          "new_today": false,
-          "category": "HK_BROAD",
-          "classification_rule": "metadata",
-          "needs_review": false
-        },
-        {
-          "symbol": "159179",
-          "name": "港股通互联网ETF工银",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-23",
-          "cross_date": "2026-12-22",
-          "annual": 0.5289159905922116,
-          "r2": 0.350510791624831,
-          "new_today": false,
-          "category": "HK_BROAD",
-          "classification_rule": "metadata",
-          "needs_review": false
-        },
-        {
-          "symbol": "159220",
-          "name": "港股通红利低波ETF华宝",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-23",
-          "cross_date": "2026-12-22",
-          "annual": 0.37949633837081587,
-          "r2": 0.47814280475669924,
-          "new_today": false,
-          "category": "HK_BROAD",
-          "classification_rule": "metadata",
-          "needs_review": false
-        },
-        {
-          "symbol": "159266",
-          "name": "港股央企红利ETF永赢",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-23",
-          "cross_date": "2026-12-22",
-          "annual": 0.5868053808807812,
-          "r2": 0.5342726530002525,
+          "first_qualified_date": "2026-12-25",
+          "cross_date": "2026-12-24",
+          "annual": 0.11123430604944384,
+          "r2": 0.05666013341990761,
           "new_today": false,
           "category": "HK_BROAD",
           "classification_rule": "metadata",
@@ -659,23 +224,8 @@
           ],
           "first_qualified_date": "2026-12-24",
           "cross_date": "2026-12-23",
-          "annual": 0.5448230580958857,
-          "r2": 0.4224805796540132,
-          "new_today": false,
-          "category": "HK_BROAD",
-          "classification_rule": "metadata",
-          "needs_review": false
-        },
-        {
-          "symbol": "159281",
-          "name": "港股央企红利ETF天弘",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-23",
-          "cross_date": "2026-12-22",
-          "annual": 0.614257029676937,
-          "r2": 0.515691498786767,
+          "annual": 0.6636714042608662,
+          "r2": 0.5299745018934111,
           "new_today": false,
           "category": "HK_BROAD",
           "classification_rule": "metadata",
@@ -689,23 +239,8 @@
           ],
           "first_qualified_date": "2026-12-24",
           "cross_date": "2026-12-23",
-          "annual": 0.6313895398929861,
-          "r2": 0.4462581924841882,
-          "new_today": false,
-          "category": "HK_BROAD",
-          "classification_rule": "metadata",
-          "needs_review": false
-        },
-        {
-          "symbol": "159318",
-          "name": "恒指港股通ETF银华",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-24",
-          "cross_date": "2026-12-23",
-          "annual": 0.35258332867164266,
-          "r2": 0.19517317888465047,
+          "annual": 0.732747049481332,
+          "r2": 0.5425816506931435,
           "new_today": false,
           "category": "HK_BROAD",
           "classification_rule": "metadata",
@@ -719,23 +254,8 @@
           ],
           "first_qualified_date": "2026-12-24",
           "cross_date": "2026-12-23",
-          "annual": 0.4652456309588411,
-          "r2": 0.41011691192881816,
-          "new_today": false,
-          "category": "HK_BROAD",
-          "classification_rule": "metadata",
-          "needs_review": false
-        },
-        {
-          "symbol": "159333",
-          "name": "港股央企红利ETF万家",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-23",
-          "cross_date": "2026-12-22",
-          "annual": 0.5414506761865863,
-          "r2": 0.5289112687483526,
+          "annual": 0.550908988409005,
+          "r2": 0.5129434706343606,
           "new_today": false,
           "category": "HK_BROAD",
           "classification_rule": "metadata",
@@ -749,98 +269,8 @@
           ],
           "first_qualified_date": "2026-12-24",
           "cross_date": "2026-12-23",
-          "annual": 0.4101357297385215,
-          "r2": 0.3484570930895976,
-          "new_today": false,
-          "category": "HK_BROAD",
-          "classification_rule": "metadata",
-          "needs_review": false
-        },
-        {
-          "symbol": "159568",
-          "name": "港股互联网ETF博时",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-23",
-          "cross_date": "2026-12-22",
-          "annual": 0.5759709226063048,
-          "r2": 0.3814764551294336,
-          "new_today": false,
-          "category": "HK_BROAD",
-          "classification_rule": "metadata",
-          "needs_review": false
-        },
-        {
-          "symbol": "159788",
-          "name": "港股通100ETF易方达",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-24",
-          "cross_date": "2026-12-23",
-          "annual": 3.0679562857710776,
-          "r2": 0.37818690680708567,
-          "new_today": false,
-          "category": "HK_BROAD",
-          "classification_rule": "metadata",
-          "needs_review": false
-        },
-        {
-          "symbol": "159792",
-          "name": "港股通互联网ETF富国",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-23",
-          "cross_date": "2026-12-22",
-          "annual": 0.6434257373142422,
-          "r2": 0.38793276535531773,
-          "new_today": false,
-          "category": "HK_BROAD",
-          "classification_rule": "metadata",
-          "needs_review": false
-        },
-        {
-          "symbol": "159850",
-          "name": "恒生国企ETF华夏",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-23",
-          "cross_date": "2026-12-22",
-          "annual": 0.5622946506296485,
-          "r2": 0.5371370204700101,
-          "new_today": false,
-          "category": "HK_BROAD",
-          "classification_rule": "metadata",
-          "needs_review": false
-        },
-        {
-          "symbol": "159954",
-          "name": "恒生中国企业ETF南方",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-23",
-          "cross_date": "2026-12-22",
-          "annual": 0.512551678099511,
-          "r2": 0.47251574566504007,
-          "new_today": false,
-          "category": "HK_BROAD",
-          "classification_rule": "metadata",
-          "needs_review": false
-        },
-        {
-          "symbol": "159960",
-          "name": "恒生中国企业ETF平安",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-23",
-          "cross_date": "2026-12-22",
-          "annual": 0.422236626018905,
-          "r2": 0.5241408370402905,
+          "annual": 0.4317448699640949,
+          "r2": 0.40959074393344475,
           "new_today": false,
           "category": "HK_BROAD",
           "classification_rule": "metadata",
@@ -854,38 +284,23 @@
           ],
           "first_qualified_date": "2026-12-24",
           "cross_date": "2026-12-23",
-          "annual": 0.42740061118877404,
-          "r2": 0.27844848062223604,
+          "annual": 0.4871991770722244,
+          "r2": 0.35464502413891286,
           "new_today": false,
           "category": "HK_BROAD",
           "classification_rule": "metadata",
           "needs_review": false
         },
         {
-          "symbol": "160717",
-          "name": "H股LOF",
+          "symbol": "501301",
+          "name": "香港大盘LOF",
           "roles": [
             "REBUILD_QUALIFIED"
           ],
-          "first_qualified_date": "2026-12-24",
-          "cross_date": "2026-12-23",
-          "annual": 0.2976064687677584,
-          "r2": 0.26056202134482775,
-          "new_today": false,
-          "category": "HK_BROAD",
-          "classification_rule": "metadata",
-          "needs_review": false
-        },
-        {
-          "symbol": "161831",
-          "name": "恒生国企LOF",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-24",
-          "cross_date": "2026-12-23",
-          "annual": 0.2043787565207842,
-          "r2": 0.1721847788304005,
+          "first_qualified_date": "2026-12-25",
+          "cross_date": "2026-12-24",
+          "annual": 0.24264812518114565,
+          "r2": 0.20397827519364686,
           "new_today": false,
           "category": "HK_BROAD",
           "classification_rule": "metadata",
@@ -899,38 +314,23 @@
           ],
           "first_qualified_date": "2026-12-24",
           "cross_date": "2026-12-23",
-          "annual": 0.41318710214815146,
-          "r2": 0.2785516265616095,
+          "annual": 0.556114863931708,
+          "r2": 0.39848058036702705,
           "new_today": false,
           "category": "HK_BROAD",
           "classification_rule": "metadata",
           "needs_review": false
         },
         {
-          "symbol": "513040",
-          "name": "港股通互联网ETF易方达",
+          "symbol": "513140",
+          "name": "港股通金融ETF华泰柏瑞",
           "roles": [
             "REBUILD_QUALIFIED"
           ],
-          "first_qualified_date": "2026-12-23",
-          "cross_date": "2026-12-22",
-          "annual": 0.6697123063599917,
-          "r2": 0.40501290537127776,
-          "new_today": false,
-          "category": "HK_BROAD",
-          "classification_rule": "metadata",
-          "needs_review": false
-        },
-        {
-          "symbol": "513090",
-          "name": "香港证券ETF易方达",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-23",
-          "cross_date": "2026-12-22",
-          "annual": 0.16662024482238635,
-          "r2": 0.14067135408136056,
+          "first_qualified_date": "2026-12-25",
+          "cross_date": "2026-12-24",
+          "annual": 0.30295387867782164,
+          "r2": 0.11988966190311545,
           "new_today": false,
           "category": "HK_BROAD",
           "classification_rule": "metadata",
@@ -944,8 +344,8 @@
           ],
           "first_qualified_date": "2026-12-24",
           "cross_date": "2026-12-23",
-          "annual": 0.22369874897931297,
-          "r2": 0.30754463098750584,
+          "annual": 0.24461675250166248,
+          "r2": 0.3826776250299042,
           "new_today": false,
           "category": "HK_BROAD",
           "classification_rule": "metadata",
@@ -959,8 +359,8 @@
           ],
           "first_qualified_date": "2026-12-24",
           "cross_date": "2026-12-23",
-          "annual": 0.7014610919401101,
-          "r2": 0.34361627587357824,
+          "annual": 0.7718971096342839,
+          "r2": 0.4147795112860777,
           "new_today": false,
           "category": "HK_BROAD",
           "classification_rule": "metadata",
@@ -974,68 +374,8 @@
           ],
           "first_qualified_date": "2026-12-24",
           "cross_date": "2026-12-23",
-          "annual": 0.40155079013751127,
-          "r2": 0.41844741069701663,
-          "new_today": false,
-          "category": "HK_BROAD",
-          "classification_rule": "metadata",
-          "needs_review": false
-        },
-        {
-          "symbol": "513630",
-          "name": "港股低波红利ETF摩根",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-23",
-          "cross_date": "2026-12-22",
-          "annual": 0.3624752271580429,
-          "r2": 0.49060576926139876,
-          "new_today": false,
-          "category": "HK_BROAD",
-          "classification_rule": "metadata",
-          "needs_review": false
-        },
-        {
-          "symbol": "513690",
-          "name": "港股红利ETF博时",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-23",
-          "cross_date": "2026-12-22",
-          "annual": 0.5818404827295287,
-          "r2": 0.43258737740700404,
-          "new_today": false,
-          "category": "HK_BROAD",
-          "classification_rule": "metadata",
-          "needs_review": false
-        },
-        {
-          "symbol": "513720",
-          "name": "港股互联网ETF国泰",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-23",
-          "cross_date": "2026-12-22",
-          "annual": 0.5437569008657253,
-          "r2": 0.3568436319256184,
-          "new_today": false,
-          "category": "HK_BROAD",
-          "classification_rule": "metadata",
-          "needs_review": false
-        },
-        {
-          "symbol": "513770",
-          "name": "港股互联网ETF华宝",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-23",
-          "cross_date": "2026-12-22",
-          "annual": 0.5375171604110898,
-          "r2": 0.3383267016093098,
+          "annual": 0.4919050038555155,
+          "r2": 0.529583939193333,
           "new_today": false,
           "category": "HK_BROAD",
           "classification_rule": "metadata",
@@ -1049,8 +389,8 @@
           ],
           "first_qualified_date": "2026-12-24",
           "cross_date": "2026-12-23",
-          "annual": 0.4151735894835087,
-          "r2": 0.3539036525660244,
+          "annual": 0.4250200439065974,
+          "r2": 0.40269777837839316,
           "new_today": false,
           "category": "HK_BROAD",
           "classification_rule": "metadata",
@@ -1064,8 +404,8 @@
           ],
           "first_qualified_date": "2026-12-24",
           "cross_date": "2026-12-23",
-          "annual": 0.3731047360777453,
-          "r2": 0.37226831782260084,
+          "annual": 0.470042185282709,
+          "r2": 0.4891270478045934,
           "new_today": false,
           "category": "HK_BROAD",
           "classification_rule": "metadata",
@@ -1079,218 +419,38 @@
           ],
           "first_qualified_date": "2026-12-24",
           "cross_date": "2026-12-23",
-          "annual": 0.6207461542960382,
-          "r2": 0.4413939478624529,
+          "annual": 0.7350899626159619,
+          "r2": 0.5422172988669223,
           "new_today": false,
           "category": "HK_BROAD",
           "classification_rule": "metadata",
           "needs_review": false
         },
         {
-          "symbol": "513910",
-          "name": "港股通央企红利ETF华夏",
+          "symbol": "520770",
+          "name": "恒指港股通ETF建信",
           "roles": [
             "REBUILD_QUALIFIED"
           ],
-          "first_qualified_date": "2026-12-23",
-          "cross_date": "2026-12-22",
-          "annual": 0.628492358464672,
-          "r2": 0.5522341241016868,
+          "first_qualified_date": "2026-12-25",
+          "cross_date": "2026-12-24",
+          "annual": 0.1568281980445383,
+          "r2": 0.08811899083437114,
           "new_today": false,
           "category": "HK_BROAD",
           "classification_rule": "metadata",
           "needs_review": false
         },
         {
-          "symbol": "513990",
-          "name": "港股通ETF招商",
+          "symbol": "526070",
+          "name": "恒指港股通ETF博时",
           "roles": [
             "REBUILD_QUALIFIED"
           ],
-          "first_qualified_date": "2026-12-24",
-          "cross_date": "2026-12-23",
-          "annual": 0.22935317098050012,
-          "r2": 0.17987962574408967,
-          "new_today": false,
-          "category": "HK_BROAD",
-          "classification_rule": "metadata",
-          "needs_review": false
-        },
-        {
-          "symbol": "520560",
-          "name": "香港大盘30ETF华宝",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-24",
-          "cross_date": "2026-12-23",
-          "annual": 0.46029050552832595,
-          "r2": 0.37449103116973603,
-          "new_today": false,
-          "category": "HK_BROAD",
-          "classification_rule": "metadata",
-          "needs_review": false
-        },
-        {
-          "symbol": "520610",
-          "name": "港股红利低波ETF银华",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-23",
-          "cross_date": "2026-12-22",
-          "annual": 0.3746784305814461,
-          "r2": 0.537244083768057,
-          "new_today": false,
-          "category": "HK_BROAD",
-          "classification_rule": "metadata",
-          "needs_review": false
-        },
-        {
-          "symbol": "520630",
-          "name": "港股通互联网ETF广发",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-23",
-          "cross_date": "2026-12-22",
-          "annual": 0.5620031859901371,
-          "r2": 0.38044743572603623,
-          "new_today": false,
-          "category": "HK_BROAD",
-          "classification_rule": "metadata",
-          "needs_review": false
-        },
-        {
-          "symbol": "520650",
-          "name": "港股通互联网ETF南方",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-23",
-          "cross_date": "2026-12-22",
-          "annual": 0.5634464766712364,
-          "r2": 0.3700782192034354,
-          "new_today": false,
-          "category": "HK_BROAD",
-          "classification_rule": "metadata",
-          "needs_review": false
-        },
-        {
-          "symbol": "520660",
-          "name": "港股通央企红利ETF南方",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-23",
-          "cross_date": "2026-12-22",
-          "annual": 0.5635536514257735,
-          "r2": 0.5818466673500844,
-          "new_today": false,
-          "category": "HK_BROAD",
-          "classification_rule": "metadata",
-          "needs_review": false
-        },
-        {
-          "symbol": "520740",
-          "name": "港股通互联网ETF华安",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-23",
-          "cross_date": "2026-12-22",
-          "annual": 0.5283585696952131,
-          "r2": 0.36157080018951104,
-          "new_today": false,
-          "category": "HK_BROAD",
-          "classification_rule": "metadata",
-          "needs_review": false
-        },
-        {
-          "symbol": "520790",
-          "name": "港股通互联网ETF兴业",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-23",
-          "cross_date": "2026-12-22",
-          "annual": 0.6075784236073751,
-          "r2": 0.3901446584803714,
-          "new_today": false,
-          "category": "HK_BROAD",
-          "classification_rule": "metadata",
-          "needs_review": false
-        },
-        {
-          "symbol": "520810",
-          "name": "XD港股通红利ETF易方达",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-23",
-          "cross_date": "2026-12-22",
-          "annual": 0.47101982189376557,
-          "r2": 0.4492466665238195,
-          "new_today": false,
-          "category": "HK_BROAD",
-          "classification_rule": "metadata",
-          "needs_review": false
-        },
-        {
-          "symbol": "520900",
-          "name": "港股通红利ETF广发",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-23",
-          "cross_date": "2026-12-22",
-          "annual": 0.5655377994825692,
-          "r2": 0.5609087502945309,
-          "new_today": false,
-          "category": "HK_BROAD",
-          "classification_rule": "metadata",
-          "needs_review": false
-        },
-        {
-          "symbol": "520910",
-          "name": "港股通互联网ETF华夏",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-23",
-          "cross_date": "2026-12-22",
-          "annual": 0.5170681657789482,
-          "r2": 0.34550576309101544,
-          "new_today": false,
-          "category": "HK_BROAD",
-          "classification_rule": "metadata",
-          "needs_review": false
-        },
-        {
-          "symbol": "520940",
-          "name": "港股通恒生ETF华安",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-24",
-          "cross_date": "2026-12-23",
-          "annual": 0.2300930177567031,
-          "r2": 0.14772512880771171,
-          "new_today": false,
-          "category": "HK_BROAD",
-          "classification_rule": "metadata",
-          "needs_review": false
-        },
-        {
-          "symbol": "520950",
-          "name": "港股通50ETF摩根",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-24",
-          "cross_date": "2026-12-23",
-          "annual": 0.3607537635348337,
-          "r2": 0.31098333143234436,
+          "first_qualified_date": "2026-12-25",
+          "cross_date": "2026-12-24",
+          "annual": 0.1275848585896926,
+          "r2": 0.08746079111771932,
           "new_today": false,
           "category": "HK_BROAD",
           "classification_rule": "metadata",
@@ -1299,26 +459,695 @@
       ]
     },
     {
-      "category_id": "US_EQUITY",
-      "category_name": "美股宽基",
-      "drivers": "美股盈利、利率、估值、汇率与指数权重",
-      "count": 7,
-      "category_first_qualified_date": "2026-12-23",
+      "category_id": "CN_BANKS",
+      "category_name": "A股银行",
+      "drivers": "净息差、信贷需求、资产质量、分红、地产与地方债",
+      "count": 18,
+      "category_first_qualified_date": "2026-12-24",
       "category_onset_symbols": [
-        "159612",
-        "513500",
-        "513650"
+        "517900"
       ],
       "qualification_cohorts": [
         {
-          "date": "2026-12-23",
-          "count": 3,
+          "date": "2026-12-24",
+          "count": 1,
           "symbols": [
-            "159612",
-            "513500",
-            "513650"
+            "517900"
           ]
         },
+        {
+          "date": "2026-12-28",
+          "count": 17,
+          "symbols": [
+            "159253",
+            "159887",
+            "160631",
+            "161029",
+            "161121",
+            "501025",
+            "512410",
+            "512700",
+            "512730",
+            "512800",
+            "512820",
+            "515020",
+            "515290",
+            "516210",
+            "516310",
+            "560670",
+            "561530"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-28",
+      "ols_top1": null,
+      "new_today_count": 17,
+      "needs_review": false,
+      "members": [
+        {
+          "symbol": "159253",
+          "name": "银行ETF博时",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-28",
+          "cross_date": "2026-12-25",
+          "annual": 0.16290144946857632,
+          "r2": 0.08210367777080663,
+          "new_today": true,
+          "category": "CN_BANKS",
+          "classification_rule": "metadata",
+          "needs_review": false
+        },
+        {
+          "symbol": "159887",
+          "name": "银行ETF富国",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-28",
+          "cross_date": "2026-12-25",
+          "annual": 0.16988566505304092,
+          "r2": 0.08866488226033653,
+          "new_today": true,
+          "category": "CN_BANKS",
+          "classification_rule": "metadata",
+          "needs_review": false
+        },
+        {
+          "symbol": "160631",
+          "name": "银行LOF基金",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-28",
+          "cross_date": "2026-12-25",
+          "annual": 0.17208217129515258,
+          "r2": 0.09895244959232807,
+          "new_today": true,
+          "category": "CN_BANKS",
+          "classification_rule": "metadata",
+          "needs_review": false
+        },
+        {
+          "symbol": "161029",
+          "name": "银行龙头LOF",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-28",
+          "cross_date": "2026-12-25",
+          "annual": 0.14137416498579647,
+          "r2": 0.0657661657332046,
+          "new_today": true,
+          "category": "CN_BANKS",
+          "classification_rule": "metadata",
+          "needs_review": false
+        },
+        {
+          "symbol": "161121",
+          "name": "银行LOF易方达",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-28",
+          "cross_date": "2026-12-25",
+          "annual": 0.11443423988941714,
+          "r2": 0.04866288298679555,
+          "new_today": true,
+          "category": "CN_BANKS",
+          "classification_rule": "metadata",
+          "needs_review": false
+        },
+        {
+          "symbol": "501025",
+          "name": "香港银行LOF",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-28",
+          "cross_date": "2026-12-25",
+          "annual": 0.27569013045799395,
+          "r2": 0.07187105645138792,
+          "new_today": true,
+          "category": "CN_BANKS",
+          "classification_rule": "metadata",
+          "needs_review": false
+        },
+        {
+          "symbol": "512410",
+          "name": "银行ETF广发",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-28",
+          "cross_date": "2026-12-25",
+          "annual": 0.14752220123636328,
+          "r2": 0.07281838291114218,
+          "new_today": true,
+          "category": "CN_BANKS",
+          "classification_rule": "metadata",
+          "needs_review": false
+        },
+        {
+          "symbol": "512700",
+          "name": "银行ETF南方",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-28",
+          "cross_date": "2026-12-25",
+          "annual": 0.14094744554489713,
+          "r2": 0.09499916296884037,
+          "new_today": true,
+          "category": "CN_BANKS",
+          "classification_rule": "metadata",
+          "needs_review": false
+        },
+        {
+          "symbol": "512730",
+          "name": "银行ETF鹏华",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-28",
+          "cross_date": "2026-12-25",
+          "annual": 0.14366616282409583,
+          "r2": 0.07290191181368999,
+          "new_today": true,
+          "category": "CN_BANKS",
+          "classification_rule": "metadata",
+          "needs_review": false
+        },
+        {
+          "symbol": "512800",
+          "name": "银行ETF华宝",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-28",
+          "cross_date": "2026-12-25",
+          "annual": 0.15348037072072263,
+          "r2": 0.08049560173764725,
+          "new_today": true,
+          "category": "CN_BANKS",
+          "classification_rule": "metadata",
+          "needs_review": false
+        },
+        {
+          "symbol": "512820",
+          "name": "银行ETF汇添富",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-28",
+          "cross_date": "2026-12-25",
+          "annual": 0.14286778494666064,
+          "r2": 0.08394762453558524,
+          "new_today": true,
+          "category": "CN_BANKS",
+          "classification_rule": "metadata",
+          "needs_review": false
+        },
+        {
+          "symbol": "515020",
+          "name": "银行ETF华夏",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-28",
+          "cross_date": "2026-12-25",
+          "annual": 0.1670640394809011,
+          "r2": 0.08835731988210549,
+          "new_today": true,
+          "category": "CN_BANKS",
+          "classification_rule": "metadata",
+          "needs_review": false
+        },
+        {
+          "symbol": "515290",
+          "name": "银行ETF天弘",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-28",
+          "cross_date": "2026-12-25",
+          "annual": 0.16449995517412752,
+          "r2": 0.08377144084059573,
+          "new_today": true,
+          "category": "CN_BANKS",
+          "classification_rule": "metadata",
+          "needs_review": false
+        },
+        {
+          "symbol": "516210",
+          "name": "银行ETF华安",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-28",
+          "cross_date": "2026-12-25",
+          "annual": 0.1545628735414819,
+          "r2": 0.08167419195284276,
+          "new_today": true,
+          "category": "CN_BANKS",
+          "classification_rule": "metadata",
+          "needs_review": false
+        },
+        {
+          "symbol": "516310",
+          "name": "银行ETF易方达",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-28",
+          "cross_date": "2026-12-25",
+          "annual": 0.1828028558460313,
+          "r2": 0.10247236188077968,
+          "new_today": true,
+          "category": "CN_BANKS",
+          "classification_rule": "metadata",
+          "needs_review": false
+        },
+        {
+          "symbol": "560670",
+          "name": "银行ETF华泰柏瑞",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-28",
+          "cross_date": "2026-12-25",
+          "annual": 0.13778827733129195,
+          "r2": 0.06676013593270946,
+          "new_today": true,
+          "category": "CN_BANKS",
+          "classification_rule": "metadata",
+          "needs_review": false
+        },
+        {
+          "symbol": "561530",
+          "name": "银行ETF银华",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-28",
+          "cross_date": "2026-12-25",
+          "annual": 0.17365196770071045,
+          "r2": 0.09364012557260692,
+          "new_today": true,
+          "category": "CN_BANKS",
+          "classification_rule": "metadata",
+          "needs_review": false
+        },
+        {
+          "symbol": "517900",
+          "name": "银行AH优选ETF招商",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-24",
+          "cross_date": "2026-12-23",
+          "annual": 0.6217724396369693,
+          "r2": 0.4449503515253205,
+          "new_today": false,
+          "category": "CN_BANKS",
+          "classification_rule": "metadata",
+          "needs_review": false
+        }
+      ]
+    },
+    {
+      "category_id": "CN_CONSUMER",
+      "category_name": "A股消费（不含白酒专项）",
+      "drivers": "国内消费需求、零售/食品饮料、盈利与估值",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-28",
+      "category_onset_symbols": [
+        "162415"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-28",
+          "count": 1,
+          "symbols": [
+            "162415"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-28",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": false,
+      "members": [
+        {
+          "symbol": "162415",
+          "name": "美国消费LOF",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-28",
+          "cross_date": "2026-12-25",
+          "annual": 0.13625668159024173,
+          "r2": 0.04225434241471271,
+          "new_today": true,
+          "category": "CN_CONSUMER",
+          "classification_rule": "name_specific",
+          "needs_review": false
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_159021",
+      "category_name": "待核实：大盘价值ETF华夏",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-28",
+      "category_onset_symbols": [
+        "159021"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-28",
+          "count": 1,
+          "symbols": [
+            "159021"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-28",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "159021",
+          "name": "大盘价值ETF华夏",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-28",
+          "cross_date": "2026-12-25",
+          "annual": 0.12317498337967736,
+          "r2": 0.10752240452188833,
+          "new_today": true,
+          "category": "UNCLASSIFIED_159021",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_159391",
+      "category_name": "待核实：大盘价值ETF博时",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-28",
+      "category_onset_symbols": [
+        "159391"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-28",
+          "count": 1,
+          "symbols": [
+            "159391"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-28",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "159391",
+          "name": "大盘价值ETF博时",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-28",
+          "cross_date": "2026-12-25",
+          "annual": 0.1308396663440663,
+          "r2": 0.10895514642591642,
+          "new_today": true,
+          "category": "UNCLASSIFIED_159391",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_160716",
+      "category_name": "待核实：基本面50LOF",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-28",
+      "category_onset_symbols": [
+        "160716"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-28",
+          "count": 1,
+          "symbols": [
+            "160716"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-28",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "160716",
+          "name": "基本面50LOF",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-28",
+          "cross_date": "2026-12-25",
+          "annual": 0.15049370874299473,
+          "r2": 0.15748447122627096,
+          "new_today": true,
+          "category": "UNCLASSIFIED_160716",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_161233",
+      "category_name": "待核实：国投瑞泰LOF",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-28",
+      "category_onset_symbols": [
+        "161233"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-28",
+          "count": 1,
+          "symbols": [
+            "161233"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-28",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "161233",
+          "name": "国投瑞泰LOF",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-28",
+          "cross_date": "2026-12-23",
+          "annual": 0.1201218034393865,
+          "r2": 0.14436863845202863,
+          "new_today": true,
+          "category": "UNCLASSIFIED_161233",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_501210",
+      "category_name": "待核实：交银智选星光FOF",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-28",
+      "category_onset_symbols": [
+        "501210"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-28",
+          "count": 1,
+          "symbols": [
+            "501210"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-28",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "501210",
+          "name": "交银智选星光FOF",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-28",
+          "cross_date": "2026-12-24",
+          "annual": 0.2328894294457171,
+          "r2": 0.10567124077594703,
+          "new_today": true,
+          "category": "UNCLASSIFIED_501210",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_511880",
+      "category_name": "待核实：银华日利ETF",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-28",
+      "category_onset_symbols": [
+        "511880"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-28",
+          "count": 1,
+          "symbols": [
+            "511880"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-28",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "511880",
+          "name": "银华日利ETF",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-28",
+          "cross_date": "2026-12-25",
+          "annual": 0.007911656125260791,
+          "r2": 0.31195062382116334,
+          "new_today": true,
+          "category": "UNCLASSIFIED_511880",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_513080",
+      "category_name": "待核实：法国ETF华安",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-28",
+      "category_onset_symbols": [
+        "513080"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-28",
+          "count": 1,
+          "symbols": [
+            "513080"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-28",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "513080",
+          "name": "法国ETF华安",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-28",
+          "cross_date": "2026-12-25",
+          "annual": 0.06864076904199568,
+          "r2": 0.013861134884517123,
+          "new_today": true,
+          "category": "UNCLASSIFIED_513080",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_562320",
+      "category_name": "待核实：沪深300价值ETF银华",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-28",
+      "category_onset_symbols": [
+        "562320"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-28",
+          "count": 1,
+          "symbols": [
+            "562320"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-28",
+      "ols_top1": null,
+      "new_today_count": 1,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "562320",
+          "name": "沪深300价值ETF银华",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-28",
+          "cross_date": "2026-12-25",
+          "annual": 0.09629802542868826,
+          "r2": 0.08017450574881257,
+          "new_today": true,
+          "category": "UNCLASSIFIED_562320",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "US_EQUITY",
+      "category_name": "美股宽基",
+      "drivers": "美股盈利、利率、估值、汇率与指数权重",
+      "count": 4,
+      "category_first_qualified_date": "2026-12-24",
+      "category_onset_symbols": [
+        "159577",
+        "161125",
+        "513850"
+      ],
+      "qualification_cohorts": [
         {
           "date": "2026-12-24",
           "count": 3,
@@ -1336,26 +1165,11 @@
           ]
         }
       ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-25",
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-28",
       "ols_top1": null,
-      "new_today_count": 1,
+      "new_today_count": 0,
       "needs_review": false,
       "members": [
-        {
-          "symbol": "161126",
-          "name": "标普医疗保健LOF",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-25",
-          "cross_date": "2026-12-24",
-          "annual": 0.24379280027540706,
-          "r2": 0.1434248679815382,
-          "new_today": true,
-          "category": "US_EQUITY",
-          "classification_rule": "metadata",
-          "needs_review": false
-        },
         {
           "symbol": "159577",
           "name": "美国50ETF汇添富",
@@ -1364,23 +1178,8 @@
           ],
           "first_qualified_date": "2026-12-24",
           "cross_date": "2026-12-23",
-          "annual": 0.6453371855292844,
-          "r2": 0.2440859760660199,
-          "new_today": false,
-          "category": "US_EQUITY",
-          "classification_rule": "metadata",
-          "needs_review": false
-        },
-        {
-          "symbol": "159612",
-          "name": "标普500ETF国泰",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-23",
-          "cross_date": "2026-12-22",
-          "annual": 0.6123140763055108,
-          "r2": 0.410742338859568,
+          "annual": 0.7300553550541715,
+          "r2": 0.30715733144919055,
           "new_today": false,
           "category": "US_EQUITY",
           "classification_rule": "metadata",
@@ -1394,38 +1193,23 @@
           ],
           "first_qualified_date": "2026-12-24",
           "cross_date": "2026-12-23",
-          "annual": 0.3317567420927794,
-          "r2": 0.2192441274112662,
+          "annual": 0.3909859586743436,
+          "r2": 0.2916112444619312,
           "new_today": false,
           "category": "US_EQUITY",
           "classification_rule": "metadata",
           "needs_review": false
         },
         {
-          "symbol": "513500",
-          "name": "标普500ETF博时",
+          "symbol": "161126",
+          "name": "标普医疗保健LOF",
           "roles": [
             "REBUILD_QUALIFIED"
           ],
-          "first_qualified_date": "2026-12-23",
-          "cross_date": "2026-12-22",
-          "annual": 0.43514298245447014,
-          "r2": 0.3788762885247504,
-          "new_today": false,
-          "category": "US_EQUITY",
-          "classification_rule": "metadata",
-          "needs_review": false
-        },
-        {
-          "symbol": "513650",
-          "name": "标普500ETF南方",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-23",
-          "cross_date": "2026-12-22",
-          "annual": 0.4655910355092612,
-          "r2": 0.3212616018367368,
+          "first_qualified_date": "2026-12-25",
+          "cross_date": "2026-12-24",
+          "annual": 0.3101041985838495,
+          "r2": 0.21559154991278584,
           "new_today": false,
           "category": "US_EQUITY",
           "classification_rule": "metadata",
@@ -1439,8 +1223,8 @@
           ],
           "first_qualified_date": "2026-12-24",
           "cross_date": "2026-12-23",
-          "annual": 0.6134449171696641,
-          "r2": 0.2237722071281204,
+          "annual": 0.7139412711357471,
+          "r2": 0.2916978321776803,
           "new_today": false,
           "category": "US_EQUITY",
           "classification_rule": "metadata",
@@ -1466,9 +1250,9 @@
           ]
         }
       ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-25",
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-28",
       "ols_top1": null,
-      "new_today_count": 1,
+      "new_today_count": 0,
       "needs_review": true,
       "members": [
         {
@@ -1479,9 +1263,9 @@
           ],
           "first_qualified_date": "2026-12-25",
           "cross_date": "2026-12-24",
-          "annual": 0.24171520985721817,
-          "r2": 0.08456335811546001,
-          "new_today": true,
+          "annual": 0.3062269922655574,
+          "r2": 0.1363216808969665,
+          "new_today": false,
           "category": "UNCLASSIFIED_159561",
           "classification_rule": "unclassified",
           "needs_review": true
@@ -1489,714 +1273,40 @@
       ]
     },
     {
-      "category_id": "UNCLASSIFIED_160644",
-      "category_name": "待核实：港美互联网LOF",
+      "category_id": "UNCLASSIFIED_501211",
+      "category_name": "待核实：民生加银优享FOF",
       "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
       "count": 1,
-      "category_first_qualified_date": "2026-12-25",
+      "category_first_qualified_date": "2026-12-18",
       "category_onset_symbols": [
-        "160644"
+        "501211"
       ],
       "qualification_cohorts": [
         {
-          "date": "2026-12-25",
+          "date": "2026-12-18",
           "count": 1,
           "symbols": [
-            "160644"
+            "501211"
           ]
         }
       ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-25",
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-28",
       "ols_top1": null,
-      "new_today_count": 1,
+      "new_today_count": 0,
       "needs_review": true,
       "members": [
         {
-          "symbol": "160644",
-          "name": "港美互联网LOF",
+          "symbol": "501211",
+          "name": "民生加银优享FOF",
           "roles": [
             "REBUILD_QUALIFIED"
           ],
-          "first_qualified_date": "2026-12-25",
-          "cross_date": "2026-12-24",
-          "annual": 0.17457287383866138,
-          "r2": 0.041386661572421435,
-          "new_today": true,
-          "category": "UNCLASSIFIED_160644",
-          "classification_rule": "unclassified",
-          "needs_review": true
-        }
-      ]
-    },
-    {
-      "category_id": "UNCLASSIFIED_161222",
-      "category_name": "待核实：国投瑞利LOF",
-      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
-      "count": 1,
-      "category_first_qualified_date": "2026-12-25",
-      "category_onset_symbols": [
-        "161222"
-      ],
-      "qualification_cohorts": [
-        {
-          "date": "2026-12-25",
-          "count": 1,
-          "symbols": [
-            "161222"
-          ]
-        }
-      ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-25",
-      "ols_top1": null,
-      "new_today_count": 1,
-      "needs_review": true,
-      "members": [
-        {
-          "symbol": "161222",
-          "name": "国投瑞利LOF",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-25",
+          "first_qualified_date": "2026-12-18",
           "cross_date": "2026-12-17",
-          "annual": 0.013840366063695653,
-          "r2": 0.0013959056289319927,
-          "new_today": true,
-          "category": "UNCLASSIFIED_161222",
-          "classification_rule": "unclassified",
-          "needs_review": true
-        }
-      ]
-    },
-    {
-      "category_id": "UNCLASSIFIED_511190",
-      "category_name": "待核实：信用债ETF海富通",
-      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
-      "count": 1,
-      "category_first_qualified_date": "2026-12-25",
-      "category_onset_symbols": [
-        "511190"
-      ],
-      "qualification_cohorts": [
-        {
-          "date": "2026-12-25",
-          "count": 1,
-          "symbols": [
-            "511190"
-          ]
-        }
-      ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-25",
-      "ols_top1": null,
-      "new_today_count": 1,
-      "needs_review": true,
-      "members": [
-        {
-          "symbol": "511190",
-          "name": "信用债ETF海富通",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-25",
-          "cross_date": "2026-12-24",
-          "annual": 0.0060675558897644866,
-          "r2": 0.005528954139824016,
-          "new_today": true,
-          "category": "UNCLASSIFIED_511190",
-          "classification_rule": "unclassified",
-          "needs_review": true
-        }
-      ]
-    },
-    {
-      "category_id": "UNCLASSIFIED_511810",
-      "category_name": "待核实：货币ETF南方",
-      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
-      "count": 1,
-      "category_first_qualified_date": "2026-12-25",
-      "category_onset_symbols": [
-        "511810"
-      ],
-      "qualification_cohorts": [
-        {
-          "date": "2026-12-25",
-          "count": 1,
-          "symbols": [
-            "511810"
-          ]
-        }
-      ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-25",
-      "ols_top1": null,
-      "new_today_count": 1,
-      "needs_review": true,
-      "members": [
-        {
-          "symbol": "511810",
-          "name": "货币ETF南方",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-25",
-          "cross_date": "2026-12-24",
-          "annual": 0.0004693224225178483,
-          "r2": 0.17361279479543112,
-          "new_today": true,
-          "category": "UNCLASSIFIED_511810",
-          "classification_rule": "unclassified",
-          "needs_review": true
-        }
-      ]
-    },
-    {
-      "category_id": "UNCLASSIFIED_511930",
-      "category_name": "待核实：货币ETF国联",
-      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
-      "count": 1,
-      "category_first_qualified_date": "2026-12-25",
-      "category_onset_symbols": [
-        "511930"
-      ],
-      "qualification_cohorts": [
-        {
-          "date": "2026-12-25",
-          "count": 1,
-          "symbols": [
-            "511930"
-          ]
-        }
-      ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-25",
-      "ols_top1": null,
-      "new_today_count": 1,
-      "needs_review": true,
-      "members": [
-        {
-          "symbol": "511930",
-          "name": "货币ETF国联",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-25",
-          "cross_date": "2026-12-18",
-          "annual": 0.00022969390963001324,
-          "r2": 0.0665667371092713,
-          "new_today": true,
-          "category": "UNCLASSIFIED_511930",
-          "classification_rule": "unclassified",
-          "needs_review": true
-        }
-      ]
-    },
-    {
-      "category_id": "UNCLASSIFIED_512530",
-      "category_name": "待核实：沪深300红利ETF建信",
-      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
-      "count": 1,
-      "category_first_qualified_date": "2026-12-25",
-      "category_onset_symbols": [
-        "512530"
-      ],
-      "qualification_cohorts": [
-        {
-          "date": "2026-12-25",
-          "count": 1,
-          "symbols": [
-            "512530"
-          ]
-        }
-      ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-25",
-      "ols_top1": null,
-      "new_today_count": 1,
-      "needs_review": true,
-      "members": [
-        {
-          "symbol": "512530",
-          "name": "沪深300红利ETF建信",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-25",
-          "cross_date": "2026-12-24",
-          "annual": 0.09815974115820203,
-          "r2": 0.08161010848089112,
-          "new_today": true,
-          "category": "UNCLASSIFIED_512530",
-          "classification_rule": "unclassified",
-          "needs_review": true
-        }
-      ]
-    },
-    {
-      "category_id": "UNCLASSIFIED_512750",
-      "category_name": "待核实：基本面50ETF嘉实",
-      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
-      "count": 1,
-      "category_first_qualified_date": "2026-12-25",
-      "category_onset_symbols": [
-        "512750"
-      ],
-      "qualification_cohorts": [
-        {
-          "date": "2026-12-25",
-          "count": 1,
-          "symbols": [
-            "512750"
-          ]
-        }
-      ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-25",
-      "ols_top1": null,
-      "new_today_count": 1,
-      "needs_review": true,
-      "members": [
-        {
-          "symbol": "512750",
-          "name": "基本面50ETF嘉实",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-25",
-          "cross_date": "2026-12-24",
-          "annual": 0.09217602186957197,
-          "r2": 0.09114214534113751,
-          "new_today": true,
-          "category": "UNCLASSIFIED_512750",
-          "classification_rule": "unclassified",
-          "needs_review": true
-        }
-      ]
-    },
-    {
-      "category_id": "UNCLASSIFIED_513030",
-      "category_name": "待核实：德国ETF华安",
-      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
-      "count": 1,
-      "category_first_qualified_date": "2026-12-25",
-      "category_onset_symbols": [
-        "513030"
-      ],
-      "qualification_cohorts": [
-        {
-          "date": "2026-12-25",
-          "count": 1,
-          "symbols": [
-            "513030"
-          ]
-        }
-      ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-25",
-      "ols_top1": null,
-      "new_today_count": 1,
-      "needs_review": true,
-      "members": [
-        {
-          "symbol": "513030",
-          "name": "德国ETF华安",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-25",
-          "cross_date": "2026-12-24",
-          "annual": 0.29233596170368736,
-          "r2": 0.1088922622308891,
-          "new_today": true,
-          "category": "UNCLASSIFIED_513030",
-          "classification_rule": "unclassified",
-          "needs_review": true
-        }
-      ]
-    },
-    {
-      "category_id": "UNCLASSIFIED_515300",
-      "category_name": "待核实：300红利低波ETF嘉实",
-      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
-      "count": 1,
-      "category_first_qualified_date": "2026-12-25",
-      "category_onset_symbols": [
-        "515300"
-      ],
-      "qualification_cohorts": [
-        {
-          "date": "2026-12-25",
-          "count": 1,
-          "symbols": [
-            "515300"
-          ]
-        }
-      ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-25",
-      "ols_top1": null,
-      "new_today_count": 1,
-      "needs_review": true,
-      "members": [
-        {
-          "symbol": "515300",
-          "name": "300红利低波ETF嘉实",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-25",
-          "cross_date": "2026-12-24",
-          "annual": 0.09066014416832324,
-          "r2": 0.12823749438929455,
-          "new_today": true,
-          "category": "UNCLASSIFIED_515300",
-          "classification_rule": "unclassified",
-          "needs_review": true
-        }
-      ]
-    },
-    {
-      "category_id": "UNCLASSIFIED_560570",
-      "category_name": "待核实：A500红利ETF国联安",
-      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
-      "count": 1,
-      "category_first_qualified_date": "2026-12-25",
-      "category_onset_symbols": [
-        "560570"
-      ],
-      "qualification_cohorts": [
-        {
-          "date": "2026-12-25",
-          "count": 1,
-          "symbols": [
-            "560570"
-          ]
-        }
-      ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-25",
-      "ols_top1": null,
-      "new_today_count": 1,
-      "needs_review": true,
-      "members": [
-        {
-          "symbol": "560570",
-          "name": "A500红利ETF国联安",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-25",
-          "cross_date": "2026-12-24",
-          "annual": 0.08115951765671858,
-          "r2": 0.06877075079312289,
-          "new_today": true,
-          "category": "UNCLASSIFIED_560570",
-          "classification_rule": "unclassified",
-          "needs_review": true
-        }
-      ]
-    },
-    {
-      "category_id": "CN_CASHFLOW_FACTOR",
-      "category_name": "A股现金流因子",
-      "drivers": "自由现金流策略选股、行业权重与价值风格",
-      "count": 3,
-      "category_first_qualified_date": "2026-12-23",
-      "category_onset_symbols": [
-        "561420",
-        "562080",
-        "563900"
-      ],
-      "qualification_cohorts": [
-        {
-          "date": "2026-12-23",
-          "count": 3,
-          "symbols": [
-            "561420",
-            "562080",
-            "563900"
-          ]
-        }
-      ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-25",
-      "ols_top1": null,
-      "new_today_count": 0,
-      "needs_review": true,
-      "members": [
-        {
-          "symbol": "561420",
-          "name": "300现金流ETF汇添富",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-23",
-          "cross_date": "2026-12-22",
-          "annual": 0.17966911002463704,
-          "r2": 0.3284255017780694,
+          "annual": 0.160017357170801,
+          "r2": 0.0714802613769624,
           "new_today": false,
-          "category": "CN_CASHFLOW_FACTOR",
-          "classification_rule": "name_specific",
-          "needs_review": true
-        },
-        {
-          "symbol": "562080",
-          "name": "300现金流ETF华宝",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-23",
-          "cross_date": "2026-12-22",
-          "annual": 0.19221753276105824,
-          "r2": 0.3442855673418377,
-          "new_today": false,
-          "category": "CN_CASHFLOW_FACTOR",
-          "classification_rule": "name_specific",
-          "needs_review": false
-        },
-        {
-          "symbol": "563900",
-          "name": "300自由现金流ETF摩根",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-23",
-          "cross_date": "2026-12-22",
-          "annual": 0.17586549402488538,
-          "r2": 0.3318097918129379,
-          "new_today": false,
-          "category": "CN_CASHFLOW_FACTOR",
-          "classification_rule": "name_specific",
-          "needs_review": false
-        }
-      ]
-    },
-    {
-      "category_id": "CN_BANKS",
-      "category_name": "A股银行",
-      "drivers": "净息差、信贷需求、资产质量、分红、地产与地方债",
-      "count": 1,
-      "category_first_qualified_date": "2026-12-24",
-      "category_onset_symbols": [
-        "517900"
-      ],
-      "qualification_cohorts": [
-        {
-          "date": "2026-12-24",
-          "count": 1,
-          "symbols": [
-            "517900"
-          ]
-        }
-      ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-25",
-      "ols_top1": null,
-      "new_today_count": 0,
-      "needs_review": false,
-      "members": [
-        {
-          "symbol": "517900",
-          "name": "银行AH优选ETF招商",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-24",
-          "cross_date": "2026-12-23",
-          "annual": 0.5297822875436893,
-          "r2": 0.34245234293640026,
-          "new_today": false,
-          "category": "CN_BANKS",
-          "classification_rule": "metadata",
-          "needs_review": false
-        }
-      ]
-    },
-    {
-      "category_id": "UNCLASSIFIED_159263",
-      "category_name": "待核实：价值ETF易方达",
-      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
-      "count": 1,
-      "category_first_qualified_date": "2026-12-23",
-      "category_onset_symbols": [
-        "159263"
-      ],
-      "qualification_cohorts": [
-        {
-          "date": "2026-12-23",
-          "count": 1,
-          "symbols": [
-            "159263"
-          ]
-        }
-      ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-25",
-      "ols_top1": null,
-      "new_today_count": 0,
-      "needs_review": true,
-      "members": [
-        {
-          "symbol": "159263",
-          "name": "价值ETF易方达",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-23",
-          "cross_date": "2026-12-22",
-          "annual": 0.09779912296053728,
-          "r2": 0.18227288739084146,
-          "new_today": false,
-          "category": "UNCLASSIFIED_159263",
-          "classification_rule": "unclassified",
-          "needs_review": true
-        }
-      ]
-    },
-    {
-      "category_id": "UNCLASSIFIED_159822",
-      "category_name": "待核实：新经济ETF银华",
-      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
-      "count": 1,
-      "category_first_qualified_date": "2026-12-24",
-      "category_onset_symbols": [
-        "159822"
-      ],
-      "qualification_cohorts": [
-        {
-          "date": "2026-12-24",
-          "count": 1,
-          "symbols": [
-            "159822"
-          ]
-        }
-      ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-25",
-      "ols_top1": null,
-      "new_today_count": 0,
-      "needs_review": true,
-      "members": [
-        {
-          "symbol": "159822",
-          "name": "新经济ETF银华",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-24",
-          "cross_date": "2026-12-23",
-          "annual": 0.201844666962274,
-          "r2": 0.168962686835595,
-          "new_today": false,
-          "category": "UNCLASSIFIED_159822",
-          "classification_rule": "unclassified",
-          "needs_review": true
-        }
-      ]
-    },
-    {
-      "category_id": "UNCLASSIFIED_160142",
-      "category_name": "待核实：南方优势产业LOF",
-      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
-      "count": 1,
-      "category_first_qualified_date": "2026-12-23",
-      "category_onset_symbols": [
-        "160142"
-      ],
-      "qualification_cohorts": [
-        {
-          "date": "2026-12-23",
-          "count": 1,
-          "symbols": [
-            "160142"
-          ]
-        }
-      ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-25",
-      "ols_top1": null,
-      "new_today_count": 0,
-      "needs_review": true,
-      "members": [
-        {
-          "symbol": "160142",
-          "name": "南方优势产业LOF",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-23",
-          "cross_date": "2026-12-22",
-          "annual": 0.3682528233294635,
-          "r2": 0.44418929410206,
-          "new_today": false,
-          "category": "UNCLASSIFIED_160142",
-          "classification_rule": "unclassified",
-          "needs_review": true
-        }
-      ]
-    },
-    {
-      "category_id": "UNCLASSIFIED_160215",
-      "category_name": "待核实：国泰价值LOF",
-      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
-      "count": 1,
-      "category_first_qualified_date": "2026-12-23",
-      "category_onset_symbols": [
-        "160215"
-      ],
-      "qualification_cohorts": [
-        {
-          "date": "2026-12-23",
-          "count": 1,
-          "symbols": [
-            "160215"
-          ]
-        }
-      ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-25",
-      "ols_top1": null,
-      "new_today_count": 0,
-      "needs_review": true,
-      "members": [
-        {
-          "symbol": "160215",
-          "name": "国泰价值LOF",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-23",
-          "cross_date": "2026-12-22",
-          "annual": 0.14361570685890324,
-          "r2": 0.11550404786592183,
-          "new_today": false,
-          "category": "UNCLASSIFIED_160215",
-          "classification_rule": "unclassified",
-          "needs_review": true
-        }
-      ]
-    },
-    {
-      "category_id": "UNCLASSIFIED_160220",
-      "category_name": "待核实：国泰民益LOF",
-      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
-      "count": 1,
-      "category_first_qualified_date": "2026-12-24",
-      "category_onset_symbols": [
-        "160220"
-      ],
-      "qualification_cohorts": [
-        {
-          "date": "2026-12-24",
-          "count": 1,
-          "symbols": [
-            "160220"
-          ]
-        }
-      ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-25",
-      "ols_top1": null,
-      "new_today_count": 0,
-      "needs_review": true,
-      "members": [
-        {
-          "symbol": "160220",
-          "name": "国泰民益LOF",
-          "roles": [
-            "REBUILD_QUALIFIED"
-          ],
-          "first_qualified_date": "2026-12-24",
-          "cross_date": "2026-12-23",
-          "annual": 0.12060833717758213,
-          "r2": 0.08531621290720737,
-          "new_today": false,
-          "category": "UNCLASSIFIED_160220",
+          "category": "UNCLASSIFIED_501211",
           "classification_rule": "unclassified",
           "needs_review": true
         }
@@ -2220,7 +1330,7 @@
           ]
         }
       ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-25",
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-28",
       "ols_top1": null,
       "new_today_count": 0,
       "needs_review": true,
@@ -2233,8 +1343,8 @@
           ],
           "first_qualified_date": "2026-12-24",
           "cross_date": "2026-12-23",
-          "annual": 0.32903861250368194,
-          "r2": 0.2622764511656698,
+          "annual": 0.44720946075646095,
+          "r2": 0.40595226787548855,
           "new_today": false,
           "category": "UNCLASSIFIED_501310",
           "classification_rule": "unclassified",
@@ -2260,7 +1370,7 @@
           ]
         }
       ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-25",
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-28",
       "ols_top1": null,
       "new_today_count": 0,
       "needs_review": true,
@@ -2273,8 +1383,8 @@
           ],
           "first_qualified_date": "2026-12-24",
           "cross_date": "2026-12-23",
-          "annual": 0.006947524779117087,
-          "r2": 0.009360178363415184,
+          "annual": 0.007650655251238536,
+          "r2": 0.0130144378200725,
           "new_today": false,
           "category": "UNCLASSIFIED_511120",
           "classification_rule": "unclassified",
@@ -2283,120 +1393,160 @@
       ]
     },
     {
-      "category_id": "UNCLASSIFIED_511920",
-      "category_name": "待核实：货币ETF广发",
+      "category_id": "UNCLASSIFIED_512530",
+      "category_name": "待核实：沪深300红利ETF建信",
       "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
       "count": 1,
-      "category_first_qualified_date": "2026-12-24",
+      "category_first_qualified_date": "2026-12-25",
       "category_onset_symbols": [
-        "511920"
+        "512530"
       ],
       "qualification_cohorts": [
         {
-          "date": "2026-12-24",
+          "date": "2026-12-25",
           "count": 1,
           "symbols": [
-            "511920"
+            "512530"
           ]
         }
       ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-25",
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-28",
       "ols_top1": null,
       "new_today_count": 0,
       "needs_review": true,
       "members": [
         {
-          "symbol": "511920",
-          "name": "货币ETF广发",
+          "symbol": "512530",
+          "name": "沪深300红利ETF建信",
           "roles": [
             "REBUILD_QUALIFIED"
           ],
-          "first_qualified_date": "2026-12-24",
-          "cross_date": "2026-12-21",
-          "annual": 0.0011576984015102543,
-          "r2": 0.1694730316538805,
+          "first_qualified_date": "2026-12-25",
+          "cross_date": "2026-12-24",
+          "annual": 0.20841834589771002,
+          "r2": 0.23938366721474702,
           "new_today": false,
-          "category": "UNCLASSIFIED_511920",
+          "category": "UNCLASSIFIED_512530",
           "classification_rule": "unclassified",
           "needs_review": true
         }
       ]
     },
     {
-      "category_id": "UNCLASSIFIED_513050",
-      "category_name": "待核实：中概互联网ETF易方达",
+      "category_id": "UNCLASSIFIED_512750",
+      "category_name": "待核实：基本面50ETF嘉实",
       "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
       "count": 1,
-      "category_first_qualified_date": "2026-12-24",
+      "category_first_qualified_date": "2026-12-25",
       "category_onset_symbols": [
-        "513050"
+        "512750"
       ],
       "qualification_cohorts": [
         {
-          "date": "2026-12-24",
+          "date": "2026-12-25",
           "count": 1,
           "symbols": [
-            "513050"
+            "512750"
           ]
         }
       ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-25",
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-28",
       "ols_top1": null,
       "new_today_count": 0,
       "needs_review": true,
       "members": [
         {
-          "symbol": "513050",
-          "name": "中概互联网ETF易方达",
+          "symbol": "512750",
+          "name": "基本面50ETF嘉实",
           "roles": [
             "REBUILD_QUALIFIED"
           ],
-          "first_qualified_date": "2026-12-24",
-          "cross_date": "2026-12-23",
-          "annual": 0.36799975554607633,
-          "r2": 0.2140187994057582,
+          "first_qualified_date": "2026-12-25",
+          "cross_date": "2026-12-24",
+          "annual": 0.18451628392566466,
+          "r2": 0.24598645984417367,
           "new_today": false,
-          "category": "UNCLASSIFIED_513050",
+          "category": "UNCLASSIFIED_512750",
           "classification_rule": "unclassified",
           "needs_review": true
         }
       ]
     },
     {
-      "category_id": "UNCLASSIFIED_513800",
-      "category_name": "待核实：日本东证指数ETF南方",
+      "category_id": "UNCLASSIFIED_513030",
+      "category_name": "待核实：德国ETF华安",
       "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
       "count": 1,
-      "category_first_qualified_date": "2026-12-23",
+      "category_first_qualified_date": "2026-12-25",
       "category_onset_symbols": [
-        "513800"
+        "513030"
       ],
       "qualification_cohorts": [
         {
-          "date": "2026-12-23",
+          "date": "2026-12-25",
           "count": 1,
           "symbols": [
-            "513800"
+            "513030"
           ]
         }
       ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-25",
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-28",
       "ols_top1": null,
       "new_today_count": 0,
       "needs_review": true,
       "members": [
         {
-          "symbol": "513800",
-          "name": "日本东证指数ETF南方",
+          "symbol": "513030",
+          "name": "德国ETF华安",
           "roles": [
             "REBUILD_QUALIFIED"
           ],
-          "first_qualified_date": "2026-12-23",
-          "cross_date": "2026-12-22",
-          "annual": 0.19069922823431984,
-          "r2": 0.07942267554445015,
+          "first_qualified_date": "2026-12-25",
+          "cross_date": "2026-12-24",
+          "annual": 0.3588722817713035,
+          "r2": 0.16435042178564063,
           "new_today": false,
-          "category": "UNCLASSIFIED_513800",
+          "category": "UNCLASSIFIED_513030",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_515300",
+      "category_name": "待核实：300红利低波ETF嘉实",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-25",
+      "category_onset_symbols": [
+        "515300"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-25",
+          "count": 1,
+          "symbols": [
+            "515300"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-28",
+      "ols_top1": null,
+      "new_today_count": 0,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "515300",
+          "name": "300红利低波ETF嘉实",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-25",
+          "cross_date": "2026-12-24",
+          "annual": 0.17180479400667314,
+          "r2": 0.28880301587361057,
+          "new_today": false,
+          "category": "UNCLASSIFIED_515300",
           "classification_rule": "unclassified",
           "needs_review": true
         }
@@ -2420,7 +1570,7 @@
           ]
         }
       ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-25",
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-28",
       "ols_top1": null,
       "new_today_count": 0,
       "needs_review": true,
@@ -2433,10 +1583,50 @@
           ],
           "first_qualified_date": "2026-12-24",
           "cross_date": "2026-12-23",
-          "annual": 0.09630417862258644,
-          "r2": 0.15666993038201904,
+          "annual": 0.1623668380114287,
+          "r2": 0.3125433531895111,
           "new_today": false,
           "category": "UNCLASSIFIED_560030",
+          "classification_rule": "unclassified",
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "category_id": "UNCLASSIFIED_560570",
+      "category_name": "待核实：A500红利ETF国联安",
+      "drivers": "核实基金实际指数与成分，暂不与其他标的合并审计",
+      "count": 1,
+      "category_first_qualified_date": "2026-12-25",
+      "category_onset_symbols": [
+        "560570"
+      ],
+      "qualification_cohorts": [
+        {
+          "date": "2026-12-25",
+          "count": 1,
+          "symbols": [
+            "560570"
+          ]
+        }
+      ],
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-28",
+      "ols_top1": null,
+      "new_today_count": 0,
+      "needs_review": true,
+      "members": [
+        {
+          "symbol": "560570",
+          "name": "A500红利ETF国联安",
+          "roles": [
+            "REBUILD_QUALIFIED"
+          ],
+          "first_qualified_date": "2026-12-25",
+          "cross_date": "2026-12-24",
+          "annual": 0.16904204231261866,
+          "r2": 0.20758743915661904,
+          "new_today": false,
+          "category": "UNCLASSIFIED_560570",
           "classification_rule": "unclassified",
           "needs_review": true
         }
@@ -2460,7 +1650,7 @@
           ]
         }
       ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-25",
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-28",
       "ols_top1": null,
       "new_today_count": 0,
       "needs_review": true,
@@ -2473,8 +1663,8 @@
           ],
           "first_qualified_date": "2026-12-24",
           "cross_date": "2026-12-23",
-          "annual": 0.1234485062006283,
-          "r2": 0.27309272734893,
+          "annual": 0.19844358390802141,
+          "r2": 0.4168424598721645,
           "new_today": false,
           "category": "UNCLASSIFIED_561580",
           "classification_rule": "unclassified",
@@ -2500,7 +1690,7 @@
           ]
         }
       ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-25",
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-28",
       "ols_top1": null,
       "new_today_count": 0,
       "needs_review": true,
@@ -2513,8 +1703,8 @@
           ],
           "first_qualified_date": "2026-12-24",
           "cross_date": "2026-12-23",
-          "annual": 0.12139447706452233,
-          "r2": 0.14143641311597788,
+          "annual": 0.20797971276858696,
+          "r2": 0.2964404330745847,
           "new_today": false,
           "category": "UNCLASSIFIED_562180",
           "classification_rule": "unclassified",
@@ -2540,7 +1730,7 @@
           ]
         }
       ],
-      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-25",
+      "date_provenance": "inferred_from_currently_qualified_members_as_of_2026-12-28",
       "ols_top1": null,
       "new_today_count": 0,
       "needs_review": true,
@@ -2553,8 +1743,8 @@
           ],
           "first_qualified_date": "2026-12-24",
           "cross_date": "2026-12-23",
-          "annual": 0.10563304574770127,
-          "r2": 0.11742704224705114,
+          "annual": 0.20446084407992204,
+          "r2": 0.27033930521933314,
           "new_today": false,
           "category": "UNCLASSIFIED_563590",
           "classification_rule": "unclassified",
