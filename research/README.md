@@ -45,6 +45,18 @@
 
 本研究的事件级大数据不写入 PostgreSQL；输出到 Supabase Storage：`etf-research-archive/post_ols_life/v1/`。
 
+### Dynamic Position Control (DPC) — 仓位控制正式研究方向 01
+
+核心问题：在冻结 OLS + V1 + Void 资产选择及退出逻辑的基础上，如何根据趋势剩余寿命、剩余收益机会、回调恢复概率与状态转变动态确定风险敞口，而非机械压低高波动趋势的仓位？
+
+入口：[DPC 研究章程、路线及 DPC0—DPC1.3 详细实证档案](dynamic_position_control/README.md)。
+
+- 研究定位：仓位控制的第一个正式重要方向；不等于正式实盘策略。
+- 已完成首轮：DPC1.1 生命周期、DPC1.2 收益分布与正趋势亏损、DPC1.3 回调恢复与剩余机会；DPC0 阶段性审计，原 W 系列待复核。
+- 下一步：DPC1.4 动态趋势结构与实际收益增量解释，随后才进入生存、状态及仓位优化模型。
+- 保护趋势收益、保持 Void 独立、严格时间样本外及等平均敞口对照；未经验证不修改生产策略。
+- 与 Post-OLS Remaining Trend Life 共享上游研究，但不将趋势存续概率直接映射为仓位。
+
 ## 新研究目录约定
 
 后续新增脚本优先按主题进入子目录：
@@ -57,6 +69,7 @@ research/
   ols/                      OLS episode、Top1 寿命和排序诊断
   execution/                V1、切换、分钟级执行
   post_ols_life/            剩余趋势寿命研究
+  dynamic_position_control/ 动态仓位控制（DPC）
   archive/                  已终止且不再被 workflow 引用的历史实验
 ```
 
