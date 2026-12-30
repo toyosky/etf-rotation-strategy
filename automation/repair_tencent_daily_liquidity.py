@@ -11,7 +11,7 @@ from pathlib import Path
 from collections import Counter
 
 import psycopg2
-from psycopg2.extras import RealDictCursor
+from psycopg2.extras import RealDictCursor, execute_values
 import tencent_daily_sync as sync
 
 def good(x):
@@ -146,21 +146,28 @@ def main():
                     applied=0
                     with psycopg2.connect(sync.database_url(),connect_timeout=30) as conn:
                         with conn.cursor() as cur:
+                            values=[]
                             for d,r,b,h in eligible:
-                                # Preserve all existing valid fields; guard against concurrent edits.
                                 v=r['volume'] if good(r['volume']) else b[6]
                                 a=r['amount'] if good(r['amount']) else b[7]
-                                cur.execute("""update public.daily_bars set volume=%s,amount=%s
-                                  where symbol=%s and date=%s and volume is not distinct from %s
-                                  and amount is not distinct from %s
-                                  and open=%s and high=%s and low=%s and close=%s""",
-                                  (v,a,s,d,r['volume'],r['amount'],r['open'],r['high'],r['low'],r['close']))
-                                if cur.rowcount!=1: rejected['concurrent_change']+=1;continue
-                                cur.execute("""insert into research.daily_liquidity_repair_log
-                                  (run_id,symbol,date,old_volume,old_amount,new_volume,new_amount,source,source_bfq_low,source_bfq_high,source_hfq_close)
-                                  values (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s)""",
-                                  (args.run_id,s,d,r['volume'],r['amount'],v,a,"tencent_native_newfqkline",b[4],b[3],h[5]))
-                                applied+=1
+                                values.append((args.run_id,s,d,r['volume'],r['amount'],v,a,r['open'],r['high'],r['low'],r['close'],b[4],b[3],h[5]))
+                            sql="""with inputs(run_id,symbol,date,old_volume,old_amount,new_volume,new_amount,old_open,old_high,old_low,old_close,bfq_low,bfq_high,hfq_close) as (values %s),
+                            updated as (
+                              update public.daily_bars d set volume=i.new_volume, amount=i.new_amount
+                              from inputs i where d.symbol=i.symbol and d.date=i.date
+                              and d.volume is not distinct from i.old_volume and d.amount is not distinct from i.old_amount
+                              and d.open=i.old_open and d.high=i.old_high and d.low=i.old_low and d.close=i.old_close
+                              returning i.*
+                            )
+                            insert into research.daily_liquidity_repair_log
+                            (run_id,symbol,date,old_volume,old_amount,new_volume,new_amount,source,source_bfq_low,source_bfq_high,source_hfq_close)
+                            select run_id,symbol,date,old_volume,old_amount,new_volume,new_amount,'tencent_native_newfqkline',bfq_low,bfq_high,hfq_close from updated"""
+                            template="(%s::text,%s::text,%s::date,"+",".join(["%s::double precision"]*11)+")"
+                            for off in range(0,len(values),500):
+                                chunk=values[off:off+500]
+                                execute_values(cur,sql,chunk,template=template,page_size=500)
+                                applied+=cur.rowcount
+                                rejected['concurrent_change']+=len(chunk)-cur.rowcount
                     stat['applied']=applied
         except Exception as exc:
             stat['error_type']=type(exc).__name__
