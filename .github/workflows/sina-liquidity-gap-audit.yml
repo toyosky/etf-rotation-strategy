@@ -1,0 +1,32 @@
+name: Sina Liquidity Repair and Daily Gap Audit
+on:
+  push:
+    paths:
+      - '.github/workflows/sina-liquidity-gap-audit.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: tencent-historical-liquidity-repair
+  cancel-in-progress: false
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    env:
+      ETF_DAILY_BARS_DATABASE_URL: ${{ secrets.ETF_DAILY_BARS_DATABASE_URL }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: python -m pip install akshare==1.21.2 psycopg2-binary==2.9.10
+      - run: python automation/repair_sina_liquidity_and_audit_gaps.py --run-id "${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}" --apply
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: sina-liquidity-gap-audit
+          path: sina-liquidity-gap-audit.json
+          retention-days: 30
