@@ -26,3 +26,7 @@ R2对象：raw/{dataset_id}/year=YYYY/...、snapshots/{dataset_id}/version=.../.
 - refresh_inventory.sql：手动刷新覆盖元数据（不自动改变status）；quality_checks.sql：只读质量诊断。覆盖检查并非交易所日历完整性或PIT认证。未建定时任务。
 ## 验收/实施顺序
 INFRA-1 初步盘点完成，历史GitHub全量分支/release仍待核；INFRA-2 三表与30项目录完成；INFRA-3 R2桶及API探针完成；INFRA-4 读取器及测试代码已提交，runner集成待验；INFRA-5 SQL质量检查脚本已提交，全面PIT、交易日历/复权审计待做；INFRA-6 先选一个真实分钟线月分区做Parquet压缩、SHA256、原库对账和S3读回，成功后批量复制（不删原件）；INFRA-7 等凭据与端到端验收后再部署自动同步。旧实盘持续原样。
+
+## DATA-1 日线历史成交数据修复（2026-12-30）
+源代码审计：automation/tencent_daily_sync.py 调用 westock-data-skillhub@1.0.5 腾讯HFQ，成交量手×100为股，成交额元；常规14自然日滚动，零量/零额允许入库且无条件覆盖。实际workflow 15:30/16:15每日、21:00工作日补救（旧docs仍写23:30）。同步19只（15核心及4额外），现有日线33737条。审计成交额<=0或NULL 5694条，成交量<=0或NULL 5678条，正量缺额16条；涉及9只，主要集中2018-06-05及以前，不能仅凭断点判断是腾讯源还是旧入库错误。核心15只17个日期并集缺口仍须核验停牌/源遗漏。
+独立修复脚本 automation/repair_tencent_daily_liquidity.py 与单测 automation/test_repair_tencent_daily_liquidity.py，workflow Tencent Historical Liquidity Repair。分365自然日窗口取BFQ与HFQ，验证BFQ成交均价、HFQ既有OHLC及至少10条正常重叠数据95%量额一致；仅修复既有无效量额，保留已有正值/价格/日期，不插入缺口；每次更新与research.daily_liquidity_repair_log同一事务、并发旧值保护。未证实原源能补齐，不以价格乘成交量估计。首次push触发 apply，后续手动默认只审计。提交 1de1acb，首次run 52737715954（初查queued）。结果以实际日志与数据库重新统计为准；未改现有生产同步。待执行后评估腾讯缺口、备源、BFQ宽表/复权以及原同步零覆盖防护。
