@@ -1,0 +1,449 @@
+{
+  "date": "2026-12-30",
+  "period": [
+    "2015-01-23",
+    "2026-12-25"
+  ],
+  "execution_run": 52749440131,
+  "variants": {
+    "frozen13": {
+      "legacy": {
+        "n": 2896,
+        "cagr": 0.4181120971564751,
+        "mdd": -0.36415751483963676,
+        "nav": 57.20251814914713
+      },
+      "stateful": {
+        "n": 2896,
+        "cagr": 0.42356514851952287,
+        "mdd": -0.3641575148396379,
+        "nav": 59.803030081930736
+      },
+      "legacy_switches": 305,
+      "actual_switches": 303,
+      "invalid_target_intervals": [
+        {
+          "signal": "2025-01-08",
+          "execution": "2025-01-09",
+          "end": "2025-01-10",
+          "target": "159529",
+          "legacy_net": -0.0011999999999999789,
+          "actual_held": "159529",
+          "open_missing": false,
+          "end_missing": true
+        },
+        {
+          "signal": "2025-01-09",
+          "execution": "2025-01-10",
+          "end": "2025-01-13",
+          "target": "159529",
+          "legacy_net": 0,
+          "actual_held": "159529",
+          "open_missing": true,
+          "end_missing": false
+        },
+        {
+          "signal": "2025-01-20",
+          "execution": "2025-01-21",
+          "end": "2025-01-22",
+          "target": "159529",
+          "legacy_net": -0.0011999999999999789,
+          "actual_held": "159529",
+          "open_missing": false,
+          "end_missing": true
+        },
+        {
+          "signal": "2025-01-21",
+          "execution": "2025-01-22",
+          "end": "2025-01-23",
+          "target": "159529",
+          "legacy_net": 0,
+          "actual_held": "159529",
+          "open_missing": true,
+          "end_missing": false
+        },
+        {
+          "signal": "2025-01-23",
+          "execution": "2025-01-24",
+          "end": "2025-01-27",
+          "target": "159529",
+          "legacy_net": -0.0011999999999999789,
+          "actual_held": "159985",
+          "open_missing": true,
+          "end_missing": false
+        },
+        {
+          "signal": "2026-01-20",
+          "execution": "2026-01-21",
+          "end": "2026-01-22",
+          "target": "161226",
+          "legacy_net": 0,
+          "actual_held": "161226",
+          "open_missing": false,
+          "end_missing": true
+        },
+        {
+          "signal": "2026-01-21",
+          "execution": "2026-01-22",
+          "end": "2026-01-23",
+          "target": "161226",
+          "legacy_net": 0,
+          "actual_held": "161226",
+          "open_missing": true,
+          "end_missing": false
+        },
+        {
+          "signal": "2026-01-28",
+          "execution": "2026-01-29",
+          "end": "2026-01-30",
+          "target": "161226",
+          "legacy_net": 0,
+          "actual_held": "161226",
+          "open_missing": false,
+          "end_missing": true
+        },
+        {
+          "signal": "2026-01-29",
+          "execution": "2026-01-30",
+          "end": "2026-02-02",
+          "target": "161226",
+          "legacy_net": 0,
+          "actual_held": "161226",
+          "open_missing": true,
+          "end_missing": false
+        },
+        {
+          "signal": "2026-03-20",
+          "execution": "2026-03-23",
+          "end": "2026-03-24",
+          "target": "501018",
+          "legacy_net": 0,
+          "actual_held": "501018",
+          "open_missing": false,
+          "end_missing": true
+        },
+        {
+          "signal": "2026-03-23",
+          "execution": "2026-03-24",
+          "end": "2026-03-25",
+          "target": "501018",
+          "legacy_net": 0,
+          "actual_held": "501018",
+          "open_missing": true,
+          "end_missing": false
+        }
+      ],
+      "blocked_switches": [
+        {
+          "date": "2025-01-24",
+          "signal": "2025-01-23",
+          "held": "159985",
+          "desired": "159529",
+          "sell_blocked": false,
+          "buy_blocked": true
+        }
+      ],
+      "policy": "atomic defer and reevaluate next signal; last available open mark; no premium/minute/limit fill checks"
+    },
+    "live14": {
+      "legacy": {
+        "n": 2896,
+        "cagr": 0.37821468593512875,
+        "mdd": -0.3915182402709987,
+        "nav": 41.1004579420928
+      },
+      "stateful": {
+        "n": 2896,
+        "cagr": 0.3835143202071878,
+        "mdd": -0.391518240270999,
+        "nav": 42.96894616218507
+      },
+      "legacy_switches": 325,
+      "actual_switches": 323,
+      "invalid_target_intervals": [
+        {
+          "signal": "2025-01-08",
+          "execution": "2025-01-09",
+          "end": "2025-01-10",
+          "target": "159529",
+          "legacy_net": -0.0011999999999999789,
+          "actual_held": "159529",
+          "open_missing": false,
+          "end_missing": true
+        },
+        {
+          "signal": "2025-01-09",
+          "execution": "2025-01-10",
+          "end": "2025-01-13",
+          "target": "159529",
+          "legacy_net": 0,
+          "actual_held": "159529",
+          "open_missing": true,
+          "end_missing": false
+        },
+        {
+          "signal": "2025-01-20",
+          "execution": "2025-01-21",
+          "end": "2025-01-22",
+          "target": "159529",
+          "legacy_net": -0.0011999999999999789,
+          "actual_held": "159529",
+          "open_missing": false,
+          "end_missing": true
+        },
+        {
+          "signal": "2025-01-21",
+          "execution": "2025-01-22",
+          "end": "2025-01-23",
+          "target": "159529",
+          "legacy_net": 0,
+          "actual_held": "159529",
+          "open_missing": true,
+          "end_missing": false
+        },
+        {
+          "signal": "2025-01-23",
+          "execution": "2025-01-24",
+          "end": "2025-01-27",
+          "target": "159529",
+          "legacy_net": -0.0011999999999999789,
+          "actual_held": "159985",
+          "open_missing": true,
+          "end_missing": false
+        },
+        {
+          "signal": "2026-01-20",
+          "execution": "2026-01-21",
+          "end": "2026-01-22",
+          "target": "161226",
+          "legacy_net": 0,
+          "actual_held": "161226",
+          "open_missing": false,
+          "end_missing": true
+        },
+        {
+          "signal": "2026-01-21",
+          "execution": "2026-01-22",
+          "end": "2026-01-23",
+          "target": "161226",
+          "legacy_net": 0,
+          "actual_held": "161226",
+          "open_missing": true,
+          "end_missing": false
+        },
+        {
+          "signal": "2026-01-28",
+          "execution": "2026-01-29",
+          "end": "2026-01-30",
+          "target": "161226",
+          "legacy_net": 0,
+          "actual_held": "161226",
+          "open_missing": false,
+          "end_missing": true
+        },
+        {
+          "signal": "2026-01-29",
+          "execution": "2026-01-30",
+          "end": "2026-02-02",
+          "target": "161226",
+          "legacy_net": 0,
+          "actual_held": "161226",
+          "open_missing": true,
+          "end_missing": false
+        },
+        {
+          "signal": "2026-03-20",
+          "execution": "2026-03-23",
+          "end": "2026-03-24",
+          "target": "501018",
+          "legacy_net": 0,
+          "actual_held": "501018",
+          "open_missing": false,
+          "end_missing": true
+        },
+        {
+          "signal": "2026-03-23",
+          "execution": "2026-03-24",
+          "end": "2026-03-25",
+          "target": "501018",
+          "legacy_net": 0,
+          "actual_held": "501018",
+          "open_missing": true,
+          "end_missing": false
+        }
+      ],
+      "blocked_switches": [
+        {
+          "date": "2025-01-24",
+          "signal": "2025-01-23",
+          "held": "159985",
+          "desired": "159529",
+          "sell_blocked": false,
+          "buy_blocked": true
+        }
+      ],
+      "policy": "atomic defer and reevaluate next signal; last available open mark; no premium/minute/limit fill checks"
+    }
+  },
+  "pricing_sensitivity": {
+    "159100": {
+      "n": 229,
+      "positive_score_diff": 0,
+      "r2_ge_half_diff": 0,
+      "d2_diff": 0,
+      "score_abs_diff_median": 0
+    },
+    "159509": {
+      "n": 796,
+      "positive_score_diff": 3,
+      "r2_ge_half_diff": 9,
+      "d2_diff": 13,
+      "score_abs_diff_median": 0.0014039974800059227
+    },
+    "159529": {
+      "n": 670,
+      "positive_score_diff": 3,
+      "r2_ge_half_diff": 9,
+      "d2_diff": 5,
+      "score_abs_diff_median": 0
+    },
+    "159934": {
+      "n": 3107,
+      "positive_score_diff": 74,
+      "r2_ge_half_diff": 116,
+      "d2_diff": 12,
+      "score_abs_diff_median": 0.000597483833444283
+    },
+    "159957": {
+      "n": 2153,
+      "positive_score_diff": 10,
+      "r2_ge_half_diff": 20,
+      "d2_diff": 22,
+      "score_abs_diff_median": 0.000016131786736208473
+    },
+    "159981": {
+      "n": 1657,
+      "positive_score_diff": 22,
+      "r2_ge_half_diff": 32,
+      "d2_diff": 21,
+      "score_abs_diff_median": 0.00018971384720659849
+    },
+    "159985": {
+      "n": 1685,
+      "positive_score_diff": 21,
+      "r2_ge_half_diff": 51,
+      "d2_diff": 15,
+      "score_abs_diff_median": 0.00039839382002968514
+    },
+    "161226": {
+      "n": 2724,
+      "positive_score_diff": 46,
+      "r2_ge_half_diff": 102,
+      "d2_diff": 42,
+      "score_abs_diff_median": 0
+    },
+    "164824": {
+      "n": 1614,
+      "positive_score_diff": 19,
+      "r2_ge_half_diff": 33,
+      "d2_diff": 18,
+      "score_abs_diff_median": 0.00009718806906626293
+    },
+    "501018": {
+      "n": 2465,
+      "positive_score_diff": 17,
+      "r2_ge_half_diff": 53,
+      "d2_diff": 61,
+      "score_abs_diff_median": 0.000014596759452401446
+    },
+    "510300": {
+      "n": 29,
+      "positive_score_diff": 0,
+      "r2_ge_half_diff": 0,
+      "d2_diff": 0,
+      "score_abs_diff_median": 0
+    },
+    "511220": {
+      "n": 2758,
+      "positive_score_diff": 710,
+      "r2_ge_half_diff": 1022,
+      "d2_diff": 0,
+      "score_abs_diff_median": 0.013487221821122317
+    },
+    "511380": {
+      "n": 1598,
+      "positive_score_diff": 50,
+      "r2_ge_half_diff": 118,
+      "d2_diff": 0,
+      "score_abs_diff_median": 0.0003170726267112601
+    },
+    "512800": {
+      "n": 2226,
+      "positive_score_diff": 25,
+      "r2_ge_half_diff": 61,
+      "d2_diff": 20,
+      "score_abs_diff_median": 0.00005421133766281737
+    },
+    "513100": {
+      "n": 2238,
+      "positive_score_diff": 4,
+      "r2_ge_half_diff": 12,
+      "d2_diff": 9,
+      "score_abs_diff_median": 0.0008639890428045992
+    },
+    "513290": {
+      "n": 1024,
+      "positive_score_diff": 9,
+      "r2_ge_half_diff": 24,
+      "d2_diff": 18,
+      "score_abs_diff_median": 0.00004088130527886473
+    },
+    "513500": {
+      "n": 1676,
+      "positive_score_diff": 8,
+      "r2_ge_half_diff": 18,
+      "d2_diff": 9,
+      "score_abs_diff_median": 0.0018586259481433152
+    },
+    "513530": {
+      "n": 1104,
+      "positive_score_diff": 27,
+      "r2_ge_half_diff": 47,
+      "d2_diff": 15,
+      "score_abs_diff_median": 0.0009905307069314473
+    },
+    "520870": {
+      "n": 225,
+      "positive_score_diff": 0,
+      "r2_ge_half_diff": 0,
+      "d2_diff": 0,
+      "score_abs_diff_median": 0
+    }
+  },
+  "database_precision": {
+    "legacy_before_20260914": {
+      "rows": 32388,
+      "two_decimals": 31894
+    },
+    "recent_from_20260914": {
+      "rows": 1349,
+      "two_decimals": 205
+    },
+    "unversioned_ingested_on_null": {
+      "rows": 29610,
+      "two_decimals": 29610,
+      "range": [
+        "2013-05-15",
+        "2026-08-28"
+      ]
+    },
+    "cash_matched_adjacent_returns": 2898,
+    "cash_hfq_flat": 2585,
+    "cash_bfq_flat": 145,
+    "cash_hfq_flat_bfq_moves": 2440
+  },
+  "limitations": [
+    "Actual current repository model signal path, not S1 exact reproduction; repaired liquidity inputs. 13 vs 14 risk-asset paths tested separately; no historic premium, C2, intraday or price-limit execution. New path defers entire switch when either leg lacks open; carry last observable opening mark, re-evaluate daily; portfolio state is not fed back into signal generator. Both use 6bp per side; small initial entry/state alignment caveat. Legacy count includes initial state, actual_switches counts actual changes. R2>=.5 is diagnostic threshold, not a new production rule.",
+    "BFQ reference uses fund_premium_history.market_close. Scale stability max/min <=1.025 over 26 observations excludes major splits but not all dividend/revision differences. Not a corrected HFQ series or attribution purely to precision; no live write. All 17 gap dates had no bar in two sources, 10 verified suspensions; other seven unresolved."
+  ]
+}
