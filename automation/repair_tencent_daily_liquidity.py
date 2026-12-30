@@ -1,0 +1,132 @@
+#!/usr/bin/env python3
+"""Repair missing historical liquidity only; never overwrite valid OHLC or insert gaps.
+Uses existing pinned Tencent CLI with explicit BFQ/HFQ and <=365-day chunks.
+Default audit-only; --apply writes only rows passing all gates with transactional log.
+"""
+import argparse
+from datetime import date, timedelta
+import json
+import math
+from pathlib import Path
+from collections import Counter
+
+import psycopg2
+from psycopg2.extras import RealDictCursor
+import tencent_daily_sync as sync
+
+def good(x):
+    return x is not None and math.isfinite(float(x)) and float(x)>0
+
+def near(a,b,rel=.01,abs_=0):
+    return good(a) and good(b) and abs(float(a)-float(b))<=max(abs_,rel*max(abs(float(a)),abs(float(b))))
+
+def fetch(row,start,end,adjustment):
+    # Sequential local override; original production sync module/file is unchanged.
+    old=sync.ADJUSTMENT
+    try:
+        sync.ADJUSTMENT=adjustment
+        raw=sync.run_westock([row["tencent_symbol"]],start,end,3)
+        return {b[1]:b for b in sync.normalize(raw,[row["tencent_symbol"]],{row["symbol"]:row["instrument_type"]},date.today()) if start<=b[1]<=end}
+    finally:
+        sync.ADJUSTMENT=old
+
+def valid_pair(b,h):
+    if not b or not h or not all(good(x) for x in (*b[2:8],*h[2:6])):
+        return False
+    # BFQ volume in shares, amount CNY. Check independently of adjusted OHLC.
+    avg=b[7]/b[6]
+    if not b[4]-.002<=avg<=b[3]+.002:
+        return False
+    if good(h[6]) and not near(b[6],h[6]):
+        return False
+    if good(h[7]) and not near(b[7],h[7]):
+        return False
+    return True
+
+def price_matches(old,h):
+    return all(near(old[k],h[i],rel=.001,abs_=.001) for k,i in [('open',2),('high',3),('low',4),('close',5)])
+
+def main():
+    ap=argparse.ArgumentParser()
+    ap.add_argument('--apply',action='store_true')
+    ap.add_argument('--run-id',required=True)
+    ap.add_argument('--summary',type=Path,default=Path('daily-liquidity-repair-summary.json'))
+    ap.add_argument('--symbols',nargs='*')
+    args=ap.parse_args()
+    report={"run_id":args.run_id,"apply":args.apply,"source":sync.PACKAGE,"symbols":{}}
+    universe=sync.load_universe(Path(__file__).with_name('tencent_daily_universe.csv'))
+    with psycopg2.connect(sync.database_url(),connect_timeout=30) as conn:
+        with conn.cursor(cursor_factory=RealDictCursor) as cur:
+            cur.execute("select * from public.daily_bars order by symbol,date")
+            data=cur.fetchall()
+    by={}
+    for r in data: by.setdefault(r['symbol'],{})[r['date']]=r
+    for row in universe:
+        s=row['symbol']
+        if args.symbols and s not in args.symbols: continue
+        orig=by.get(s,{})
+        targets={d:r for d,r in orig.items() if not good(r['volume']) or not good(r['amount'])}
+        if not targets: continue
+        stat=report["symbols"][s]={"targets":len(targets),"eligible":0,"applied":0,"rejected":{}}
+        rejected=Counter()
+        try:
+            # Extend to nearby positive-volume/amount observations for source-unit checks.
+            start=min(targets)-timedelta(days=60)
+            end=min(max(orig),max(targets)+timedelta(days=90))
+            bfq,hfq={},{}
+            while start<=end:
+                stop=min(start+timedelta(days=364),end)
+                bfq.update(fetch(row,start,stop,'bfq'))
+                hfq.update(fetch(row,start,stop,'hfq'))
+                start=stop+timedelta(days=1)
+            overlap=[(r,bfq[d],hfq[d]) for d,r in orig.items() if d in bfq and d in hfq and good(r['volume']) and good(r['amount']) and valid_pair(bfq[d],hfq[d]) and price_matches(r,hfq[d])]
+            agree=sum(near(r['volume'],b[6]) and near(r['amount'],b[7]) for r,b,h in overlap)
+            stat.update(overlap=len(overlap),overlap_agree=agree,bfq_rows=len(bfq),hfq_rows=len(hfq))
+            if len(overlap)<10 or agree/len(overlap)<.95:
+                rejected['source_unit_gate']=len(targets)
+            else:
+                eligible=[]
+                for d,r in targets.items():
+                    b,h=bfq.get(d),hfq.get(d)
+                    if not valid_pair(b,h): rejected['missing_or_invalid_provider_pair']+=1;continue
+                    if not price_matches(r,h): rejected['hfq_price_conflict']+=1;continue
+                    if good(r['volume']) and not near(r['volume'],b[6]): rejected['existing_volume_conflict']+=1;continue
+                    if good(r['amount']) and not near(r['amount'],b[7]): rejected['existing_amount_conflict']+=1;continue
+                    eligible.append((d,r,b,h))
+                stat['eligible']=len(eligible)
+                if args.apply and eligible:
+                    applied=0
+                    with psycopg2.connect(sync.database_url(),connect_timeout=30) as conn:
+                        with conn.cursor() as cur:
+                            for d,r,b,h in eligible:
+                                # Preserve all existing valid fields; guard against concurrent edits.
+                                v=r['volume'] if good(r['volume']) else b[6]
+                                a=r['amount'] if good(r['amount']) else b[7]
+                                cur.execute("""update public.daily_bars set volume=%s,amount=%s
+                                  where symbol=%s and date=%s and volume is not distinct from %s
+                                  and amount is not distinct from %s
+                                  and open=%s and high=%s and low=%s and close=%s""",
+                                  (v,a,s,d,r['volume'],r['amount'],r['open'],r['high'],r['low'],r['close']))
+                                if cur.rowcount!=1: rejected['concurrent_change']+=1;continue
+                                cur.execute("""insert into research.daily_liquidity_repair_log
+                                  (run_id,symbol,date,old_volume,old_amount,new_volume,new_amount,source,source_bfq_low,source_bfq_high,source_hfq_close)
+                                  values (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s)""",
+                                  (args.run_id,s,d,r['volume'],r['amount'],v,a,sync.PACKAGE,b[4],b[3],h[5]))
+                                applied+=1
+                    stat['applied']=applied
+        except Exception as exc:
+            stat['error_type']=type(exc).__name__
+            # Never log connection strings or subprocess output with credentials.
+        stat['rejected']=dict(rejected)
+        args.summary.write_text(json.dumps(report,ensure_ascii=False,indent=2))
+        print(s,json.dumps(stat,ensure_ascii=False),flush=True)
+    with psycopg2.connect(sync.database_url(),connect_timeout=30) as conn:
+        with conn.cursor() as cur:
+            cur.execute("select count(*) from public.daily_bars where coalesce(volume,0)<=0 or coalesce(amount,0)<=0")
+            report['remaining_invalid']=cur.fetchone()[0]
+    report['status']='PARTIAL' if report['remaining_invalid'] else 'COMPLETE'
+    args.summary.write_text(json.dumps(report,ensure_ascii=False,indent=2))
+    print(json.dumps(report,ensure_ascii=False,indent=2))
+
+if __name__=='__main__':
+    main()
