@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Repair missing historical liquidity only; never overwrite valid OHLC or insert gaps.
-Uses existing pinned Tencent CLI with explicit BFQ/HFQ and <=365-day chunks.
+Uses native Tencent BFQ/HFQ with backward pagination and independent BFQ anchors.
 Default audit-only; --apply writes only rows passing all gates with transactional log.
 """
 import argparse
@@ -98,6 +98,8 @@ def main():
         with conn.cursor(cursor_factory=RealDictCursor) as cur:
             cur.execute("select * from public.daily_bars order by symbol,date")
             data=cur.fetchall()
+            cur.execute("select symbol,nav_date,market_close from public.fund_premium_history where market_close>0")
+            anchors={(r['symbol'],r['nav_date']):r['market_close'] for r in cur.fetchall()}
     by={}
     for r in data: by.setdefault(r['symbol'],{})[r['date']]=r
     for row in universe:
@@ -111,16 +113,20 @@ def main():
         try:
             # Extend to nearby positive-volume/amount observations for source-unit checks.
             start=min(targets)-timedelta(days=60)
-            end=min(max(orig),max(targets)+timedelta(days=90))
+            end=min(max(orig),max(targets)+timedelta(days=365))
             bfq,hfq={},{}
             while start<=end:
                 stop=min(start+timedelta(days=364),end)
                 bfq.update(fetch(row,start,stop,'bfq'))
                 hfq.update(fetch(row,start,stop,'hfq'))
                 start=stop+timedelta(days=1)
-            overlap=[(r,bfq[d],hfq[d]) for d,r in orig.items() if d in bfq and d in hfq and good(r['volume']) and good(r['amount']) and valid_pair(bfq[d],hfq[d]) and price_matches(r,hfq[d])]
+            overlap=[(r,bfq[d],hfq[d]) for d,r in orig.items() if d in bfq and d in hfq and good(r['volume']) and good(r['amount']) and valid_pair(bfq[d],hfq[d]) ]
             agree=sum(near(r['volume'],b[6]) and near(r['amount'],b[7]) for r,b,h in overlap)
-            stat.update(overlap=len(overlap),overlap_agree=agree,bfq_rows=len(bfq),hfq_rows=len(hfq))
+            anchor_rows=[(b,anchors[(s,d)]) for d,b in bfq.items() if (s,d) in anchors]
+            anchor_agree=sum(near(b[5],p,rel=.001,abs_=.001) for b,p in anchor_rows)
+            stat.update(overlap=len(overlap),overlap_agree=agree,bfq_rows=len(bfq),hfq_rows=len(hfq),bfq_anchors=len(anchor_rows),bfq_anchor_agree=anchor_agree)
+            # No need for HFQ equality when BFQ anchors verify the ticker/date and price basis.
+            # Missing anchor rows are treated separately, never inferred from NAV.
             if len(overlap)<10 or agree/len(overlap)<.95:
                 rejected['source_unit_gate']=len(targets)
             else:
@@ -128,7 +134,10 @@ def main():
                 for d,r in targets.items():
                     b,h=bfq.get(d),hfq.get(d)
                     if not valid_pair(b,h): rejected['missing_or_invalid_provider_pair']+=1;continue
-                    if not price_matches(r,h): rejected['hfq_price_conflict']+=1;continue
+                    anchor=anchors.get((s,d))
+                    anchor_ok=anchor is not None and near(b[5],anchor,rel=.001,abs_=.001)
+                    if anchor is not None and not anchor_ok: rejected['bfq_anchor_conflict']+=1;continue
+                    if not anchor_ok and not price_matches(r,h): rejected['no_matching_price_anchor']+=1;continue
                     if good(r['volume']) and not near(r['volume'],b[6]): rejected['existing_volume_conflict']+=1;continue
                     if good(r['amount']) and not near(r['amount'],b[7]): rejected['existing_amount_conflict']+=1;continue
                     eligible.append((d,r,b,h))
