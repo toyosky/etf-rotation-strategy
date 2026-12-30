@@ -146,6 +146,12 @@ def main():
         with conn.cursor() as cur:
             cur.execute("select count(*),count(distinct symbol) from research.daily_hfq_rebuild where version_id=%s",(VERSION,))
             n,syms=cur.fetchone()
+            # Preserve the frozen database representation exactly, without a
+            # Python float/SQL text serialization round trip.
+            cur.execute("""update research.daily_hfq_rebuild n set volume=o.volume,amount=o.amount,instrument_type=o.instrument_type
+            from research.daily_hfq_legacy_20261229 o where n.version_id=%s and n.symbol=o.symbol and n.date=o.date
+            and (n.volume is distinct from o.volume or n.amount is distinct from o.amount or n.instrument_type is distinct from o.instrument_type)""",(VERSION,))
+            corrected_liquidity_rows=cur.rowcount
             cur.execute("""select count(*) from research.daily_hfq_rebuild n join research.daily_hfq_legacy_20261229 o using(symbol,date) where n.version_id=%s and (n.volume is distinct from o.volume or n.amount is distinct from o.amount or n.instrument_type is distinct from o.instrument_type)""",(VERSION,))
             liquidity_conflicts=cur.fetchone()[0]
             expected=sum(len(v) for v in by.values())
@@ -153,7 +159,7 @@ def main():
             status="candidate" if ok else "partial"
             cur.execute("update research.daily_hfq_versions set status=%s,completed_at=now() where version_id=%s and status in ('building','partial')",(status,VERSION))
             cur.execute("""update research.dataset_registry set coverage_start=(select min(date) from research.daily_hfq_rebuild where version_id=%s),coverage_end=(select max(date) from research.daily_hfq_rebuild where version_id=%s),row_count=%s,symbol_count=%s,coverage_checked_at=now(),updated_at=now(),notes=%s where dataset_id='etf_daily_hfq_v2'""",(VERSION,VERSION,n,syms,"version_id="+VERSION+"; "+status+"; not production or independently validated"))
-    report.update(status=status,expected=expected,rows=n,symbols_count=syms,liquidity_conflicts=liquidity_conflicts)
+    report.update(status=status,expected=expected,rows=n,symbols_count=syms,liquidity_conflicts=liquidity_conflicts,corrected_liquidity_rows=corrected_liquidity_rows)
     Path("daily-hfq-rebuild.json").write_text(json.dumps(report,ensure_ascii=False,indent=2))
     print("HFQ_FINAL "+json.dumps({k:v for k,v in report.items() if k!="symbols"}),flush=True)
     if not ok:raise SystemExit(2)
