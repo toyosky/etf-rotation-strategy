@@ -90,6 +90,32 @@ class DataLoader:
             order += ",bar_time,interval_min"
         return self.query(f"SELECT * FROM {table} WHERE {where} ORDER BY {order}", params)
 
+    def read_daily_version(self, dataset_id, version, start, end, symbols=None, *, exploratory=False):
+        """Read a frozen SQL daily version; candidate status is not PIT certification."""
+        if not exploratory:
+            raise ValueError("Daily versions require exploratory=True until independently certified")
+        versions = {
+            "etf_daily_hfq_v2": ("research.daily_hfq_versions", "research.daily_hfq_rebuild"),
+            "etf_daily_bfq": ("research.daily_bfq_versions", "research.daily_bfq_rebuild"),
+        }
+        if dataset_id not in versions or not version:
+            raise ValueError("Explicit allow-listed dataset and version required")
+        status_table, table = versions[dataset_id]
+        if self.describe(dataset_id)["locator"] != table:
+            raise ValueError("Catalog locator mismatch")
+        meta = self.query(f"SELECT status,cutoff_date FROM {status_table} WHERE version_id=%s", (version,))
+        if len(meta) != 1 or meta[0]["status"] not in ("candidate", "validated"):
+            raise ValueError("Version not available for research")
+        a,b = dates(start,end)
+        if b > meta[0]["cutoff_date"]:
+            raise ValueError("End date exceeds immutable cutoff")
+        q = f"SELECT * FROM {table} WHERE version_id=%s AND date BETWEEN %s AND %s"
+        params = [version,a,b]
+        if symbols is not None:
+            q += " AND symbol=ANY(%s)"
+            params.append(list(symbols))
+        return self.query(q+" ORDER BY symbol,date",params)
+
     def read_external_asof(self, dataset_id, start, end, decision_at, series=None):
         """Return latest released revision per observation, as of one cutoff.
         For a backtest call at each signal cutoff; do NOT use a single final
