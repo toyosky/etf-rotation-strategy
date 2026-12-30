@@ -1,0 +1,1693 @@
+{
+  "date": "2026-12-30",
+  "version": "tencent_bfq_v1_20261229",
+  "run_id": 52753515322,
+  "status": "candidate",
+  "scope": "33,737 existing symbol-date keys of frozen HFQ baseline, not independently checked complete listing histories",
+  "overall": {
+    "rows": 33737,
+    "symbols": 19,
+    "missing_keys": 0,
+    "invalid_ohlc": 0,
+    "anchor_matched": 33227,
+    "anchor_conflict": 1,
+    "anchor_missing": 509,
+    "provider_positive_liquidity": 33737,
+    "frozen_liquidity_missing": 95,
+    "frozen_liquidity_conflicts": 0,
+    "provider_vwap_outside": 52,
+    "frozen_vwap_outside": 957,
+    "liquidity_disagreement": 374,
+    "production_and_legacy_fingerprint": "23500097e4bdb1d372d741ac8e2e0b7b"
+  },
+  "fallback": {
+    "hfq_day_rows": 16051,
+    "exact_bfq_ohlc_match": 16051
+  },
+  "splits": [
+    {
+      "symbol": "513100",
+      "date": "2022-01-14",
+      "bfq_pct": -80.451,
+      "hfq_pct": -2.253
+    },
+    {
+      "symbol": "513500",
+      "date": "2022-03-30",
+      "bfq_pct": -49.177,
+      "hfq_pct": 1.645
+    },
+    {
+      "symbol": "511220",
+      "date": "2023-01-16",
+      "bfq_pct": -90.066,
+      "hfq_pct": -0.457
+    },
+    {
+      "symbol": "512800",
+      "date": "2025-07-07",
+      "bfq_pct": -49.69,
+      "hfq_pct": 0.619
+    }
+  ],
+  "summary": [
+    {
+      "symbol": "159100",
+      "n": 275,
+      "missing_frozen": 0,
+      "frozen_vwap_outside": 0,
+      "provider_vwap_outside": 0,
+      "liquidity_disagreement": 0,
+      "missing_with_provider_and_anchor": 0
+    },
+    {
+      "symbol": "159509",
+      "n": 823,
+      "missing_frozen": 0,
+      "frozen_vwap_outside": 0,
+      "provider_vwap_outside": 0,
+      "liquidity_disagreement": 0,
+      "missing_with_provider_and_anchor": 0
+    },
+    {
+      "symbol": "159529",
+      "n": 698,
+      "missing_frozen": 0,
+      "frozen_vwap_outside": 2,
+      "provider_vwap_outside": 0,
+      "liquidity_disagreement": 0,
+      "missing_with_provider_and_anchor": 0
+    },
+    {
+      "symbol": "159934",
+      "n": 3171,
+      "missing_frozen": 5,
+      "frozen_vwap_outside": 0,
+      "provider_vwap_outside": 4,
+      "liquidity_disagreement": 0,
+      "missing_with_provider_and_anchor": 0
+    },
+    {
+      "symbol": "159957",
+      "n": 2180,
+      "missing_frozen": 1,
+      "frozen_vwap_outside": 79,
+      "provider_vwap_outside": 1,
+      "liquidity_disagreement": 60,
+      "missing_with_provider_and_anchor": 0
+    },
+    {
+      "symbol": "159981",
+      "n": 1684,
+      "missing_frozen": 0,
+      "frozen_vwap_outside": 4,
+      "provider_vwap_outside": 0,
+      "liquidity_disagreement": 0,
+      "missing_with_provider_and_anchor": 0
+    },
+    {
+      "symbol": "159985",
+      "n": 1714,
+      "missing_frozen": 0,
+      "frozen_vwap_outside": 0,
+      "provider_vwap_outside": 0,
+      "liquidity_disagreement": 0,
+      "missing_with_provider_and_anchor": 0
+    },
+    {
+      "symbol": "161226",
+      "n": 2760,
+      "missing_frozen": 0,
+      "frozen_vwap_outside": 37,
+      "provider_vwap_outside": 0,
+      "liquidity_disagreement": 14,
+      "missing_with_provider_and_anchor": 0
+    },
+    {
+      "symbol": "164824",
+      "n": 2040,
+      "missing_frozen": 12,
+      "frozen_vwap_outside": 362,
+      "provider_vwap_outside": 17,
+      "liquidity_disagreement": 286,
+      "missing_with_provider_and_anchor": 0
+    },
+    {
+      "symbol": "501018",
+      "n": 2551,
+      "missing_frozen": 0,
+      "frozen_vwap_outside": 12,
+      "provider_vwap_outside": 0,
+      "liquidity_disagreement": 3,
+      "missing_with_provider_and_anchor": 0
+    },
+    {
+      "symbol": "510300",
+      "n": 78,
+      "missing_frozen": 0,
+      "frozen_vwap_outside": 0,
+      "provider_vwap_outside": 0,
+      "liquidity_disagreement": 0,
+      "missing_with_provider_and_anchor": 0
+    },
+    {
+      "symbol": "511220",
+      "n": 2920,
+      "missing_frozen": 26,
+      "frozen_vwap_outside": 458,
+      "provider_vwap_outside": 29,
+      "liquidity_disagreement": 10,
+      "missing_with_provider_and_anchor": 0
+    },
+    {
+      "symbol": "511380",
+      "n": 1634,
+      "missing_frozen": 0,
+      "frozen_vwap_outside": 0,
+      "provider_vwap_outside": 0,
+      "liquidity_disagreement": 0,
+      "missing_with_provider_and_anchor": 0
+    },
+    {
+      "symbol": "512800",
+      "n": 2284,
+      "missing_frozen": 0,
+      "frozen_vwap_outside": 0,
+      "provider_vwap_outside": 0,
+      "liquidity_disagreement": 0,
+      "missing_with_provider_and_anchor": 0
+    },
+    {
+      "symbol": "513100",
+      "n": 3313,
+      "missing_frozen": 51,
+      "frozen_vwap_outside": 0,
+      "provider_vwap_outside": 1,
+      "liquidity_disagreement": 1,
+      "missing_with_provider_and_anchor": 0
+    },
+    {
+      "symbol": "513290",
+      "n": 1051,
+      "missing_frozen": 0,
+      "frozen_vwap_outside": 1,
+      "provider_vwap_outside": 0,
+      "liquidity_disagreement": 0,
+      "missing_with_provider_and_anchor": 0
+    },
+    {
+      "symbol": "513500",
+      "n": 3149,
+      "missing_frozen": 0,
+      "frozen_vwap_outside": 2,
+      "provider_vwap_outside": 0,
+      "liquidity_disagreement": 0,
+      "missing_with_provider_and_anchor": 0
+    },
+    {
+      "symbol": "513530",
+      "n": 1137,
+      "missing_frozen": 0,
+      "frozen_vwap_outside": 0,
+      "provider_vwap_outside": 0,
+      "liquidity_disagreement": 0,
+      "missing_with_provider_and_anchor": 0
+    },
+    {
+      "symbol": "520870",
+      "n": 275,
+      "missing_frozen": 0,
+      "frozen_vwap_outside": 0,
+      "provider_vwap_outside": 0,
+      "liquidity_disagreement": 0,
+      "missing_with_provider_and_anchor": 0
+    }
+  ],
+  "symbols": [
+    {
+      "symbol": "159100",
+      "run_id": "52753515322-1",
+      "status": "complete",
+      "report": {
+        "pages": [
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 275,
+            "start": "2025-11-13",
+            "cursor": "2026-12-29",
+            "latest": "2026-12-29",
+            "earliest": "2025-11-13"
+          }
+        ],
+        "status": "complete",
+        "symbol": "159100",
+        "matched": 275,
+        "expected": 275,
+        "extra_dates": [],
+        "missing_dates": [],
+        "anchor_matched": 254,
+        "anchor_missing": 21,
+        "anchor_conflicts": [],
+        "liquidity_overlap": 275,
+        "frozen_positive_liquidity": 275,
+        "provider_positive_liquidity": 275
+      }
+    },
+    {
+      "symbol": "159509",
+      "run_id": "52753515322-1",
+      "status": "complete",
+      "report": {
+        "pages": [
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2023-08-08",
+            "cursor": "2026-12-29",
+            "latest": "2026-12-29",
+            "earliest": "2025-09-03"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2023-08-08",
+            "cursor": "2025-09-02",
+            "latest": "2025-09-02",
+            "earliest": "2024-05-15"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 183,
+            "start": "2023-08-08",
+            "cursor": "2024-05-14",
+            "latest": "2024-05-14",
+            "earliest": "2023-08-08"
+          }
+        ],
+        "status": "complete",
+        "symbol": "159509",
+        "matched": 823,
+        "expected": 823,
+        "extra_dates": [],
+        "missing_dates": [],
+        "anchor_matched": 822,
+        "anchor_missing": 1,
+        "anchor_conflicts": [],
+        "liquidity_overlap": 823,
+        "frozen_positive_liquidity": 823,
+        "provider_positive_liquidity": 823
+      }
+    },
+    {
+      "symbol": "159529",
+      "run_id": "52753515322-1",
+      "status": "complete",
+      "report": {
+        "pages": [
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2024-02-02",
+            "cursor": "2026-12-29",
+            "latest": "2026-12-29",
+            "earliest": "2025-09-03"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2024-02-02",
+            "cursor": "2025-09-02",
+            "latest": "2025-09-02",
+            "earliest": "2024-05-09"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 58,
+            "start": "2024-02-02",
+            "cursor": "2024-05-08",
+            "latest": "2024-05-08",
+            "earliest": "2024-02-02"
+          }
+        ],
+        "status": "complete",
+        "symbol": "159529",
+        "matched": 698,
+        "expected": 698,
+        "extra_dates": [],
+        "missing_dates": [],
+        "anchor_matched": 695,
+        "anchor_missing": 3,
+        "anchor_conflicts": [],
+        "liquidity_overlap": 698,
+        "frozen_vwap_outside": 2,
+        "frozen_positive_liquidity": 698,
+        "provider_positive_liquidity": 698
+      }
+    },
+    {
+      "symbol": "159934",
+      "run_id": "52753515322-1",
+      "status": "complete",
+      "report": {
+        "pages": [
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2013-12-16",
+            "cursor": "2026-12-29",
+            "latest": "2026-12-29",
+            "earliest": "2025-09-03"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2013-12-16",
+            "cursor": "2025-09-02",
+            "latest": "2025-09-02",
+            "earliest": "2024-05-15"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2013-12-16",
+            "cursor": "2024-05-14",
+            "latest": "2024-05-14",
+            "earliest": "2023-01-12"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2013-12-16",
+            "cursor": "2023-01-11",
+            "latest": "2023-01-11",
+            "earliest": "2021-09-15"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2013-12-16",
+            "cursor": "2021-09-14",
+            "latest": "2021-09-14",
+            "earliest": "2020-05-28"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2013-12-16",
+            "cursor": "2020-05-27",
+            "latest": "2020-05-27",
+            "earliest": "2019-01-29"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2013-12-16",
+            "cursor": "2019-01-28",
+            "latest": "2019-01-28",
+            "earliest": "2017-10-11"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2013-12-16",
+            "cursor": "2017-10-10",
+            "latest": "2017-10-10",
+            "earliest": "2016-06-17"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2013-12-16",
+            "cursor": "2016-06-16",
+            "latest": "2016-06-16",
+            "earliest": "2015-02-27"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 291,
+            "start": "2013-12-16",
+            "cursor": "2015-02-26",
+            "latest": "2015-02-26",
+            "earliest": "2013-12-16"
+          }
+        ],
+        "status": "complete",
+        "symbol": "159934",
+        "matched": 3171,
+        "expected": 3171,
+        "extra_dates": [],
+        "missing_dates": [],
+        "anchor_matched": 3156,
+        "anchor_missing": 14,
+        "anchor_conflict": 1,
+        "anchor_conflicts": [
+          {
+            "date": "2014-04-23",
+            "archive_close": 2.55,
+            "provider_close": 2.553
+          }
+        ],
+        "liquidity_overlap": 3166,
+        "provider_vwap_outside": 4,
+        "frozen_positive_liquidity": 3166,
+        "provider_positive_liquidity": 3171
+      }
+    },
+    {
+      "symbol": "159957",
+      "run_id": "52753515322-1",
+      "status": "complete",
+      "report": {
+        "pages": [
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2018-01-04",
+            "cursor": "2026-12-29",
+            "latest": "2026-12-29",
+            "earliest": "2025-09-03"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2018-01-04",
+            "cursor": "2025-09-02",
+            "latest": "2025-09-02",
+            "earliest": "2024-05-15"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2018-01-04",
+            "cursor": "2024-05-14",
+            "latest": "2024-05-14",
+            "earliest": "2023-01-12"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2018-01-04",
+            "cursor": "2023-01-11",
+            "latest": "2023-01-11",
+            "earliest": "2021-09-15"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2018-01-04",
+            "cursor": "2021-09-14",
+            "latest": "2021-09-14",
+            "earliest": "2020-05-28"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2018-01-04",
+            "cursor": "2020-05-27",
+            "latest": "2020-05-27",
+            "earliest": "2019-01-29"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 260,
+            "start": "2018-01-04",
+            "cursor": "2019-01-28",
+            "latest": "2019-01-28",
+            "earliest": "2018-01-04"
+          }
+        ],
+        "status": "complete",
+        "symbol": "159957",
+        "matched": 2180,
+        "expected": 2180,
+        "extra_dates": [],
+        "missing_dates": [],
+        "anchor_matched": 2178,
+        "anchor_missing": 2,
+        "anchor_conflicts": [],
+        "liquidity_overlap": 2179,
+        "frozen_vwap_outside": 79,
+        "provider_vwap_outside": 1,
+        "liquidity_disagreement": 60,
+        "frozen_positive_liquidity": 2179,
+        "provider_positive_liquidity": 2180
+      }
+    },
+    {
+      "symbol": "159981",
+      "run_id": "52753515322-1",
+      "status": "complete",
+      "report": {
+        "pages": [
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2020-01-17",
+            "cursor": "2026-12-29",
+            "latest": "2026-12-29",
+            "earliest": "2025-09-03"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2020-01-17",
+            "cursor": "2025-09-02",
+            "latest": "2025-09-02",
+            "earliest": "2024-05-15"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2020-01-17",
+            "cursor": "2024-05-14",
+            "latest": "2024-05-14",
+            "earliest": "2023-01-12"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2020-01-17",
+            "cursor": "2023-01-11",
+            "latest": "2023-01-11",
+            "earliest": "2021-09-15"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2020-01-17",
+            "cursor": "2021-09-14",
+            "latest": "2021-09-14",
+            "earliest": "2020-05-28"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 84,
+            "start": "2020-01-17",
+            "cursor": "2020-05-27",
+            "latest": "2020-05-27",
+            "earliest": "2020-01-17"
+          }
+        ],
+        "status": "complete",
+        "symbol": "159981",
+        "matched": 1684,
+        "expected": 1684,
+        "extra_dates": [],
+        "missing_dates": [],
+        "anchor_matched": 1682,
+        "anchor_missing": 2,
+        "anchor_conflicts": [],
+        "liquidity_overlap": 1684,
+        "frozen_vwap_outside": 4,
+        "frozen_positive_liquidity": 1684,
+        "provider_positive_liquidity": 1684
+      }
+    },
+    {
+      "symbol": "159985",
+      "run_id": "52753515322-1",
+      "status": "complete",
+      "report": {
+        "pages": [
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2019-12-05",
+            "cursor": "2026-12-29",
+            "latest": "2026-12-29",
+            "earliest": "2025-09-03"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2019-12-05",
+            "cursor": "2025-09-02",
+            "latest": "2025-09-02",
+            "earliest": "2024-05-15"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2019-12-05",
+            "cursor": "2024-05-14",
+            "latest": "2024-05-14",
+            "earliest": "2023-01-12"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2019-12-05",
+            "cursor": "2023-01-11",
+            "latest": "2023-01-11",
+            "earliest": "2021-09-15"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2019-12-05",
+            "cursor": "2021-09-14",
+            "latest": "2021-09-14",
+            "earliest": "2020-05-28"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 114,
+            "start": "2019-12-05",
+            "cursor": "2020-05-27",
+            "latest": "2020-05-27",
+            "earliest": "2019-12-05"
+          }
+        ],
+        "status": "complete",
+        "symbol": "159985",
+        "matched": 1714,
+        "expected": 1714,
+        "extra_dates": [],
+        "missing_dates": [],
+        "anchor_matched": 1710,
+        "anchor_missing": 4,
+        "anchor_conflicts": [],
+        "liquidity_overlap": 1714,
+        "frozen_positive_liquidity": 1714,
+        "provider_positive_liquidity": 1714
+      }
+    },
+    {
+      "symbol": "161226",
+      "run_id": "52753515322-1",
+      "status": "complete",
+      "report": {
+        "pages": [
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2015-08-17",
+            "cursor": "2026-12-29",
+            "latest": "2026-12-29",
+            "earliest": "2025-09-01"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2015-08-17",
+            "cursor": "2025-08-31",
+            "latest": "2025-08-29",
+            "earliest": "2024-05-13"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2015-08-17",
+            "cursor": "2024-05-12",
+            "latest": "2024-05-10",
+            "earliest": "2023-01-10"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2015-08-17",
+            "cursor": "2023-01-09",
+            "latest": "2023-01-09",
+            "earliest": "2021-09-13"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2015-08-17",
+            "cursor": "2021-09-12",
+            "latest": "2021-09-10",
+            "earliest": "2020-05-26"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2015-08-17",
+            "cursor": "2020-05-25",
+            "latest": "2020-05-25",
+            "earliest": "2019-01-25"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2015-08-17",
+            "cursor": "2019-01-24",
+            "latest": "2019-01-24",
+            "earliest": "2017-10-09"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2015-08-17",
+            "cursor": "2017-10-08",
+            "latest": "2017-09-29",
+            "earliest": "2016-06-15"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 200,
+            "start": "2015-08-17",
+            "cursor": "2016-06-14",
+            "latest": "2016-06-14",
+            "earliest": "2015-08-17"
+          }
+        ],
+        "status": "complete",
+        "symbol": "161226",
+        "matched": 2760,
+        "expected": 2760,
+        "extra_dates": [],
+        "missing_dates": [],
+        "anchor_matched": 2749,
+        "anchor_missing": 11,
+        "anchor_conflicts": [],
+        "liquidity_overlap": 2760,
+        "frozen_vwap_outside": 37,
+        "liquidity_disagreement": 14,
+        "frozen_positive_liquidity": 2760,
+        "provider_positive_liquidity": 2760
+      }
+    },
+    {
+      "symbol": "164824",
+      "run_id": "52753515322-1",
+      "status": "complete",
+      "report": {
+        "pages": [
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2018-08-01",
+            "cursor": "2026-12-29",
+            "latest": "2026-12-29",
+            "earliest": "2025-09-03"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2018-08-01",
+            "cursor": "2025-09-02",
+            "latest": "2025-09-02",
+            "earliest": "2024-05-15"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2018-08-01",
+            "cursor": "2024-05-14",
+            "latest": "2024-05-14",
+            "earliest": "2023-01-12"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2018-08-01",
+            "cursor": "2023-01-11",
+            "latest": "2023-01-11",
+            "earliest": "2021-09-15"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2018-08-01",
+            "cursor": "2021-09-14",
+            "latest": "2021-09-14",
+            "earliest": "2020-05-28"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2018-08-01",
+            "cursor": "2020-05-27",
+            "latest": "2020-05-27",
+            "earliest": "2019-01-28"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 120,
+            "start": "2018-08-01",
+            "cursor": "2019-01-27",
+            "latest": "2019-01-25",
+            "earliest": "2018-08-01"
+          }
+        ],
+        "status": "complete",
+        "symbol": "164824",
+        "matched": 2040,
+        "expected": 2040,
+        "extra_dates": [],
+        "missing_dates": [],
+        "anchor_matched": 1983,
+        "anchor_missing": 57,
+        "anchor_conflicts": [],
+        "liquidity_overlap": 2028,
+        "frozen_vwap_outside": 362,
+        "provider_vwap_outside": 17,
+        "liquidity_disagreement": 286,
+        "frozen_positive_liquidity": 2028,
+        "provider_positive_liquidity": 2040
+      }
+    },
+    {
+      "symbol": "501018",
+      "run_id": "52753515322-1",
+      "status": "complete",
+      "report": {
+        "pages": [
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2016-06-28",
+            "cursor": "2026-12-29",
+            "latest": "2026-12-29",
+            "earliest": "2025-09-01"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2016-06-28",
+            "cursor": "2025-08-31",
+            "latest": "2025-08-29",
+            "earliest": "2024-05-13"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2016-06-28",
+            "cursor": "2024-05-12",
+            "latest": "2024-05-10",
+            "earliest": "2023-01-10"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2016-06-28",
+            "cursor": "2023-01-09",
+            "latest": "2023-01-09",
+            "earliest": "2021-09-13"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2016-06-28",
+            "cursor": "2021-09-12",
+            "latest": "2021-09-10",
+            "earliest": "2020-05-26"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2016-06-28",
+            "cursor": "2020-05-25",
+            "latest": "2020-05-25",
+            "earliest": "2019-01-25"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2016-06-28",
+            "cursor": "2019-01-24",
+            "latest": "2019-01-24",
+            "earliest": "2017-10-09"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 311,
+            "start": "2016-06-28",
+            "cursor": "2017-10-08",
+            "latest": "2017-09-29",
+            "earliest": "2016-06-28"
+          }
+        ],
+        "status": "complete",
+        "symbol": "501018",
+        "matched": 2551,
+        "expected": 2551,
+        "extra_dates": [],
+        "missing_dates": [],
+        "anchor_matched": 2535,
+        "anchor_missing": 16,
+        "anchor_conflicts": [],
+        "liquidity_overlap": 2551,
+        "frozen_vwap_outside": 12,
+        "liquidity_disagreement": 3,
+        "frozen_positive_liquidity": 2551,
+        "provider_positive_liquidity": 2551
+      }
+    },
+    {
+      "symbol": "510300",
+      "run_id": "52753515322-1",
+      "status": "complete",
+      "report": {
+        "pages": [
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2026-09-03",
+            "cursor": "2026-12-29",
+            "latest": "2026-12-29",
+            "earliest": "2025-09-03"
+          }
+        ],
+        "status": "complete",
+        "symbol": "510300",
+        "matched": 78,
+        "expected": 78,
+        "extra_dates": [],
+        "missing_dates": [],
+        "anchor_matched": 54,
+        "anchor_missing": 24,
+        "anchor_conflicts": [],
+        "liquidity_overlap": 78,
+        "frozen_positive_liquidity": 78,
+        "provider_positive_liquidity": 78
+      }
+    },
+    {
+      "symbol": "511220",
+      "run_id": "52753515322-1",
+      "status": "complete",
+      "report": {
+        "pages": [
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2014-12-16",
+            "cursor": "2026-12-29",
+            "latest": "2026-12-29",
+            "earliest": "2025-09-03"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2014-12-16",
+            "cursor": "2025-09-02",
+            "latest": "2025-09-02",
+            "earliest": "2024-05-15"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2014-12-16",
+            "cursor": "2024-05-14",
+            "latest": "2024-05-14",
+            "earliest": "2023-01-12"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2014-12-16",
+            "cursor": "2023-01-11",
+            "latest": "2023-01-11",
+            "earliest": "2021-09-15"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2014-12-16",
+            "cursor": "2021-09-14",
+            "latest": "2021-09-14",
+            "earliest": "2020-05-28"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2014-12-16",
+            "cursor": "2020-05-27",
+            "latest": "2020-05-27",
+            "earliest": "2019-01-29"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2014-12-16",
+            "cursor": "2019-01-28",
+            "latest": "2019-01-28",
+            "earliest": "2017-10-11"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2014-12-16",
+            "cursor": "2017-10-10",
+            "latest": "2017-10-10",
+            "earliest": "2016-06-17"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2014-12-16",
+            "cursor": "2016-06-16",
+            "latest": "2016-06-16",
+            "earliest": "2015-02-12"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 40,
+            "start": "2014-12-16",
+            "cursor": "2015-02-11",
+            "latest": "2015-02-11",
+            "earliest": "2014-12-16"
+          }
+        ],
+        "status": "complete",
+        "symbol": "511220",
+        "matched": 2920,
+        "expected": 2920,
+        "extra_dates": [],
+        "missing_dates": [],
+        "anchor_matched": 2901,
+        "anchor_missing": 19,
+        "anchor_conflicts": [],
+        "liquidity_overlap": 2894,
+        "frozen_vwap_outside": 458,
+        "provider_vwap_outside": 29,
+        "liquidity_disagreement": 10,
+        "frozen_positive_liquidity": 2894,
+        "provider_positive_liquidity": 2920
+      }
+    },
+    {
+      "symbol": "511380",
+      "run_id": "52753515322-1",
+      "status": "complete",
+      "report": {
+        "pages": [
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2020-04-07",
+            "cursor": "2026-12-29",
+            "latest": "2026-12-29",
+            "earliest": "2025-09-03"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2020-04-07",
+            "cursor": "2025-09-02",
+            "latest": "2025-09-02",
+            "earliest": "2024-05-15"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2020-04-07",
+            "cursor": "2024-05-14",
+            "latest": "2024-05-14",
+            "earliest": "2023-01-12"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2020-04-07",
+            "cursor": "2023-01-11",
+            "latest": "2023-01-11",
+            "earliest": "2021-09-15"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2020-04-07",
+            "cursor": "2021-09-14",
+            "latest": "2021-09-14",
+            "earliest": "2020-05-28"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 34,
+            "start": "2020-04-07",
+            "cursor": "2020-05-27",
+            "latest": "2020-05-27",
+            "earliest": "2020-04-07"
+          }
+        ],
+        "status": "complete",
+        "symbol": "511380",
+        "matched": 1634,
+        "expected": 1634,
+        "extra_dates": [],
+        "missing_dates": [],
+        "anchor_matched": 1623,
+        "anchor_missing": 11,
+        "anchor_conflicts": [],
+        "liquidity_overlap": 1634,
+        "frozen_positive_liquidity": 1634,
+        "provider_positive_liquidity": 1634
+      }
+    },
+    {
+      "symbol": "512800",
+      "run_id": "52753515322-1",
+      "status": "complete",
+      "report": {
+        "pages": [
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2017-08-03",
+            "cursor": "2026-12-29",
+            "latest": "2026-12-29",
+            "earliest": "2025-09-03"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2017-08-03",
+            "cursor": "2025-09-02",
+            "latest": "2025-09-02",
+            "earliest": "2024-05-15"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2017-08-03",
+            "cursor": "2024-05-14",
+            "latest": "2024-05-14",
+            "earliest": "2023-01-12"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2017-08-03",
+            "cursor": "2023-01-11",
+            "latest": "2023-01-11",
+            "earliest": "2021-09-15"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2017-08-03",
+            "cursor": "2021-09-14",
+            "latest": "2021-09-14",
+            "earliest": "2020-05-28"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2017-08-03",
+            "cursor": "2020-05-27",
+            "latest": "2020-05-27",
+            "earliest": "2019-01-29"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2017-08-03",
+            "cursor": "2019-01-28",
+            "latest": "2019-01-28",
+            "earliest": "2017-10-11"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 44,
+            "start": "2017-08-03",
+            "cursor": "2017-10-10",
+            "latest": "2017-10-10",
+            "earliest": "2017-08-03"
+          }
+        ],
+        "status": "complete",
+        "symbol": "512800",
+        "matched": 2284,
+        "expected": 2284,
+        "extra_dates": [],
+        "missing_dates": [],
+        "anchor_matched": 2276,
+        "anchor_missing": 8,
+        "anchor_conflicts": [],
+        "liquidity_overlap": 2284,
+        "frozen_positive_liquidity": 2284,
+        "provider_positive_liquidity": 2284
+      }
+    },
+    {
+      "symbol": "513100",
+      "run_id": "52753515322-1",
+      "status": "complete",
+      "report": {
+        "pages": [
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2013-05-15",
+            "cursor": "2026-12-29",
+            "latest": "2026-12-29",
+            "earliest": "2025-09-03"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2013-05-15",
+            "cursor": "2025-09-02",
+            "latest": "2025-09-02",
+            "earliest": "2024-05-15"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2013-05-15",
+            "cursor": "2024-05-14",
+            "latest": "2024-05-14",
+            "earliest": "2023-01-12"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2013-05-15",
+            "cursor": "2023-01-11",
+            "latest": "2023-01-11",
+            "earliest": "2021-09-14"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2013-05-15",
+            "cursor": "2021-09-13",
+            "latest": "2021-09-13",
+            "earliest": "2020-05-27"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2013-05-15",
+            "cursor": "2020-05-26",
+            "latest": "2020-05-26",
+            "earliest": "2019-01-28"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2013-05-15",
+            "cursor": "2019-01-27",
+            "latest": "2019-01-25",
+            "earliest": "2017-10-10"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2013-05-15",
+            "cursor": "2017-10-09",
+            "latest": "2017-10-09",
+            "earliest": "2016-06-16"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2013-05-15",
+            "cursor": "2016-06-15",
+            "latest": "2016-06-15",
+            "earliest": "2015-02-26"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2013-05-15",
+            "cursor": "2015-02-25",
+            "latest": "2015-02-25",
+            "earliest": "2013-11-04"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 113,
+            "start": "2013-05-15",
+            "cursor": "2013-11-03",
+            "latest": "2013-11-01",
+            "earliest": "2013-05-15"
+          }
+        ],
+        "status": "complete",
+        "symbol": "513100",
+        "matched": 3313,
+        "expected": 3313,
+        "extra_dates": [],
+        "missing_dates": [],
+        "anchor_matched": 3117,
+        "anchor_missing": 196,
+        "anchor_conflicts": [],
+        "liquidity_overlap": 3262,
+        "provider_vwap_outside": 1,
+        "liquidity_disagreement": 1,
+        "frozen_positive_liquidity": 3262,
+        "provider_positive_liquidity": 3313
+      }
+    },
+    {
+      "symbol": "513290",
+      "run_id": "52753515322-1",
+      "status": "complete",
+      "report": {
+        "pages": [
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2022-08-29",
+            "cursor": "2026-12-29",
+            "latest": "2026-12-29",
+            "earliest": "2025-09-03"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2022-08-29",
+            "cursor": "2025-09-02",
+            "latest": "2025-09-02",
+            "earliest": "2024-05-15"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2022-08-29",
+            "cursor": "2024-05-14",
+            "latest": "2024-05-14",
+            "earliest": "2023-01-12"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 91,
+            "start": "2022-08-29",
+            "cursor": "2023-01-11",
+            "latest": "2023-01-11",
+            "earliest": "2022-08-29"
+          }
+        ],
+        "status": "complete",
+        "symbol": "513290",
+        "matched": 1051,
+        "expected": 1051,
+        "extra_dates": [],
+        "missing_dates": [],
+        "anchor_matched": 1050,
+        "anchor_missing": 1,
+        "anchor_conflicts": [],
+        "liquidity_overlap": 1051,
+        "frozen_vwap_outside": 1,
+        "frozen_positive_liquidity": 1051,
+        "provider_positive_liquidity": 1051
+      }
+    },
+    {
+      "symbol": "513500",
+      "run_id": "52753515322-1",
+      "status": "complete",
+      "report": {
+        "pages": [
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2014-01-15",
+            "cursor": "2026-12-29",
+            "latest": "2026-12-29",
+            "earliest": "2025-09-03"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2014-01-15",
+            "cursor": "2025-09-02",
+            "latest": "2025-09-02",
+            "earliest": "2024-05-15"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2014-01-15",
+            "cursor": "2024-05-14",
+            "latest": "2024-05-14",
+            "earliest": "2023-01-12"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2014-01-15",
+            "cursor": "2023-01-11",
+            "latest": "2023-01-11",
+            "earliest": "2021-09-14"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2014-01-15",
+            "cursor": "2021-09-13",
+            "latest": "2021-09-13",
+            "earliest": "2020-05-27"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2014-01-15",
+            "cursor": "2020-05-26",
+            "latest": "2020-05-26",
+            "earliest": "2019-01-28"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2014-01-15",
+            "cursor": "2019-01-27",
+            "latest": "2019-01-25",
+            "earliest": "2017-10-10"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2014-01-15",
+            "cursor": "2017-10-09",
+            "latest": "2017-10-09",
+            "earliest": "2016-06-16"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2014-01-15",
+            "cursor": "2016-06-15",
+            "latest": "2016-06-15",
+            "earliest": "2015-02-26"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 269,
+            "start": "2014-01-15",
+            "cursor": "2015-02-25",
+            "latest": "2015-02-25",
+            "earliest": "2014-01-15"
+          }
+        ],
+        "status": "complete",
+        "symbol": "513500",
+        "matched": 3149,
+        "expected": 3149,
+        "extra_dates": [],
+        "missing_dates": [],
+        "anchor_matched": 3058,
+        "anchor_missing": 91,
+        "anchor_conflicts": [],
+        "liquidity_overlap": 3149,
+        "frozen_vwap_outside": 2,
+        "frozen_positive_liquidity": 3149,
+        "provider_positive_liquidity": 3149
+      }
+    },
+    {
+      "symbol": "513530",
+      "run_id": "52753515322-1",
+      "status": "complete",
+      "report": {
+        "pages": [
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2022-04-25",
+            "cursor": "2026-12-29",
+            "latest": "2026-12-29",
+            "earliest": "2025-09-03"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2022-04-25",
+            "cursor": "2025-09-02",
+            "latest": "2025-09-02",
+            "earliest": "2024-05-15"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 320,
+            "start": "2022-04-25",
+            "cursor": "2024-05-14",
+            "latest": "2024-05-14",
+            "earliest": "2023-01-12"
+          },
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 177,
+            "start": "2022-04-25",
+            "cursor": "2023-01-11",
+            "latest": "2023-01-11",
+            "earliest": "2022-04-25"
+          }
+        ],
+        "status": "complete",
+        "symbol": "513530",
+        "matched": 1137,
+        "expected": 1137,
+        "extra_dates": [],
+        "missing_dates": [],
+        "anchor_matched": 1134,
+        "anchor_missing": 3,
+        "anchor_conflicts": [],
+        "liquidity_overlap": 1137,
+        "frozen_positive_liquidity": 1137,
+        "provider_positive_liquidity": 1137
+      }
+    },
+    {
+      "symbol": "520870",
+      "run_id": "52753515322-1",
+      "status": "complete",
+      "report": {
+        "pages": [
+          {
+            "key": "day",
+            "host": "ifzq.gtimg.cn",
+            "count": 275,
+            "start": "2025-11-13",
+            "cursor": "2026-12-29",
+            "latest": "2026-12-29",
+            "earliest": "2025-11-13"
+          }
+        ],
+        "status": "complete",
+        "symbol": "520870",
+        "matched": 275,
+        "expected": 275,
+        "extra_dates": [],
+        "missing_dates": [],
+        "anchor_matched": 250,
+        "anchor_missing": 25,
+        "anchor_conflicts": [],
+        "liquidity_overlap": 275,
+        "frozen_positive_liquidity": 275,
+        "provider_positive_liquidity": 275
+      }
+    }
+  ],
+  "quality_query": "select symbol,date,close,low,high,volume,amount,provider_volume,provider_amount,anchor_close,anchor_status,\n coalesce(volume,0)<=0 or coalesce(amount,0)<=0 as missing_frozen_liquidity,\n coalesce(volume>0 and amount>0 and (amount/nullif(volume,0)<low-.002 or amount/nullif(volume,0)>high+.002),false) as frozen_vwap_outside,\n coalesce(provider_volume>0 and provider_amount>0 and (provider_amount/nullif(provider_volume,0)<low-.002 or provider_amount/nullif(provider_volume,0)>high+.002),false) as provider_vwap_outside,\n coalesce(volume>0 and amount>0 and provider_volume>0 and provider_amount>0 and (abs(volume-provider_volume)>greatest(1,.01*greatest(volume,provider_volume)) or abs(amount-provider_amount)>greatest(50,.01*greatest(amount,provider_amount))),false) as liquidity_disagreement\n from research.daily_bfq_rebuild where version_id='tencent_bfq_v1_20261229'",
+  "notes": [
+    "Raw Tencent day only, 320 bars per request and backwards pagination. Source and old archive anchors not independent; threshold max(0.001 CNY,0.1% price). 957 frozen VWAP outside daily range by >0.002 CNY, 52 provider VWAP outside range; these are diagnostics not proven bad data. 374 frozen versus provider liquidity disagreements above max(1 share,1%) or max(50 CNY,1%); overlapping categories. Raw provider liquidity stored separately; prior liquidity preserved exact and 95 missing remain. HFQ fallback equality confirms raw-price identity, not independently proven no corporate actions. D2.3 independent BFQ and corporate actions/factor audit, D2.4 suspension state, D2.5 execution, D2.6 comparison pending. No production data changed. SQL candidate stored; R2 full archival and automated loader test pending."
+  ]
+}
