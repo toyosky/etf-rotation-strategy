@@ -1,0 +1,29 @@
+name: Daily Price and Suspension Audit
+on:
+  push:
+    paths:
+      - '.github/workflows/daily-price-execution-audit.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      ETF_DAILY_BARS_DATABASE_URL: ${{ secrets.ETF_DAILY_BARS_DATABASE_URL }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: python -m pip install numpy pandas sqlalchemy psycopg2-binary boto3 tabulate scipy
+      - run: python automation/audit_daily_price_execution.py
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: daily-price-execution-audit
+          path: daily-price-execution-audit.json
+          retention-days: 30
