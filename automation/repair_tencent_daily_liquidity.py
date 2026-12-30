@@ -21,14 +21,53 @@ def near(a,b,rel=.01,abs_=0):
     return good(a) and good(b) and abs(float(a)-float(b))<=max(abs_,rel*max(abs(float(a)),abs(float(b))))
 
 def fetch(row,start,end,adjustment):
-    # Sequential local override; original production sync module/file is unchanged.
-    old=sync.ADJUSTMENT
-    try:
-        sync.ADJUSTMENT=adjustment
-        raw=sync.run_westock([row["tencent_symbol"]],start,end,3)
-        return {b[1]:b for b in sync.normalize(raw,[row["tencent_symbol"]],{row["symbol"]:row["instrument_type"]},date.today()) if start<=b[1]<=end}
-    finally:
-        sync.ADJUSTMENT=old
+    # Tencent native endpoint returns up to count bars ending at requested date,
+    # sometimes earlier than start. Advance from the actual earliest date.
+    import urllib.parse, urllib.request, time
+    symbol=row["tencent_symbol"]
+    result={}
+    cursor=end
+    while cursor>=start:
+        last_error=None
+        for host in ("ifzq.gtimg.cn","web.ifzq.gtimg.cn"):
+            try:
+                param=",".join([symbol,"day",start.isoformat(),cursor.isoformat(),"320","hfq" if adjustment=="hfq" else ""])
+                url="https://"+host+"/appstock/app/newfqkline/get?"+urllib.parse.urlencode({"param":param})
+                req=urllib.request.Request(url,headers={"User-Agent":"Mozilla/5.0","Referer":"https://gu.qq.com/"})
+                with urllib.request.urlopen(req,timeout=20) as resp:
+                    payload=json.load(resp)
+                if payload.get("code")!=0: raise ValueError("Tencent API code "+str(payload.get("code")))
+                block=payload.get("data",{}).get(symbol,{})
+                raw=block.get("hfqday",block.get("day",[])) if adjustment=="hfq" else block.get("day",[])
+                if not isinstance(raw,list): raise ValueError("Unexpected rows")
+                page={}
+                for x in raw:
+                    if len(x)<6: raise ValueError("Short K-line row")
+                    d=date.fromisoformat(x[0])
+                    if d>cursor: continue
+                    # Tencent lots and CNY 10,000. Amount column must pass
+                    # unadjusted VWAP and known historical overlap checks.
+                    o,c,h,l,v=map(float,x[1:6])
+                    try: amount=float(x[8])*10000
+                    except (IndexError,TypeError,ValueError): amount=0.0
+                    if not all(good(y) for y in (o,c,h,l)) or h<max(o,c,l) or l>min(o,c,h):
+                        raise ValueError("Invalid OHLC")
+                    page[d]=(row["symbol"],d,o,h,l,c,v*100,amount,row["instrument_type"],date.today())
+                last_error=None
+                break
+            except Exception as exc:
+                last_error=exc
+        if last_error: raise RuntimeError("Tencent native request: "+str(last_error)[:200])
+        if not page: break
+        earliest=min(page)
+        print(symbol,adjustment,"requested",start,cursor,"returned",len(page),earliest,max(page),flush=True)
+        result.update({d:b for d,b in page.items() if start<=d<=end})
+        if earliest<=start: break
+        next_cursor=earliest-timedelta(days=1)
+        if next_cursor>=cursor: raise RuntimeError("Pagination did not advance")
+        cursor=next_cursor
+        time.sleep(.15)
+    return result
 
 def valid_pair(b,h):
     if not b or not h or not all(good(x) for x in (*b[2:8],*h[2:6])):
@@ -53,7 +92,7 @@ def main():
     ap.add_argument('--summary',type=Path,default=Path('daily-liquidity-repair-summary.json'))
     ap.add_argument('--symbols',nargs='*')
     args=ap.parse_args()
-    report={"run_id":args.run_id,"apply":args.apply,"source":sync.PACKAGE,"symbols":{}}
+    report={"run_id":args.run_id,"apply":args.apply,"source":"tencent_native_newfqkline","symbols":{}}
     universe=sync.load_universe(Path(__file__).with_name('tencent_daily_universe.csv'))
     with psycopg2.connect(sync.database_url(),connect_timeout=30) as conn:
         with conn.cursor(cursor_factory=RealDictCursor) as cur:
@@ -111,11 +150,12 @@ def main():
                                 cur.execute("""insert into research.daily_liquidity_repair_log
                                   (run_id,symbol,date,old_volume,old_amount,new_volume,new_amount,source,source_bfq_low,source_bfq_high,source_hfq_close)
                                   values (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s)""",
-                                  (args.run_id,s,d,r['volume'],r['amount'],v,a,sync.PACKAGE,b[4],b[3],h[5]))
+                                  (args.run_id,s,d,r['volume'],r['amount'],v,a,"tencent_native_newfqkline",b[4],b[3],h[5]))
                                 applied+=1
                     stat['applied']=applied
         except Exception as exc:
             stat['error_type']=type(exc).__name__
+            if isinstance(exc,(RuntimeError,ValueError)): stat['error_detail']=str(exc)[:300]
             # Never log connection strings or subprocess output with credentials.
         stat['rejected']=dict(rejected)
         args.summary.write_text(json.dumps(report,ensure_ascii=False,indent=2))
@@ -127,6 +167,8 @@ def main():
     report['status']='PARTIAL' if report['remaining_invalid'] else 'COMPLETE'
     args.summary.write_text(json.dumps(report,ensure_ascii=False,indent=2))
     print(json.dumps(report,ensure_ascii=False,indent=2))
+    if args.apply and report["remaining_invalid"]:
+        raise SystemExit(2)
 
 if __name__=='__main__':
     main()
