@@ -15,6 +15,7 @@ def fetch_em(row,start,end):
     params={"secid":secid,"klt":"101","fqt":"0","beg":start.strftime("%Y%m%d"),"end":end.strftime("%Y%m%d"),"lmt":"1000","fields1":"f1,f2,f3,f4,f5,f6","fields2":"f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61"}
     error=None
     for host in ("push2his.eastmoney.com","33.push2his.eastmoney.com"):
+        time.sleep(2.0)
         try:
             req=urllib.request.Request("https://"+host+"/api/qt/stock/kline/get?"+urllib.parse.urlencode(params),headers={"User-Agent":"Mozilla/5.0","Referer":"https://quote.eastmoney.com/"})
             with urllib.request.urlopen(req,timeout=12) as resp: p=json.load(resp)
@@ -51,13 +52,12 @@ def main():
         stat={"targets":len(ts),"applied":0};report["symbols"][s]=stat;reject=Counter()
         try:
             t,e,h={},{},{}
-            start=min(r["date"] for r in ts); end=max(r["date"] for r in ts)
-            while start<=end:
-                stop=min(start+timedelta(days=364),end)
+            for year in sorted({r["date"].year for r in ts}):
+                days=[r["date"] for r in ts if r["date"].year==year]
+                start,stop=min(days),max(days)
                 t.update(native.fetch(row,start,stop,"bfq"));h.update(native.fetch(row,start,stop,"hfq"))
                 try:e.update(fetch_em(row,start,stop))
                 except Exception as exc:stat.setdefault("em_errors",[]).append(str(exc)[:200])
-                start=stop+timedelta(days=1)
             vals=[]
             for r in ts:
                 d=r["date"];b=t.get(d);other=e.get(d);hfq=h.get(d)
