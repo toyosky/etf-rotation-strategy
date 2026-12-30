@@ -1,0 +1,68 @@
+name: AKShare Historical Data Probe
+on:
+  push:
+    paths:
+      - '.github/workflows/akshare-historical-probe.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: python -m pip install akshare==1.21.2
+      - name: Probe exact missing dates, no database access
+        shell: bash
+        run: |
+          python - <<'PY'
+          import json,subprocess,sys
+          from concurrent.futures import ThreadPoolExecutor
+          from pathlib import Path
+          residual=json.loads(Path('data_infra/daily_liquidity_residual_20261230.json').read_text())['residual']
+          worker=r"""
+          import akshare as ak, pandas as pd, json,sys
+          s,mode,days=json.loads(sys.argv[1])
+          report={'symbol':s,'mode':mode,'targets':len(days),'version':ak.__version__}
+          try:
+              if mode=='sina':
+                  f=ak.fund_etf_hist_sina(symbol=('sh' if s.startswith('5') else 'sz')+s)
+                  f=f.rename(columns={'date':'日期','open':'开盘','close':'收盘','high':'最高','low':'最低','volume':'成交量','amount':'成交额'})
+              else:
+                  fn=ak.fund_lof_hist_em if s in ('501018','164824') else ak.fund_etf_hist_em
+                  f=fn(symbol=s,period='daily',start_date=min(days).replace('-',''),end_date=max(days).replace('-',''),adjust='hfq' if mode=='hfq' else '')
+              report['rows']=len(f);report['columns']=list(f.columns)
+              if not f.empty:
+                  f['日期']=pd.to_datetime(f['日期']).dt.strftime('%Y-%m-%d')
+                  report['first']=f['日期'].min();report['last']=f['日期'].max()
+                  m=f[f['日期'].isin(days)]
+                  report['matched']=len(m)
+                  for c in ('成交量','成交额'):
+                      report[c+'_positive']=int((pd.to_numeric(m[c],errors='coerce')>0).sum()) if c in m else 0
+                  report['sample']=json.loads(m.head(2).to_json(orient='records',force_ascii=False))
+          except Exception as e:
+              report['error']=type(e).__name__+': '+str(e)[:350]
+          print('PROBE_RESULT '+json.dumps(report,ensure_ascii=False))
+          """
+          cases=[]
+          for s in ['159957','501018','513100','159934','511220','513500','164824']:
+              days=sorted({x['date'] for x in residual if x['symbol']==s})
+              if days:
+                  for mode in ['hfq','sina','bfq']:
+                      cases.append([s,mode,days])
+          def run(case):
+              try:
+                  p=subprocess.run([sys.executable,'-c',worker,json.dumps(case)],capture_output=True,text=True,timeout=28)
+                  out=[x for x in p.stdout.splitlines() if x.startswith('PROBE_RESULT ')]
+                  return out[-1] if out else 'PROBE_RESULT '+json.dumps({'symbol':case[0],'mode':case[1],'error':p.stderr[-400:]})
+              except subprocess.TimeoutExpired:
+                  return 'PROBE_RESULT '+json.dumps({'symbol':case[0],'mode':case[1],'error':'28s timeout'})
+          with ThreadPoolExecutor(max_workers=3) as pool:
+              for result in pool.map(run,cases):print(result,flush=True)
+          PY
