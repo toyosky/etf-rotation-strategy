@@ -1,0 +1,66 @@
+name: Tencent Historical Endpoint Probe
+on:
+  push:
+    paths:
+      - '.github/workflows/tencent-historical-endpoint-probe.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "20"
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Probe historical ranges without database credentials
+        shell: bash
+        run: |
+          python - <<'PY'
+          import json, subprocess, urllib.request, urllib.parse
+          from concurrent.futures import ThreadPoolExecutor
+          def cli(case):
+              symbol,start,end,fq,limit=case
+              cmd=['npx','-y','westock-data-skillhub@1.0.5','kline',symbol,'--period','day','--start',start,'--end',end,'--fq',fq,'--raw']
+              if limit: cmd+=['--limit',str(limit)]
+              result={'kind':'cli','case':case}
+              try:
+                  p=subprocess.run(cmd,capture_output=True,text=True,timeout=60)
+                  result['rc']=p.returncode
+                  try:
+                      data=json.loads(p.stdout)
+                      rows=data.get('data',[]) if isinstance(data,dict) else data
+                      if isinstance(rows,list):
+                          dates=sorted(str(x.get('date','')) for x in rows if isinstance(x,dict))
+                          result.update(n=len(rows),first=dates[0] if dates else None,last=dates[-1] if dates else None,sample=rows[:1])
+                      if isinstance(data,dict): result['error']=str(data.get('error',''))[:600]
+                  except Exception:
+                      result['stdout']=p.stdout[:600]
+                  result['stderr']=p.stderr[-1000:]
+              except Exception as e: result['error']=str(e)[:500]
+              return result
+          def direct(case):
+              host,symbol,start,end,adjust=case
+              url='https://'+host+'/appstock/app/newfqkline/get?'+urllib.parse.urlencode({'param':','.join([symbol,'day',start,end,'320',adjust])})
+              result={'kind':'direct','case':case}
+              try:
+                  with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0','Referer':'https://gu.qq.com/'}),timeout=15) as resp:
+                      j=json.load(resp)
+                  block=j.get('data',{}).get(symbol,{})
+                  result.update(code=j.get('code'),message=j.get('msg'),keys=list(block))
+                  for k in ['day','hfqday','qfqday']:
+                      rows=block.get(k)
+                      if isinstance(rows,list): result[k]={'n':len(rows),'first':rows[0] if rows else None,'last':rows[-1] if rows else None}
+              except Exception as e: result['error']=str(e)[:500]
+              return result
+          cases=[('sh501018','2017-01-01','2017-03-31','bfq',None),('sh501018','2017-01-01','2017-03-31','bfq',320),('sh501018','2017-01-01','2017-03-31','hfq',320),('sh501018','2026-12-01','2026-12-25','bfq',320),('sh501018','2018-07-01','2018-09-30','bfq',320)]
+          with ThreadPoolExecutor(max_workers=2) as pool:
+              for r in pool.map(cli,cases): print(json.dumps(r,ensure_ascii=False),flush=True)
+          cases=[(h,'sh501018',a,b,f) for h in ['ifzq.gtimg.cn','web.ifzq.gtimg.cn'] for a,b,f in [('2017-01-01','2017-03-31',''),('2017-01-01','2017-03-31','hfq'),('2018-07-01','2018-09-30','')]]
+          with ThreadPoolExecutor(max_workers=2) as pool:
+              for r in pool.map(direct,cases): print(json.dumps(r,ensure_ascii=False),flush=True)
+          PY
