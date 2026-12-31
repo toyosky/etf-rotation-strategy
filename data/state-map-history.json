@@ -1,19 +1,5 @@
 [
   {
-    "date": "2025-12-17",
-    "breadth_count": 5,
-    "breadth_total": 14,
-    "breadth_pct": 35.7,
-    "cash_score": 6.8e-05,
-    "top1": "161226",
-    "top1_score": 302.456831,
-    "top2": "159934",
-    "top2_score": 0.437165,
-    "gap_raw": 302.019666,
-    "gap_percentile": 100.0,
-    "quadrant": "NARROW_LEADERSHIP"
-  },
-  {
     "date": "2025-12-18",
     "breadth_count": 5,
     "breadth_total": 14,
@@ -3525,6 +3511,20 @@
     "top2_score": 0.695698,
     "gap_raw": 0.409282,
     "gap_percentile": 23.0,
+    "quadrant": "DEFENSIVE_VOID"
+  },
+  {
+    "date": "2026-12-31",
+    "breadth_count": 6,
+    "breadth_total": 14,
+    "breadth_pct": 42.9,
+    "cash_score": 0.0,
+    "top1": "159509",
+    "top1_score": 0.905287,
+    "top2": "513530",
+    "top2_score": 0.62959,
+    "gap_raw": 0.275697,
+    "gap_percentile": 16.3,
     "quadrant": "DEFENSIVE_VOID",
     "updated_by": "github_action",
     "definition": "breadth=share(score>cash_score); leadership=rolling252 percentile(top1_score-top2_score)"
