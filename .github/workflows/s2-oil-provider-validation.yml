@@ -1,0 +1,37 @@
+name: S2 Oil Provider Validation
+on:
+  push:
+    paths:
+      - '.github/workflows/s2-oil-provider-validation.yml'
+      - 'data_infra/collect_oil_eia_databento.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: s2-oil-provider-validation
+  cancel-in-progress: false
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - name: Install dependencies
+        run: pip install requests psycopg2-binary databento
+      - name: Check providers and collect free EIA data
+        env:
+          EIA_API_KEY: ${{ secrets.EIA_API_KEY }}
+          DATABENTO_API_KEY: ${{ secrets.DATABENTO_API_KEY }}
+          ETF_DAILY_BARS_DATABASE_URL: ${{ secrets.ETF_DAILY_BARS_DATABASE_URL }}
+        run: python data_infra/collect_oil_eia_databento.py
+      - name: Archive sanitized responses
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: s2-oil-provider-${{ github.run_id }}
+          path: oil-provider-output/
+          retention-days: 30
+          if-no-files-found: warn
