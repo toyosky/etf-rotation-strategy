@@ -1,0 +1,32 @@
+name: D2.3A Liquidity Version
+on:
+  push:
+    paths:
+      - '.github/workflows/d23a-liquidity-v2.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: d23a-liquidity-v2
+  cancel-in-progress: false
+jobs:
+  repair:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      ETF_DAILY_BARS_DATABASE_URL: ${{ secrets.ETF_DAILY_BARS_DATABASE_URL }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: python -m pip install akshare==1.21.2 psycopg2-binary==2.9.10
+      - run: python automation/build_liquidity_v2.py
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: d23a-liquidity
+          path: d23a-liquidity.json
+          retention-days: 30
