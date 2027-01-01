@@ -1,0 +1,28 @@
+name: S3 ALFRED Oil Vintages
+on:
+  push:
+    paths:
+      - '.github/workflows/s3-alfred-oil-vintages.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: s3-alfred-oil-vintages
+  cancel-in-progress: false
+jobs:
+  recover:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - run: pip install requests pandas boto3 psycopg2-binary beautifulsoup4
+      - name: Recover and validate historical spot vintages
+        env:
+          R2_ENDPOINT_URL: ${{ secrets.R2_ENDPOINT_URL }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          ETF_DAILY_BARS_DATABASE_URL: ${{ secrets.ETF_DAILY_BARS_DATABASE_URL }}
+        run: python data_infra/collect_alfred_oil_vintages.py
