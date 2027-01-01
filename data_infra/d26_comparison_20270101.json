@@ -1,0 +1,281 @@
+{
+  "date": "2027-01-01",
+  "period": [
+    "2015-01-23",
+    "2026-12-25"
+  ],
+  "run_id": 53117907441,
+  "unittests": 6,
+  "results": [
+    {
+      "universe": "frozen13",
+      "variants": {
+        "A_legacy_engine": {
+          "full": {
+            "n": 2896,
+            "cagr": 0.418038625076693,
+            "mdd": -0.36415751483963665,
+            "nav": 57.16819663825753,
+            "sharpe": 1.1958553506396243
+          },
+          "sides": 587,
+          "trade_status": null
+        },
+        "B_old_signals_bfq": {
+          "full": {
+            "n": 2896,
+            "cagr": 0.4261934698432106,
+            "mdd": -0.363615226749027,
+            "nav": 61.09463726752823,
+            "sharpe": 1.219471009874628
+          },
+          "sides": 583,
+          "trade_status": {
+            "filled_hypothetical": 303,
+            "hold": 2592,
+            "blocked": 1
+          }
+        },
+        "C_hfq_precision": {
+          "full": {
+            "n": 2896,
+            "cagr": 0.4490167936914231,
+            "mdd": -0.4057916200525028,
+            "nav": 73.4301615964612,
+            "sharpe": 1.2699817156910933
+          },
+          "sides": 539,
+          "trade_status": {
+            "filled_hypothetical": 280,
+            "hold": 2615,
+            "blocked": 1
+          }
+        },
+        "D_liquidity_v2": {
+          "full": {
+            "n": 2896,
+            "cagr": 0.4490167936914231,
+            "mdd": -0.4057916200525028,
+            "nav": 73.4301615964612,
+            "sharpe": 1.2699817156910933
+          },
+          "sides": 539,
+          "trade_status": {
+            "filled_hypothetical": 280,
+            "hold": 2615,
+            "blocked": 1
+          }
+        },
+        "E_tr_liquidity": {
+          "full": {
+            "n": 2896,
+            "cagr": 0.44490308493620323,
+            "mdd": -0.37194601884589895,
+            "nav": 71.05124837590012,
+            "sharpe": 1.2628491508729733
+          },
+          "sides": 543,
+          "trade_status": {
+            "filled_hypothetical": 284,
+            "hold": 2611,
+            "blocked": 1
+          }
+        },
+        "F_tr_gap_atomic": {
+          "full": {
+            "n": 2896,
+            "cagr": 0.38314933276861884,
+            "mdd": -0.4261316872427984,
+            "nav": 42.8378163970633,
+            "sharpe": 1.107996676753731
+          },
+          "sides": 539,
+          "trade_status": {
+            "filled_hypothetical": 281,
+            "hold": 2603,
+            "blocked": 12
+          }
+        },
+        "G_tr_gap_sell_first": {
+          "full": {
+            "n": 2896,
+            "cagr": 0.38406826655002035,
+            "mdd": -0.4261316872427984,
+            "nav": 43.16866439141889,
+            "sharpe": 1.1099579286805856
+          },
+          "sides": 541,
+          "trade_status": {
+            "filled_hypothetical": 282,
+            "hold": 2602,
+            "blocked": 11,
+            "sell_only_buy_blocked": 1
+          }
+        }
+      },
+      "signal_diffs": {
+        "legacy__hfq": {
+          "sessions": 2896,
+          "target_changes": 312,
+          "void_status_changes": 131,
+          "breadth_changes": 729
+        },
+        "hfq__hfq_liq": {
+          "sessions": 2896,
+          "target_changes": 0,
+          "void_status_changes": 0,
+          "breadth_changes": 0
+        },
+        "hfq_liq__tr_liq": {
+          "sessions": 2896,
+          "target_changes": 40,
+          "void_status_changes": 19,
+          "breadth_changes": 252
+        },
+        "legacy__tr_liq": {
+          "sessions": 2896,
+          "target_changes": 319,
+          "void_status_changes": 138,
+          "breadth_changes": 784
+        }
+      }
+    },
+    {
+      "universe": "live14",
+      "variants": {
+        "A_legacy_engine": {
+          "full": {
+            "n": 2896,
+            "cagr": 0.3781432809315577,
+            "mdd": -0.39151824027099824,
+            "nav": 41.07579766732748,
+            "sharpe": 1.1101118518273636
+          },
+          "sides": 627,
+          "trade_status": null
+        },
+        "B_old_signals_bfq": {
+          "full": {
+            "n": 2896,
+            "cagr": 0.3840144709091189,
+            "mdd": -0.3907337118716331,
+            "nav": 43.14923194816797,
+            "sharpe": 1.1286905335486703
+          },
+          "sides": 623,
+          "trade_status": {
+            "filled_hypothetical": 323,
+            "hold": 2572,
+            "blocked": 1
+          }
+        },
+        "C_hfq_precision": {
+          "full": {
+            "n": 2896,
+            "cagr": 0.4038009013663404,
+            "mdd": -0.4235668511166517,
+            "nav": 50.8612592124009,
+            "sharpe": 1.169672906095352
+          },
+          "sides": 579,
+          "trade_status": {
+            "filled_hypothetical": 299,
+            "hold": 2596,
+            "blocked": 1
+          }
+        },
+        "D_liquidity_v2": {
+          "full": {
+            "n": 2896,
+            "cagr": 0.4038009013663404,
+            "mdd": -0.4235668511166517,
+            "nav": 50.8612592124009,
+            "sharpe": 1.169672906095352
+          },
+          "sides": 579,
+          "trade_status": {
+            "filled_hypothetical": 299,
+            "hold": 2596,
+            "blocked": 1
+          }
+        },
+        "E_tr_liquidity": {
+          "full": {
+            "n": 2896,
+            "cagr": 0.4059162121843287,
+            "mdd": -0.39156825640037296,
+            "nav": 51.75617125059258,
+            "sharpe": 1.1757223738151006
+          },
+          "sides": 575,
+          "trade_status": {
+            "filled_hypothetical": 299,
+            "hold": 2596,
+            "blocked": 1
+          }
+        },
+        "F_tr_gap_atomic": {
+          "full": {
+            "n": 2896,
+            "cagr": 0.3458287210295474,
+            "mdd": -0.4261316872427984,
+            "nav": 31.204537740393498,
+            "sharpe": 1.0247744201388402
+          },
+          "sides": 571,
+          "trade_status": {
+            "filled_hypothetical": 296,
+            "hold": 2588,
+            "blocked": 12
+          }
+        },
+        "G_tr_gap_sell_first": {
+          "full": {
+            "n": 2896,
+            "cagr": 0.34672285982312157,
+            "mdd": -0.4261316872427985,
+            "nav": 31.4455387902722,
+            "sharpe": 1.0267186601242084
+          },
+          "sides": 573,
+          "trade_status": {
+            "filled_hypothetical": 297,
+            "hold": 2587,
+            "blocked": 11,
+            "sell_only_buy_blocked": 1
+          }
+        }
+      },
+      "signal_diffs": {
+        "legacy__hfq": {
+          "sessions": 2896,
+          "target_changes": 331,
+          "void_status_changes": 137,
+          "breadth_changes": 776
+        },
+        "hfq__hfq_liq": {
+          "sessions": 2896,
+          "target_changes": 0,
+          "void_status_changes": 0,
+          "breadth_changes": 0
+        },
+        "hfq_liq__tr_liq": {
+          "sessions": 2896,
+          "target_changes": 67,
+          "void_status_changes": 23,
+          "breadth_changes": 280
+        },
+        "legacy__tr_liq": {
+          "sessions": 2896,
+          "target_changes": 344,
+          "void_status_changes": 148,
+          "breadth_changes": 837
+        }
+      }
+    }
+  ],
+  "notes": [
+    "Frozen repository signal model, 26 observation log-price WLS half life 10 q squared, 6bp one side; no parameter tuning. Old targets and new targets separately simulated; no holdings feedback to signal generator.",
+    "A baseline hypothetical old open-to-open attach_returns, B same signal BFQ cash/shares execution, C new HFQ signals, D repaired liquidity v2, E causal TR and liquidity v2, F/G large opening gap proxy sensitivity (9.8%, not true exchange limit). Fractional shares; cash dividends receivable until payment; no automatic reinvestment while holding. All paths start cash. No historic PIT premium, C2, 09:31/09:35 intraday or order book, actual exchange limit reference unavailable. Not broker-realistic backtest. Full daily and annual results in action artifact."
+  ]
+}
