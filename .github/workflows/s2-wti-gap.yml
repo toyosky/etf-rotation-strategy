@@ -1,0 +1,26 @@
+name: S2 WTI Gap Acquisition
+on:
+  push:
+    paths:
+      - '.github/workflows/s2-wti-gap.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: s2-wti-gap
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - run: pip install databento psycopg2-binary pandas
+      - name: Verify price cap and acquire privately
+        env:
+          DATABENTO_API_KEY: ${{ secrets.DATABENTO_API_KEY }}
+          ETF_DAILY_BARS_DATABASE_URL: ${{ secrets.ETF_DAILY_BARS_DATABASE_URL }}
+        run: python data_infra/collect_wti_gap_databento.py
