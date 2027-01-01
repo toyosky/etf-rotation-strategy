@@ -1,0 +1,36 @@
+name: S3 EIA PIT Probe
+on:
+  push:
+    paths:
+      - '.github/workflows/s3-eia-pit-probe.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Probe historical sources without paid APIs
+        run: |
+          python - <<'PY'
+          import urllib.request, re, time, json
+          urls={
+            'twip_index':'https://www.eia.gov/petroleum/weekly/includes/archive.php',
+            'twip_2025':'https://www.eia.gov/petroleum/weekly/archive/2025/250108/includes/hometables_print.php',
+            'twip_2015':'https://www.eia.gov/petroleum/weekly/archive/2015/150107/includes/hometables_print.php',
+            'alfred_wti':'https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=DCOILWTICO&vintage_date=2015-01-07&cosd=2015-01-01&coed=2015-01-07',
+            'alfred_brent':'https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=DCOILBRENTEU&vintage_date=2026-12-30&cosd=2026-12-20&coed=2026-12-30',
+            'alfred_wti_form':'https://alfred.stlouisfed.org/series/downloaddata?seid=DCOILWTICO',
+            'alfred_inventory_form':'https://alfred.stlouisfed.org/series/downloaddata?seid=WCESTUS1',
+            'wpsr_archive':'https://www.eia.gov/petroleum/supply/weekly/archive/',
+          }
+          for key,url in urls.items():
+              try:
+                  with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'Oil research archive verification/1.0'}),timeout=30) as r:
+                      b=r.read(); s=b.decode('utf-8','replace')
+                      print(json.dumps({'source':key,'status':r.status,'url':r.url,'bytes':len(b),'date_count':len(set(re.findall(r'20[12][0-9]-[01][0-9]-[0-3][0-9]',s))),'archive_links':len(re.findall(r'hometables_print',s)),'csv_preview':s[:400] if 'alfredgraph.csv' in url else None,'title':re.findall(r'<title[^>]*>(.*?)</title>',s,re.I|re.S)[:1]}),flush=True)
+              except Exception as e:
+                  print(json.dumps({'source':key,'error':str(e)}),flush=True)
+              time.sleep(3)
+          PY
