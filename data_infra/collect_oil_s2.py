@@ -8,6 +8,9 @@ START="2015-01-01"
 BUCKET="etf-investment-research"
 SOURCES=[
  ("oil_iv","OVX_CLOSE","index_points",None,"https://cdn.cboe.com/api/global/us_indices/daily_prices/OVX_History.csv","cboe"),
+ ("oil_iv","OVX_CLOSE_FRED","index_points",None,"https://fred.stlouisfed.org/series/OVXCLS#OVXCLS","fred"),
+ ("oil_futures_curve","WTI_SPOT_FRED","USD/barrel","USD","https://fred.stlouisfed.org/series/DCOILWTICO#DCOILWTICO","fred"),
+ ("oil_futures_curve","BRENT_SPOT_FRED","USD/barrel","USD","https://fred.stlouisfed.org/series/DCOILBRENTEU#DCOILBRENTEU","fred"),
  ("oil_futures_curve","WTI_C1","USD/barrel","USD","https://www.eia.gov/dnav/pet/hist_xls/RCLC1d.xls","eia"),
  ("oil_futures_curve","WTI_C2","USD/barrel","USD","https://www.eia.gov/dnav/pet/hist_xls/RCLC2d.xls","eia"),
  ("oil_futures_curve","WTI_C3","USD/barrel","USD","https://www.eia.gov/dnav/pet/hist_xls/RCLC3d.xls","eia"),
@@ -21,6 +24,9 @@ SOURCES=[
 ]
 def retrieve(url,kind):
     params=None
+    if kind=="fred":
+        params={"id":url.split("#")[-1],"cosd":START}
+        url="https://fred.stlouisfed.org/graph/fredgraph.csv"
     if kind=="cftc":
         params={"$where":"cftc_contract_market_code='067651' AND report_date_as_yyyy_mm_dd >= '2015-01-01T00:00:00'","$limit":5000,"$order":"report_date_as_yyyy_mm_dd"}
     r=requests.get(url,params=params,headers={"User-Agent":"ETF-research-data-collector/1.0"},timeout=35)
@@ -29,7 +35,13 @@ def retrieve(url,kind):
 def parse(raw,kind,series):
     if kind=="cboe":
         d=pd.read_csv(io.BytesIO(raw)); d.columns=[str(c).strip().upper() for c in d]
-        return [(series,x,y) for x,y in zip(d["DATE"],d["CLOSE"])]
+        col = next((k for k in ("CLOSE","OVX","OVXCLS") if k in d.columns),None)
+        if col is None: raise ValueError("Unexpected OVX columns: "+str(list(d.columns)))
+        return [(series,x,y) for x,y in zip(d["DATE"],d[col])]
+    if kind=="fred":
+        d=pd.read_csv(io.BytesIO(raw))
+        if d.shape[1]!=2: raise ValueError("Unexpected FRED shape")
+        return [(series,x,y) for x,y in d.itertuples(index=False,name=None)]
     if kind=="eia":
         d=pd.read_excel(io.BytesIO(raw),sheet_name="Data 1",skiprows=2)
         if d.shape[1]!=2: raise ValueError("Unexpected EIA workbook shape")
@@ -56,7 +68,7 @@ def main():
         try:
             raw,actual_url=retrieve(url,kind)
             digest=hashlib.sha256(raw).hexdigest()
-            ext={"cboe":"csv","eia":"xls","cftc":"json"}[kind]
+            ext={"cboe":"csv","eia":"xls","cftc":"json","fred":"csv"}[kind]
             filename=series+"_"+digest[:16]+"."+ext
             (OUT/filename).write_bytes(raw)
             entry.update(sha256=digest,bytes=len(raw),file=filename)
@@ -109,7 +121,7 @@ def main():
             successes+=1
         except Exception as exc:
             conn.rollback()
-            entry.update(status="failed",error=type(exc).__name__,detail=str(exc)[:240] if isinstance(exc,(ValueError,KeyError)) else "")
+            entry.update(status="failed",error=type(exc).__name__,detail=str(exc)[:240] if isinstance(exc,(ValueError,KeyError,requests.HTTPError)) else "")
         summary.append(entry)
         print(json.dumps(entry,ensure_ascii=False),flush=True)
     conn.close()
