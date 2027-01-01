@@ -1,0 +1,32 @@
+name: D2.5 Execution Tests and D2.6 Data Comparison
+on:
+  push:
+    paths:
+      - '.github/workflows/d26-version-audit.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      ETF_DAILY_BARS_DATABASE_URL: ${{ secrets.ETF_DAILY_BARS_DATABASE_URL }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: python -m pip install numpy pandas sqlalchemy psycopg2-binary boto3 tabulate scipy
+      - run: PYTHONPATH=research python -m unittest discover -s research -p test_d2_execution_engine.py -v
+      - run: python automation/audit_d26_versions.py
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: d26-data-comparison
+          path: |
+            d26-report.json
+            d26-daily.csv
+          retention-days: 90
