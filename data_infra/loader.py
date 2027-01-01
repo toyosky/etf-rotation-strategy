@@ -116,6 +116,31 @@ class DataLoader:
             params.append(list(symbols))
         return self.query(q+" ORDER BY symbol,date",params)
 
+    def read_tr_candidate(self, version, liquidity_version, start, end, symbols, *, exploratory=False, allow_unresolved=False):
+        """Close-based total-return research only; synthetic OHLC are not fills.
+        Never silently discard unresolved dates or symbols. Explicitly pin both versions.
+        """
+        if not exploratory or version != "tr_20270101_v1" or liquidity_version != "liq_20270101_v2":
+            raise ValueError("Explicit known candidate versions and exploratory=True required")
+        a,b=dates(start,end)
+        if b > date(2026,12,29) or not symbols:
+            raise ValueError("Explicit symbols and end within frozen cutoff required")
+        if any(self.describe(k)["locator"] != t for k,t in [
+            ("etf_daily_tr","research.daily_tr_rebuild"),
+            ("etf_daily_liquidity_v2","research.daily_liquidity_v2")]):
+            raise ValueError("Catalog locator mismatch")
+        rows=self.query("""select t.*,l.volume,l.amount,l.status as liquidity_status,
+            b.open as bfq_open,b.high as bfq_high,b.low as bfq_low,b.close as bfq_close,b.instrument_type
+            from research.daily_tr_rebuild t
+            join research.daily_liquidity_v2 l using(symbol,date)
+            join research.daily_bfq_rebuild b using(symbol,date)
+            where t.version_id=%s and l.version_id=%s and b.version_id='tencent_bfq_v1_20261229'
+            and t.date between %s and %s and t.symbol=any(%s)
+            order by t.symbol,t.date""",(version,liquidity_version,a,b,list(symbols)))
+        if not allow_unresolved and any(r["quality_status"]!="candidate" or r["liquidity_status"].startswith("unresolved") for r in rows):
+            raise ValueError("Unresolved rows present; inspect with allow_unresolved=True, not a production dataset")
+        return rows
+
     def read_external_asof(self, dataset_id, start, end, decision_at, series=None):
         """Return latest released revision per observation, as of one cutoff.
         For a backtest call at each signal cutoff; do NOT use a single final
