@@ -1,0 +1,43 @@
+name: S2 Oil External Data Collection
+on:
+  push:
+    paths:
+      - '.github/workflows/s2-oil-collection.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: s2-oil-collection
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      ETF_DAILY_BARS_DATABASE_URL: ${{ secrets.ETF_DAILY_BARS_DATABASE_URL }}
+      R2_ENDPOINT_URL: ${{ secrets.R2_ENDPOINT_URL }}
+      R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - name: Install pinned dependencies
+        run: pip install requests==2.32.5 pandas==2.3.3 xlrd==2.0.2 psycopg2-binary==2.9.11 boto3==1.40.76
+      - name: Collect data
+        run: python data_infra/collect_oil_s2.py
+      - name: Upload raw snapshots and manifest
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: s2-oil-raw-${{ github.run_id }}
+          path: oil-s2-output/
+          retention-days: 30
+          if-no-files-found: warn
+      - name: Report
+        if: always()
+        run: |
+          if [ -f oil-s2-output/manifest.json ]; then
+            cat oil-s2-output/manifest.json >> "$GITHUB_STEP_SUMMARY"
+          fi
