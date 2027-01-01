@@ -1,0 +1,198 @@
+{
+  "date": "2027-01-01",
+  "scope": "D2.1 through D2.7, D2.3A",
+  "status": "research_candidate_stage_complete_not_production_certified",
+  "d26_run": 53117907441,
+  "d27_run": 53118221398,
+  "integrity": [
+    {
+      "v3_rows": 33737,
+      "v2_v3_differences": 0,
+      "production_fingerprint": "23500097e4bdb1d372d741ac8e2e0b7b",
+      "tr_rows": 33737,
+      "status_rows": 33754
+    }
+  ],
+  "d27": [
+    {
+      "symbol": "159934",
+      "targets": 4,
+      "eligible": 0,
+      "request_errors": []
+    },
+    {
+      "symbol": "159957",
+      "targets": 1,
+      "eligible": 0,
+      "request_errors": []
+    },
+    {
+      "symbol": "164824",
+      "targets": 17,
+      "eligible": 0,
+      "request_errors": []
+    },
+    {
+      "symbol": "511220",
+      "targets": 29,
+      "eligible": 0,
+      "request_errors": [
+        {
+          "year": 2015,
+          "error": "Eastmoney request failed: Remote end closed connection without response"
+        },
+        {
+          "year": 2017,
+          "error": "Eastmoney request failed: Remote end closed connection without response"
+        },
+        {
+          "year": 2022,
+          "error": "Eastmoney request failed: Remote end closed connection without response"
+        }
+      ]
+    },
+    {
+      "symbol": "513100",
+      "targets": 52,
+      "eligible": 0,
+      "request_errors": [
+        {
+          "year": 2013,
+          "error": "Eastmoney request failed: Remote end closed connection without response"
+        },
+        {
+          "year": 2019,
+          "error": "Eastmoney request failed: Remote end closed connection without response"
+        }
+      ]
+    }
+  ],
+  "d27_final": [
+    {
+      "new_repairs": 0,
+      "totals": [
+        {
+          "status": "dual_source_repair",
+          "n": 976
+        },
+        {
+          "status": "unchanged",
+          "n": 32658
+        },
+        {
+          "status": "unresolved_disagreement",
+          "n": 1
+        },
+        {
+          "status": "unresolved_missing",
+          "n": 94
+        },
+        {
+          "status": "unresolved_vwap",
+          "n": 8
+        }
+      ]
+    }
+  ],
+  "archives": [
+    {
+      "dataset": "etf_daily_hfq_legacy_20261229",
+      "version": "legacy_20261229",
+      "rows": 33737,
+      "bytes": 573559,
+      "sha256": "2ea9a09f356ab0472f932fe519b5f018861f0925e53d12fd2114ccdb152c8d9e",
+      "object_key": "snapshots/etf_daily_hfq_legacy_20261229/version=legacy_20261229/full.parquet",
+      "r2_verified": false
+    },
+    {
+      "dataset": "etf_daily_hfq_v2",
+      "version": "tencent_hfq_v2_20261229",
+      "rows": 33737,
+      "bytes": 895294,
+      "sha256": "bbb6a0bfa78bfbd29224f105582616b10687c3c5cba32b731ef223b0e4cbf2c3",
+      "object_key": "snapshots/etf_daily_hfq_v2/version=tencent_hfq_v2_20261229/full.parquet",
+      "r2_verified": false
+    },
+    {
+      "dataset": "etf_daily_bfq",
+      "version": "tencent_bfq_v1_20261229",
+      "rows": 33737,
+      "bytes": 1187783,
+      "sha256": "ca6598b62dc8c4eb065b42e174758bd7e48c0c06f5ac319157a3c4019f00de8f",
+      "object_key": "snapshots/etf_daily_bfq/version=tencent_bfq_v1_20261229/full.parquet",
+      "r2_verified": false
+    },
+    {
+      "dataset": "etf_corporate_actions",
+      "version": "actions_20270101_v1",
+      "rows": 62,
+      "bytes": 9759,
+      "sha256": "e60847e7305a3accec380d986bd91d883940d3fda4b9e2292f7035fb141f8d70",
+      "object_key": "snapshots/etf_corporate_actions/version=actions_20270101_v1/full.parquet",
+      "r2_verified": false
+    },
+    {
+      "dataset": "etf_daily_tr",
+      "version": "tr_20270101_v1",
+      "rows": 33737,
+      "bytes": 1036585,
+      "sha256": "d2ea59ac33599c0ca7cc55f6f224170f3b568a18b96b863379e547bf7a1f06a9",
+      "object_key": "snapshots/etf_daily_tr/version=tr_20270101_v1/full.parquet",
+      "r2_verified": false
+    },
+    {
+      "dataset": "etf_daily_liquidity_v2",
+      "version": "liq_20270101_v2",
+      "rows": 33737,
+      "bytes": 1174610,
+      "sha256": "8491df9aa72c65c8c96f935e954f4c89a3e34938ea4874ae305adca63f35acd2",
+      "object_key": "snapshots/etf_daily_liquidity_v2/version=liq_20270101_v2/full.parquet",
+      "r2_verified": false
+    },
+    {
+      "dataset": "etf_daily_liquidity_v2",
+      "version": "liq_20270101_v3",
+      "rows": 33737,
+      "bytes": 1174610,
+      "sha256": "7ee6d32779404e918056dc27fd28fb50aaaed6c9d05029b3874d87725bf36ce5",
+      "object_key": "snapshots/etf_daily_liquidity_v2/version=liq_20270101_v3/full.parquet",
+      "r2_verified": false
+    },
+    {
+      "dataset": "etf_daily_trading_status",
+      "version": "status_20270101_v1",
+      "rows": 33754,
+      "bytes": 196716,
+      "sha256": "cc743e490fd61a5211a6271b7337fbff9681abecf12e3a67e9e59a53a20284b1",
+      "object_key": "snapshots/etf_daily_trading_status/version=status_20270101_v1/full.parquet",
+      "r2_verified": false
+    }
+  ],
+  "archive_final": [
+    {
+      "partitions": 8,
+      "r2_verified": 0,
+      "r2_credentials_present": false,
+      "loader_integration": "pass"
+    }
+  ],
+  "artifact": [
+    {
+      "id": 18393550941,
+      "name": "d2-archive-and-residual",
+      "expires_at": "2027-04-01T09:17:25Z",
+      "digest": "sha256:16e0216a107a1cffb377d36b442e9e606135b798c7e185454a1231edc0c8148f"
+    }
+  ],
+  "blockers": [
+    "103 residual liquidity records: 94 missing, 8 VWAP, 1 source disagreement; Eastmoney returned no independently valid replacements and some connections closed.",
+    "7 historical no-bar dates remain unconfirmed; intraday status and actual exchange reference price/limit/fill data missing; 9.8% gap is sensitivity proxy only.",
+    "Corporate-action historical announcement times not PIT-certified, two asset histories unresolved; TR remains candidate.",
+    "D2.5 actual-holding book does not feed back to frozen signal model; full PIT premium, C2, intraday and exact limit simulation remain pending. No production cutover.",
+    "R2 credentials missing in GitHub Actions. Eight Parquet versions exported, row counts and SHA256 recorded; GitHub artifact expires; full R2 migration unverified."
+  ],
+  "decisions": [
+    "Maintain liq v2 as D2.6 reference because v3 has identical quantity, turnover, status. Preserve v3 audit and all original tables.",
+    "Do not optimize parameters against repaired sample or silently switch production source."
+  ]
+}
