@@ -1,0 +1,64 @@
+name: S2 R2 Backfill
+on:
+  push:
+    paths:
+      - '.github/workflows/s2-r2-backfill.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  archive:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      R2_ENDPOINT_URL: ${{ secrets.R2_ENDPOINT_URL }}
+      R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      ETF_DAILY_BARS_DATABASE_URL: ${{ secrets.ETF_DAILY_BARS_DATABASE_URL }}
+    steps:
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - run: pip install boto3 psycopg2-binary
+      - name: Download existing artifacts only
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for run in 53141098345 53141234177 53154034182 53154595302; do
+            gh run download "$run" -R "$GITHUB_REPOSITORY" -D "raw/$run"
+          done
+      - name: Verify and archive
+        run: |
+          python - <<'PY'
+          import os, pathlib, hashlib, json, boto3, psycopg2
+          bucket="etf-investment-research"
+          assert all(os.getenv("R2_"+k) for k in ("ENDPOINT_URL","ACCESS_KEY_ID","SECRET_ACCESS_KEY")), "R2 secrets missing"
+          s=boto3.client("s3",endpoint_url=os.environ["R2_ENDPOINT_URL"],aws_access_key_id=os.environ["R2_ACCESS_KEY_ID"],aws_secret_access_key=os.environ["R2_SECRET_ACCESS_KEY"],region_name="auto")
+          conn=psycopg2.connect(os.environ["ETF_DAILY_BARS_DATABASE_URL"].replace("postgresql+psycopg2://","postgresql://",1),connect_timeout=15)
+          with conn.cursor() as cur:
+              cur.execute("select dataset_id,source_ref,min(observation_date),max(observation_date),count(*),min(source_uri) from research.external_observations where dataset_id like 'oil_%' group by 1,2")
+              refs={r[1]:r for r in cur.fetchall()}
+          archived=set()
+          for p in pathlib.Path("raw").rglob("*"):
+              if not p.is_file(): continue
+              raw=p.read_bytes(); digest=hashlib.sha256(raw).hexdigest()
+              if digest not in refs: continue
+              ds,_,start,end,n,uri=refs[digest]
+              ext=p.suffix.lstrip(".")
+              key=f"raw/{ds}/{digest}.{ext}"
+              s.put_object(Bucket=bucket,Key=key,Body=raw)
+              got=s.get_object(Bucket=bucket,Key=key)["Body"].read()
+              assert hashlib.sha256(got).hexdigest()==digest
+              with conn:
+                  with conn.cursor() as cur:
+                      cur.execute("""insert into research.dataset_partitions
+                      (dataset_id,version,object_key,backend,bucket,format,start_date,end_date,bytes,sha256,status,source_ref,verified_at)
+                      values (%s,%s,%s,'r2',%s,%s,%s,%s,%s,%s,'verified',%s,now()) on conflict do nothing""",
+                      (ds,digest,key,bucket,ext,start,end,len(raw),digest,uri))
+              archived.add(digest)
+              print(json.dumps(dict(dataset=ds,key=key,bytes=len(raw),observations=n,verified=True)),flush=True)
+          print(json.dumps(dict(expected=len(refs),archived=len(archived),missing=sorted(set(refs)-archived))),flush=True)
+          assert archived==set(refs), "Some original source hashes missing; do not claim complete"
+          conn.close()
+          PY
