@@ -1,0 +1,22 @@
+name: S2 Databento Probe
+on:
+  push:
+    paths:
+      - '.github/workflows/s2-databento-probe.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - run: pip install databento requests psycopg2-binary
+      - name: Probe metadata only
+        env:
+          DATABENTO_API_KEY: ${{ secrets.DATABENTO_API_KEY }}
+        run: python -c 'from data_infra.collect_oil_eia_databento import databento; databento()'
