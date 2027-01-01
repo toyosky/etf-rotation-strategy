@@ -3,6 +3,7 @@ on:
   push:
     paths:
       - '.github/workflows/s2-oil-collection.yml'
+      - 'data_infra/collect_oil_s2.py'
   workflow_dispatch:
 permissions:
   contents: read
