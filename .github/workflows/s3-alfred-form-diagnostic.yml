@@ -1,0 +1,52 @@
+name: S3 ALFRED Export Diagnostic
+on:
+  push:
+    paths:
+      - '.github/workflows/s3-alfred-form-diagnostic.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - run: pip install requests beautifulsoup4
+      - name: Check export form and API
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+        run: |
+          python -u - <<'PY'
+          import requests, time, json, os
+          from bs4 import BeautifulSoup
+          s=requests.Session()
+          s.headers.update({'User-Agent':'Mozilla/5.0'})
+          def get(url,params=None):
+              for i in range(3):
+                  try:
+                      r=s.get(url,params=params,timeout=(12,25))
+                      print(json.dumps({'host':url.split('/')[2],'status':r.status_code,'bytes':len(r.content)}),flush=True)
+                      if r.status_code==200:return r
+                      if r.status_code in (400,401,403,404):return r
+                  except requests.RequestException as e:
+                      print(type(e).__name__,flush=True)
+                  time.sleep(3*(i+1))
+              return None
+          for fred in ['DCOILWTICO','DCOILBRENTEU']:
+              r=get('https://alfred.stlouisfed.org/series/downloaddata',{'seid':fred})
+              if r is not None and r.status_code==200:
+                  soup=BeautifulSoup(r.text,'html.parser')
+                  for form in soup.find_all('form'):
+                      selects=[{'name':x.get('name'),'count':len(x.select('option')),'options':[(o.get('value'),o.get_text(strip=True)) for o in x.select('option')[:6]]} for x in form.select('select')]
+                      print(json.dumps({'series':fred,'action':form.get('action'),'method':form.get('method'),'selects':selects,'input_names':[{'name':x.get('name'),'type':x.get('type')} for x in form.select('input')]}),flush=True)
+              time.sleep(3)
+          r=get('https://alfred.stlouisfed.org/graph/alfredgraph.csv',{'id':'DCOILWTICO','vintage_date':'2015-01-07,2015-01-14','cosd':'2015-01-01','coed':'2015-01-14'})
+          if r is not None and r.status_code==200: print(json.dumps({'multi_vintage_header':r.text.splitlines()[0]}))
+          key=os.getenv('FRED_API_KEY')
+          print(json.dumps({'fred_key_configured':bool(key)}))
+          params={'series_id':'DCOILWTICO','file_type':'json','realtime_start':'2015-01-01','realtime_end':'2026-12-31','observation_start':'2015-01-01','limit':2}
+          if key:params['api_key']=key
+          r=get('https://api.stlouisfed.org/fred/series/observations',params)
+          if r is not None and r.status_code==200:
+              j=r.json();print(json.dumps({'api_count':j.get('count'),'fields':list(j.get('observations',[{}])[0])}))
+          PY
