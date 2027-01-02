@@ -1,0 +1,29 @@
+name: S3 FRED Oil PIT
+on:
+  push:
+    paths:
+      - '.github/workflows/s3-fred-oil-pit.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: s3-fred-oil-pit
+  cancel-in-progress: false
+jobs:
+  recover:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - run: pip install requests boto3 psycopg2-binary
+      - name: Recover FRED historical vintage intervals
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+          R2_ENDPOINT_URL: ${{ secrets.R2_ENDPOINT_URL }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          ETF_DAILY_BARS_DATABASE_URL: ${{ secrets.ETF_DAILY_BARS_DATABASE_URL }}
+        run: python data_infra/collect_fred_oil_pit.py
